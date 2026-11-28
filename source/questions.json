@@ -1,5 +1,5 @@
 {
- "version": "2026-11-28",
+ "version": "2026-11-29",
  "parties": [
   {
    "id": "LFI",
@@ -9318,6 +9318,409 @@
     }
    ],
    "contexte": "La loi du 16 janvier 2015 a créé 13 régions métropolitaines au 1er janvier 2016, par exemple Grand Est ou Nouvelle-Aquitaine. Les économies attendues ont été discutées depuis, et l'Alsace a obtenu en 2021 une collectivité européenne propre."
+  },
+  {
+   "id": "ceta",
+   "theme": "alimentation",
+   "date": "17 juillet 2019",
+   "situation": "L'accord de libre-échange CETA entre l'Union européenne et le Canada supprime presque tous les droits de douane. Ses partisans y voient des débouchés à l'export ; ses opposants craignent pour les éleveurs et les normes.",
+   "question": "Ratifier le CETA ?",
+   "options": [
+    "Oui, le ratifier",
+    "Non, le rejeter"
+   ],
+   "positions": {
+    "REN": 0,
+    "MODEM": 0,
+    "LR": 1,
+    "PS": 1,
+    "LFI": 1,
+    "PCF": 1
+   },
+   "actor": "Article autorisant la ratification du CETA, adopté le 17 juillet 2019 (99 pour, 61 contre) ; l'Assemblée a voté l'ensemble du texte le 23 juillet (266 pour, 213 contre).",
+   "nuance": "Vote de la législature 2017-2022 : seuls les groupes qui existent encore sous le même nom ou un nom proche sont placés (LaREM est devenu Renaissance) ; le RN n'avait pas de groupe et n'est pas placé. Le groupe Libertés et Territoires, ancêtre de LIOT, a voté contre mais n'est pas placé. Les écologistes n'avaient pas de groupe.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, article autorisant la ratification",
+     "url": "https://datan.fr/votes/legislature-15/vote_2054"
+    },
+    {
+     "name": "Assemblée nationale, texte adopté",
+     "url": "https://www.assemblee-nationale.fr/dyn/15/textes/l15t0324_texte-adopte-seance.pdf"
+    }
+   ],
+   "contexte": "Le CETA s'applique à titre provisoire depuis 2017 pour sa partie commerciale. En mars 2024, le Sénat a rejeté la ratification ; la France ne l'a donc toujours pas ratifié, mais l'application provisoire continue tant que l'État ne notifie pas son refus à l'Union européenne.",
+   "split": {
+    "REN": [
+     85,
+     2,
+     4
+    ],
+    "MODEM": [
+     14,
+     0,
+     1
+    ],
+    "LR": [
+     18,
+     0,
+     0
+    ],
+    "PS": [
+     10,
+     0,
+     0
+    ],
+    "LFI": [
+     8,
+     0,
+     0
+    ],
+    "PCF": [
+     7,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "programmation-militaire",
+   "theme": "justice",
+   "date": "12 juillet 2023",
+   "situation": "La programmation militaire prévoit 413 milliards d'euros pour les armées de 2024 à 2030, 40 % de plus qu'avant. Ses partisans invoquent la guerre en Ukraine ; ses opposants contestent ces priorités.",
+   "question": "Ce budget des armées :",
+   "options": [
+    "L'adopter",
+    "Le rejeter"
+   ],
+   "positions": {
+    "REN": 0,
+    "RN": 0,
+    "LR": 0,
+    "MODEM": 0,
+    "PS": 0,
+    "HOR": 0,
+    "LIOT": 0,
+    "LFI": 1,
+    "PCF": 1
+   },
+   "actor": "Loi de programmation militaire 2024-2030, adoptée définitivement par l'Assemblée le 12 juillet 2023 (244 pour, 37 contre).",
+   "nuance": "Vote de la législature 2022-2024. Les écologistes se sont abstenus et ne sont pas placés. L'UDR n'existait pas encore.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_2256"
+    }
+   ],
+   "contexte": "La loi a été promulguée le 1er août 2023. Elle finance notamment la modernisation de la dissuasion nucléaire, les munitions, le renseignement et le spatial. LFI et les communistes lui reprochaient la place de la dissuasion nucléaire et de l'OTAN, et des sommes prises sur d'autres besoins.",
+   "split": {
+    "REN": [
+     101,
+     0,
+     0
+    ],
+    "RN": [
+     53,
+     0,
+     0
+    ],
+    "LR": [
+     19,
+     0,
+     0
+    ],
+    "MODEM": [
+     35,
+     0,
+     0
+    ],
+    "PS": [
+     10,
+     0,
+     0
+    ],
+    "HOR": [
+     16,
+     0,
+     0
+    ],
+    "LIOT": [
+     10,
+     0,
+     1
+    ],
+    "LFI": [
+     28,
+     0,
+     0
+    ],
+    "PCF": [
+     8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "aesh-fonctionnaires",
+   "theme": "services",
+   "date": "29 octobre 2026",
+   "situation": "Les accompagnants d'élèves handicapés (AESH) sont contractuels, souvent à temps partiel. Une loi en ferait des fonctionnaires. Ses partisans veulent stabiliser le métier ; ses opposants pointent le coût et l'organisation.",
+   "question": "Les AESH :",
+   "options": [
+    "Deviennent fonctionnaires",
+    "Restent contractuels"
+   ],
+   "positions": {
+    "LFI": 0,
+    "PS": 0,
+    "ECO": 0,
+    "PCF": 0,
+    "LR": 0,
+    "LIOT": 0,
+    "MODEM": 1
+   },
+   "actor": "Proposition de loi créant un corps de fonctionnaires de catégorie B pour les AESH, adoptée en première lecture le 29 octobre 2026 (166 pour, 16 contre, 123 abstentions).",
+   "nuance": "Le RN, Renaissance, Horizons et l'UDR se sont abstenus et ne sont pas placés. Peu de votants à droite : 7 LR pour, 3 abstentions ; 7 MoDem contre.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_9203"
+    },
+    {
+     "name": "Le Média social",
+     "url": "https://www.lemediasocial.fr/les-deputes-adoptent-une-ppl-visant-a-creer-un-corps-de-fonctionnaires-pour-les-aesh_Fj5bYL"
+    },
+    {
+     "name": "SE-Unsa",
+     "url": "https://www.se-unsa.org/2026/10/statut-des-aesh-ca-avance-du-cote-de-la-loi/"
+    }
+   ],
+   "contexte": "Le texte titulariserait les AESH en poste au 1er septembre 2026. Le ministre de l'Éducation se dit favorable à ce qu'une partie d'entre eux deviennent fonctionnaires, mais veut régler d'abord avec les syndicats la formation, la mobilité et le temps de travail. Le Sénat doit encore l'examiner.",
+   "split": {
+    "LFI": [
+     68,
+     0,
+     0
+    ],
+    "PS": [
+     41,
+     0,
+     0
+    ],
+    "ECO": [
+     34,
+     0,
+     0
+    ],
+    "PCF": [
+     12,
+     0,
+     0
+    ],
+    "LR": [
+     7,
+     0,
+     3
+    ],
+    "LIOT": [
+     4,
+     0,
+     0
+    ],
+    "MODEM": [
+     7,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "epargne-salariale",
+   "theme": "argent",
+   "date": "16 novembre 2026",
+   "situation": "Une loi permettrait de retirer, pendant un an, jusqu'à 10 000 € de participation et d'intéressement bloqués. Ses partisans y voient un gain de pouvoir d'achat ; ses opposants préfèrent des hausses de salaire.",
+   "question": "Débloquer l'épargne salariale ?",
+   "options": [
+    "Oui, jusqu'à 10 000 €",
+    "Non"
+   ],
+   "positions": {
+    "RN": 0,
+    "REN": 0,
+    "LR": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "LIOT": 0,
+    "UDR": 0,
+    "LFI": 1,
+    "PS": 1,
+    "ECO": 1,
+    "PCF": 1
+   },
+   "actor": "Proposition de loi sur l'épargne salariale, adoptée en première lecture le 16 novembre 2026 (95 pour, 34 contre).",
+   "nuance": "Peu de votants (130). LIOT n'avait que 2 votants et l'UDR 5.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_9905"
+    },
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/pouvoir-d-achat-l-assemblee-approuve-un-deblocage-exceptionnel-de-l-epargne-salariale"
+    }
+   ],
+   "contexte": "Le déblocage porte sur les sommes placées avant le 1er janvier 2026. Les députés ont relevé le plafond de 5 000 € à 10 000 €. Le gouvernement soutient le texte. Le Sénat ayant voté un autre plafond, une commission mixte paritaire doit trancher.",
+   "split": {
+    "RN": [
+     31,
+     0,
+     0
+    ],
+    "REN": [
+     24,
+     0,
+     0
+    ],
+    "LR": [
+     11,
+     0,
+     0
+    ],
+    "MODEM": [
+     15,
+     0,
+     0
+    ],
+    "HOR": [
+     6,
+     0,
+     0
+    ],
+    "LIOT": [
+     2,
+     0,
+     0
+    ],
+    "UDR": [
+     5,
+     0,
+     0
+    ],
+    "LFI": [
+     19,
+     0,
+     0
+    ],
+    "PS": [
+     7,
+     0,
+     1
+    ],
+    "ECO": [
+     4,
+     0,
+     0
+    ],
+    "PCF": [
+     3,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "relance-logement",
+   "theme": "logement",
+   "date": "24 novembre 2026",
+   "situation": "Une loi aide les bailleurs qui rénovent, rend aux maires un veto sur les HLM et réautorise la location des passoires énergétiques. Ses partisans veulent relancer l'offre ; ses opposants la jugent inefficace contre la cherté.",
+   "question": "Cette loi logement :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "RN": 0,
+    "REN": 0,
+    "LR": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "LIOT": 0,
+    "UDR": 0,
+    "LFI": 1,
+    "ECO": 1,
+    "PCF": 1
+   },
+   "actor": "Projet de loi relance et décentralisation du logement, adopté en première lecture le 24 novembre 2026 (362 pour, 118 contre).",
+   "nuance": "Le PS s'est abstenu (42 abstentions, 11 pour) et n'est pas placé : il attend la suite pour revenir sur les passoires énergétiques. Vote sur l'ensemble de la loi.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_10102"
+    },
+    {
+     "name": "Banque des Territoires, 25 novembre 2026",
+     "url": "https://www.banquedesterritoires.fr/loi-relance-logement-adopte-lassemblee-le-texte-attend-son-arbitrage-final-le-2-decembre"
+    }
+   ],
+   "contexte": "Le texte prévoit aussi 5 milliards d'euros pour un nouveau programme de rénovation urbaine (2026-2040) et confie les aides à la construction aux métropoles d'ici 2028. La suppression de l'interdiction de louer les logements classés F et G vient d'un amendement du RN. Une commission mixte paritaire se réunit le 2 décembre 2026.",
+   "split": {
+    "RN": [
+     116,
+     0,
+     0
+    ],
+    "REN": [
+     84,
+     0,
+     1
+    ],
+    "LR": [
+     45,
+     0,
+     0
+    ],
+    "MODEM": [
+     35,
+     0,
+     0
+    ],
+    "HOR": [
+     31,
+     0,
+     2
+    ],
+    "LIOT": [
+     18,
+     0,
+     4
+    ],
+    "UDR": [
+     15,
+     0,
+     0
+    ],
+    "LFI": [
+     65,
+     0,
+     0
+    ],
+    "ECO": [
+     37,
+     0,
+     0
+    ],
+    "PCF": [
+     15,
+     0,
+     0
+    ]
+   }
   }
  ]
 }
