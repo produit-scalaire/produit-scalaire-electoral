@@ -1,5 +1,5 @@
 {
- "version": "2026-11-30",
+ "version": "2026-12-01",
  "parties": [
   {
    "id": "LFI",
@@ -10114,6 +10114,339 @@
      4,
      0,
      0
+    ]
+   }
+  },
+  {
+   "id": "sapin-2",
+   "theme": "probite",
+   "date": "14 juin 2016",
+   "situation": "Une loi anticorruption protège les lanceurs d'alerte, impose aux grandes entreprises des plans de prévention et oblige les lobbies à se déclarer. Ses partisans veulent plus de transparence ; ses opposants dénoncent des contraintes nouvelles.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PS": 0,
+    "LR": 1
+   },
+   "actor": "Loi Sapin 2, adoptée en première lecture le 14 juin 2016 (304 pour, 199 contre).",
+   "nuance": "Vote de la législature 2012-2017 : seuls les groupes qui ont une suite directe sont placés (l'UMP est devenue LR, le groupe socialiste est le PS, le groupe GDR celui des communistes, le groupe écologiste les Écologistes) ; le FN, sans groupe, n'est pas placé. Les communistes se sont abstenus. Le groupe écologiste avait disparu en mai 2016 : ses anciens membres ne sont pas placés.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-14/vote_1285"
+    },
+    {
+     "name": "Banque des Territoires, 16 juin 2016",
+     "url": "https://www.banquedesterritoires.fr/lassemblee-approuve-largement-en-premiere-lecture-le-projet-de-loi-sapin-2"
+    }
+   ],
+   "contexte": "La loi du 9 décembre 2016 crée l'Agence française anticorruption et un répertoire public des lobbies tenu par la Haute Autorité pour la transparence. Elle permet aussi aux entreprises poursuivies pour corruption de payer une amende sans procès ni reconnaissance de culpabilité (convention judiciaire d'intérêt public), un outil depuis utilisé par plusieurs grands groupes.",
+   "split": {
+    "PS": [
+     275,
+     0,
+     0
+    ],
+    "LR": [
+     194,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "fraude-fiscale-2018",
+   "theme": "probite",
+   "date": "10 octobre 2018",
+   "situation": "Seul le fisc décidait de porter plainte pour fraude fiscale. Une loi oblige à transmettre les fraudes graves à la justice. Ses partisans y voient un progrès ; ses opposants voulaient supprimer entièrement ce monopole.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "REN": 0,
+    "MODEM": 0,
+    "LR": 0,
+    "PS": 0,
+    "LFI": 1,
+    "PCF": 1
+   },
+   "actor": "Loi relative à la lutte contre la fraude, texte final adopté le 10 octobre 2018 (112 pour, 14 contre).",
+   "nuance": "Vote de la législature 2017-2022 : seuls les groupes qui existent encore sous le même nom ou un nom proche sont placés (LaREM est devenu Renaissance) ; le RN n'avait pas de groupe et n'est pas placé. Peu de votants (126) lors de ce vote final.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-15/vote_1215"
+    }
+   ],
+   "contexte": "La loi du 23 octobre 2018 assouplit le « verrou de Bercy » : les fraudes de plus de 100 000 € sanctionnées de lourdes pénalités sont transmises automatiquement au parquet. Elle crée une police fiscale, permet de publier le nom de grandes entreprises fraudeuses et sanctionne les conseils qui aident à frauder.",
+   "split": {
+    "REN": [
+     59,
+     0,
+     0
+    ],
+    "MODEM": [
+     7,
+     0,
+     0
+    ],
+    "LR": [
+     21,
+     0,
+     0
+    ],
+    "PS": [
+     13,
+     0,
+     0
+    ],
+    "LFI": [
+     9,
+     0,
+     0
+    ],
+    "PCF": [
+     5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "derives-sectaires",
+   "theme": "sante",
+   "date": "9 avril 2024",
+   "situation": "Une loi punit le fait de pousser un malade à abandonner un traitement utile pour des pratiques sans effet. Ses partisans veulent protéger les patients ; ses opposants craignent pour le débat médical et le libre choix.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "REN": 0,
+    "MODEM": 0,
+    "PS": 0,
+    "HOR": 0,
+    "RN": 1,
+    "LFI": 1,
+    "PCF": 1
+   },
+   "actor": "Loi visant à renforcer la lutte contre les dérives sectaires, adoptée définitivement le 9 avril 2024 (146 pour, 104 contre).",
+   "nuance": "Vote de la législature 2022-2024. LR était partagé (9 abstentions, 9 contre) et LIOT s'est surtout abstenu : ils ne sont pas placés, pas plus que les écologistes, avec un seul votant. Les communistes n'avaient que 3 votants. L'UDR n'existait pas encore.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_3664"
+    },
+    {
+     "name": "LCP, 9 avril 2024",
+     "url": "https://lcp.fr/index%2Ephp/actualites/lutte-contre-les-derives-sectaires-le-projet-de-loi-definitivement-adopte-par-l"
+    }
+   ],
+   "contexte": "La loi du 10 mai 2024 crée un délit de mise en sujétion psychologique et un délit de provocation à l'abandon de soins, réservé aux pressions répétées sur un malade qui a des chances de guérir. Le Sénat avait rejeté cet article ; l'Assemblée a eu le dernier mot. La loi durcit aussi les sanctions contre les thérapies de conversion.",
+   "split": {
+    "REN": [
+     101,
+     0,
+     0
+    ],
+    "MODEM": [
+     18,
+     0,
+     1
+    ],
+    "PS": [
+     13,
+     0,
+     0
+    ],
+    "HOR": [
+     11,
+     0,
+     0
+    ],
+    "RN": [
+     58,
+     0,
+     0
+    ],
+    "LFI": [
+     30,
+     0,
+     0
+    ],
+    "PCF": [
+     3,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "orientation-agricole",
+   "theme": "alimentation",
+   "date": "19 février 2025",
+   "situation": "Une loi déclare l'agriculture « d'intérêt général majeur », simplifie les règles sur les haies et allège certaines sanctions environnementales. Ses partisans veulent aider les agriculteurs et l'installation des jeunes ; ses opposants craignent un recul écologique.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "RN": 0,
+    "REN": 0,
+    "LR": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "LIOT": 0,
+    "UDR": 0,
+    "LFI": 1,
+    "PS": 1,
+    "ECO": 1,
+    "PCF": 1
+   },
+   "actor": "Motion de rejet du texte final de la loi d'orientation agricole, repoussée le 19 février 2025 (108 pour le rejet, 219 contre).",
+   "nuance": "Les positions viennent du vote sur la motion de rejet, déposée par les écologistes : voter pour la motion revenait à refuser le texte.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_843"
+    },
+    {
+     "name": "Banque des Territoires, 21 mars 2025",
+     "url": "https://www.banquedesterritoires.fr/loi-dorientation-agricole-le-conseil-constitutionnel-censure-plusieurs-articles-cles"
+    }
+   ],
+   "contexte": "La loi du 24 mars 2025 crée un guichet unique pour l'installation des agriculteurs et vise 400 000 exploitations en 2035. Le 20 mars 2025, le Conseil constitutionnel a censuré près d'un tiers du texte, dont la présomption de « bonne foi » des agriculteurs lors des contrôles et le caractère « non intentionnel » de certaines atteintes à l'environnement.",
+   "split": {
+    "RN": [
+     75,
+     0,
+     0
+    ],
+    "REN": [
+     53,
+     0,
+     0
+    ],
+    "LR": [
+     22,
+     0,
+     0
+    ],
+    "MODEM": [
+     27,
+     0,
+     0
+    ],
+    "HOR": [
+     21,
+     0,
+     0
+    ],
+    "LIOT": [
+     9,
+     0,
+     0
+    ],
+    "UDR": [
+     7,
+     0,
+     0
+    ],
+    "LFI": [
+     40,
+     0,
+     0
+    ],
+    "PS": [
+     32,
+     1,
+     0
+    ],
+    "ECO": [
+     31,
+     0,
+     0
+    ],
+    "PCF": [
+     5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "avenir-professionnel",
+   "theme": "travail",
+   "date": "19 juin 2018",
+   "situation": "Une loi convertit le compte formation en euros, que chacun utilise sans intermédiaire, et confie l'apprentissage aux branches plutôt qu'aux régions. Ses partisans veulent simplifier l'accès à la formation ; ses opposants craignent moins d'accompagnement.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "REN": 0,
+    "MODEM": 0,
+    "LR": 1,
+    "PS": 1,
+    "LFI": 1,
+    "PCF": 1
+   },
+   "actor": "Loi pour la liberté de choisir son avenir professionnel, adoptée en première lecture le 19 juin 2018 (349 pour, 171 contre).",
+   "nuance": "Vote de la législature 2017-2022 : seuls les groupes qui existent encore sous le même nom ou un nom proche sont placés (LaREM est devenu Renaissance) ; le RN n'avait pas de groupe et n'est pas placé. LR et la gauche ont voté contre pour des raisons en partie différentes : LR défendait notamment le rôle des régions dans l'apprentissage.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-15/vote_974"
+    },
+    {
+     "name": "Centre Inffo",
+     "url": "https://www.centre-inffo.fr/site-reforme/reforme-de-la-formation-et-de-lapprentissage-adoption-du-projet-de-loi-avenir-professionnel-a-lassemblee-nationale-en-premiere-lecture"
+    }
+   ],
+   "contexte": "La loi du 5 septembre 2018 crédite le compte personnel de formation de 500 € par an (800 € pour les moins qualifiés), ouvre l'apprentissage jusqu'à 29 ans et crée l'index de l'égalité femmes-hommes en entreprise. Les contrats d'apprentissage ont fortement augmenté depuis ; une participation de 100 € est demandée pour utiliser le compte formation depuis 2024.",
+   "split": {
+    "REN": [
+     299,
+     0,
+     1
+    ],
+    "MODEM": [
+     47,
+     0,
+     0
+    ],
+    "LR": [
+     102,
+     0,
+     0
+    ],
+    "PS": [
+     30,
+     0,
+     0
+    ],
+    "LFI": [
+     17,
+     0,
+     0
+    ],
+    "PCF": [
+     14,
+     0,
+     2
     ]
    }
   }
