@@ -1,5 +1,5 @@
 {
- "version": "2026-12-01",
+ "version": "2026-12-02",
  "parties": [
   {
    "id": "LFI",
@@ -10447,6 +10447,264 @@
      14,
      0,
      2
+    ]
+   }
+  },
+  {
+   "id": "fraudes-sociales-2026",
+   "theme": "argent",
+   "date": "7 avril 2026",
+   "situation": "Une loi permet de suspendre trois mois les allocations chômage sur indices sérieux de fraude et alourdit les peines pour faux arrêts maladie. Ses partisans veulent protéger les comptes publics ; ses opposants la jugent trop dure.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "RN": 0,
+    "REN": 0,
+    "LR": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "LIOT": 0,
+    "UDR": 0,
+    "LFI": 1,
+    "PS": 1,
+    "ECO": 1,
+    "PCF": 1
+   },
+   "actor": "Projet de loi relatif à la lutte contre les fraudes sociales et fiscales, adopté en première lecture le 7 avril 2026 (363 pour, 194 contre).",
+   "nuance": "LIOT a voté pour à la majorité, avec 8 abstentions. Les débats ont aussi porté sur les conditions d'examen du texte, jugées trop rapides par la gauche.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_6023"
+    },
+    {
+     "name": "LCP, 7 avril 2026",
+     "url": "https://lcp.fr/actualites/lutte-contre-les-fraudes-controles-sanctions-ce-que-contient-le-texte-mis-au-vote-ce"
+    },
+    {
+     "name": "CMS, analyse du texte",
+     "url": "https://cms.law/fr/fra/legal-updates/projet-de-loi-contre-les-fraudes-sociales-et-fiscales-l-assemblee-nationale-adopte-le-texte-en-premiere-lecture3"
+    }
+   ],
+   "contexte": "Le texte vise aussi la fraude fiscale : transmission automatique à la justice des redressements de plus de 100 000 €, délais de contrôle allongés, saisie possible des crypto-actifs. Le gouvernement en attend 1 à 2 milliards d'euros par an. Déjà voté par le Sénat en novembre 2025, il doit encore passer en commission mixte paritaire.",
+   "split": {
+    "RN": [
+     122,
+     0,
+     0
+    ],
+    "REN": [
+     87,
+     0,
+     0
+    ],
+    "LR": [
+     48,
+     0,
+     0
+    ],
+    "MODEM": [
+     36,
+     0,
+     0
+    ],
+    "HOR": [
+     32,
+     0,
+     0
+    ],
+    "LIOT": [
+     13,
+     1,
+     8
+    ],
+    "UDR": [
+     17,
+     0,
+     0
+    ],
+    "LFI": [
+     71,
+     0,
+     0
+    ],
+    "PS": [
+     69,
+     0,
+     0
+    ],
+    "ECO": [
+     35,
+     0,
+     0
+    ],
+    "PCF": [
+     17,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "logements-sociaux-25",
+   "theme": "logement",
+   "date": "26 septembre 2012",
+   "situation": "Les villes doivent compter 20 % de logements sociaux. Une loi porte ce seuil à 25 % et quintuple les pénalités. Ses partisans veulent plus de logements abordables ; ses opposants, la liberté des maires.",
+   "question": "Le seuil :",
+   "options": [
+    "Porté à 25 %",
+    "Rester à 20 %"
+   ],
+   "positions": {
+    "PS": 0,
+    "ECO": 0,
+    "PCF": 0,
+    "LR": 1
+   },
+   "actor": "Loi sur la mobilisation du foncier public et le logement social, adoptée en première lecture le 26 septembre 2012 (156 pour, 36 contre).",
+   "nuance": "Vote de la législature 2012-2017 : seuls les groupes qui ont une suite directe sont placés (l'UMP est devenue LR, le groupe socialiste est le PS, le groupe GDR celui des communistes, le groupe écologiste les Écologistes) ; le FN, sans groupe, n'est pas placé. Les communistes n'avaient que 2 votants. Peu de députés présents (192).",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-14/vote_20"
+    }
+   ],
+   "contexte": "La loi Duflot de janvier 2013 fixe l'objectif de 25 % de logements sociaux en 2025 dans les zones tendues et permet de céder des terrains de l'État avec une forte décote. Beaucoup de communes n'ont pas atteint l'objectif : la loi 3DS de 2022 a supprimé l'échéance de 2025 et fixé des rattrapages par période de trois ans.",
+   "split": {
+    "PS": [
+     144,
+     2,
+     0
+    ],
+    "ECO": [
+     8,
+     0,
+     0
+    ],
+    "PCF": [
+     2,
+     0,
+     0
+    ],
+    "LR": [
+     27,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "fausses-informations",
+   "theme": "societe",
+   "date": "3 juillet 2018",
+   "situation": "En campagne électorale, une loi permet à un juge de faire retirer en 48 heures une fausse information diffusée massivement en ligne. Ses partisans veulent protéger les élections ; ses opposants craignent pour la liberté d'expression.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "REN": 0,
+    "LR": 1,
+    "PS": 1,
+    "LFI": 1
+   },
+   "actor": "Loi relative à la lutte contre la manipulation de l'information, adoptée en première lecture le 3 juillet 2018 (52 pour, 22 contre).",
+   "nuance": "Vote de la législature 2017-2022 : seuls les groupes qui existent encore sous le même nom ou un nom proche sont placés (LaREM est devenu Renaissance) ; le RN n'avait pas de groupe et n'est pas placé. Très peu de votants : 2 socialistes, 4 LFI, 7 LR. Le MoDem était partagé et les communistes n'avaient qu'un votant : ils ne sont pas placés.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-15/vote_998"
+    }
+   ],
+   "contexte": "La loi du 22 décembre 2018 crée ce référé et permet au régulateur de l'audiovisuel de suspendre une chaîne contrôlée par un État étranger qui diffuse de fausses informations. Le référé est très peu utilisé : la première demande, en 2019, a été rejetée par le juge.",
+   "split": {
+    "REN": [
+     51,
+     0,
+     2
+    ],
+    "LR": [
+     7,
+     0,
+     0
+    ],
+    "PS": [
+     2,
+     0,
+     0
+    ],
+    "LFI": [
+     4,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "majorite-sexuelle-15",
+   "theme": "societe",
+   "date": "15 mai 2018",
+   "situation": "En 2018, la loi laisse le juge établir la contrainte quand un adulte a une relation sexuelle avec un mineur de moins de 15 ans. D'autres voulaient un viol automatique ; le gouvernement craignait une censure.",
+   "question": "Sous 15 ans :",
+   "options": [
+    "Toujours un viol",
+    "Le juge apprécie au cas par cas"
+   ],
+   "positions": {
+    "REN": 1,
+    "MODEM": 0,
+    "LR": 0,
+    "PS": 0,
+    "LFI": 0,
+    "PCF": 0
+   },
+   "actor": "Article 2 de la loi contre les violences sexuelles et sexistes, adopté le 15 mai 2018 (81 pour, 68 contre).",
+   "nuance": "Vote de la législature 2017-2022 : seuls les groupes qui existent encore sous le même nom ou un nom proche sont placés (LaREM est devenu Renaissance) ; le RN n'avait pas de groupe et n'est pas placé. Le vote portait sur l'article du gouvernement ; ceux qui l'ont rejeté réclamaient pour la plupart un seuil d'âge de non-consentement.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-15/vote_598"
+    }
+   ],
+   "contexte": "L'article de 2018 précisait seulement que la contrainte peut résulter de la différence d'âge. En avril 2021, une nouvelle loi a fixé un seuil : toute relation sexuelle entre un adulte et un mineur de moins de 15 ans est un viol, si l'écart d'âge dépasse cinq ans (18 ans en cas d'inceste).",
+   "split": {
+    "REN": [
+     80,
+     0,
+     0
+    ],
+    "MODEM": [
+     13,
+     1,
+     0
+    ],
+    "LR": [
+     16,
+     0,
+     0
+    ],
+    "PS": [
+     10,
+     0,
+     0
+    ],
+    "LFI": [
+     9,
+     0,
+     0
+    ],
+    "PCF": [
+     9,
+     0,
+     0
     ]
    }
   }
