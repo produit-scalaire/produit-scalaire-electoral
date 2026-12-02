@@ -1,5 +1,5 @@
 {
- "version": "2026-12-02",
+ "version": "2026-12-03",
  "parties": [
   {
    "id": "LFI",
@@ -10655,6 +10655,645 @@
     "PCF": [
      9,
      0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "programmation-militaire-2026",
+   "theme": "justice",
+   "date": "19 mai 2026",
+   "situation": "Le gouvernement propose 36 milliards d'euros de plus pour les armées d'ici 2030, et un état d'alerte permettant de déroger à certaines règles. Ses partisans invoquent les menaces ; ses opposants, le coût et des critères flous.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "RN": 0,
+    "UDR": 0,
+    "LR": 0,
+    "REN": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "LIOT": 0,
+    "PS": 0,
+    "LFI": 1,
+    "ECO": 1,
+    "PCF": 1
+   },
+   "actor": "Actualisation de la loi de programmation militaire 2024-2030, adoptée en première lecture le 19 mai 2026 (440 pour, 122 contre).",
+   "nuance": "Les communistes ont voté contre, avec 3 abstentions. Le texte a été définitivement adopté le 1er juillet 2026 (375 pour, 113 contre).",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_6736"
+    },
+    {
+     "name": "LCP, 19 mai 2026",
+     "url": "https://lcp.fr/actualites/36-milliards-supplementaires-pour-les-armees-les-deputes-ont-approuve-l-actualisation-de"
+    }
+   ],
+   "contexte": "L'actualisation porte les dépenses militaires prévues à 436 milliards d'euros sur 2024-2030. Elle crée un « état d'alerte de sécurité nationale », déclenché par décret en cas de menace grave, et remplace la Journée d'appel par une Journée de mobilisation. Le Parlement l'a définitivement adoptée en juillet 2026.",
+   "split": {
+    "RN": [
+     119,
+     0,
+     0
+    ],
+    "UDR": [
+     16,
+     0,
+     0
+    ],
+    "LR": [
+     47,
+     0,
+     0
+    ],
+    "REN": [
+     88,
+     0,
+     0
+    ],
+    "MODEM": [
+     37,
+     0,
+     0
+    ],
+    "HOR": [
+     35,
+     0,
+     0
+    ],
+    "LIOT": [
+     23,
+     0,
+     0
+    ],
+    "PS": [
+     64,
+     1,
+     0
+    ],
+    "LFI": [
+     71,
+     0,
+     0
+    ],
+    "ECO": [
+     36,
+     1,
+     1
+    ],
+    "PCF": [
+     14,
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "id": "jo-hiver-2030",
+   "theme": "environnement",
+   "date": "13 janvier 2026",
+   "situation": "Pour les Jeux d'hiver 2030 dans les Alpes, une loi assouplit des règles d'urbanisme et environnementales et prolonge la vidéosurveillance algorithmique. Ses partisans veulent tenir les délais ; ses opposants dénoncent les dégâts écologiques et le coût.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "RN": 0,
+    "UDR": 0,
+    "LR": 0,
+    "REN": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "LIOT": 0,
+    "PS": 0,
+    "LFI": 1,
+    "ECO": 1
+   },
+   "actor": "Projet de loi relatif aux Jeux olympiques et paralympiques de 2030, adopté le 13 janvier 2026 (403 pour, 99 contre, 18 abstentions).",
+   "nuance": "Les communistes se sont abstenus en majorité (9 abstentions, 5 contre) : ils ne sont pas placés.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_4963"
+    },
+    {
+     "name": "Banque des territoires, 14 janvier 2026",
+     "url": "https://www.banquedesterritoires.fr/jeux-olympiques-et-paralympiques-2030-le-projet-de-loi-adopte-lassemblee-nationale"
+    }
+   ],
+   "contexte": "Le texte reprend le modèle des lois pour Paris 2024 : dérogations en urbanisme, environnement et participation du public, et vidéosurveillance algorithmique prolongée jusqu'à fin 2027. L'État prévoit 362 millions d'euros et les régions hôtes 184 millions. La loi a été définitivement adoptée le 3 février 2026.",
+   "split": {
+    "RN": [
+     118,
+     0,
+     0
+    ],
+    "UDR": [
+     16,
+     0,
+     0
+    ],
+    "LR": [
+     44,
+     0,
+     0
+    ],
+    "REN": [
+     82,
+     0,
+     0
+    ],
+    "MODEM": [
+     34,
+     0,
+     0
+    ],
+    "HOR": [
+     30,
+     0,
+     3
+    ],
+    "LIOT": [
+     17,
+     0,
+     2
+    ],
+    "PS": [
+     54,
+     1,
+     4
+    ],
+    "LFI": [
+     66,
+     0,
+     0
+    ],
+    "ECO": [
+     27,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "hydroelectricite",
+   "theme": "environnement",
+   "date": "17 juin 2026",
+   "situation": "Un conflit avec Bruxelles bloque l'investissement dans les barrages. Une loi remplace leurs concessions par des autorisations et oblige EDF à vendre une part de leur production. Ses partisans veulent investir ; ses opposants craignent une privatisation.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "UDR": 0,
+    "LR": 0,
+    "REN": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "LIOT": 0,
+    "PS": 0,
+    "PCF": 0,
+    "LFI": 1
+   },
+   "actor": "Proposition de loi sur la relance de l'hydroélectricité, définitivement adoptée le 17 juin 2026 (290 pour, 59 contre, 116 abstentions).",
+   "nuance": "Le RN et les Écologistes se sont abstenus : ils ne sont pas placés. Au Sénat, des écologistes ont craint qu'EDF doive céder trop de volumes.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_7409"
+    },
+    {
+     "name": "Banque des territoires, 18 juin 2026",
+     "url": "https://www.banquedesterritoires.fr/relance-de-lhydroelectricite-la-proposition-de-loi-definitivement-adoptee"
+    }
+   ],
+   "contexte": "Les 340 installations de plus de 4,5 MW passent d'un régime de concession à un régime d'autorisation, sans cession des ouvrages ; les exploitants actuels obtiennent un droit de 70 ans. Pendant 20 ans, EDF met aux enchères des capacités virtuelles, au moins 40 % de la capacité installée. La loi a été publiée au Journal officiel.",
+   "split": {
+    "UDR": [
+     17,
+     0,
+     0
+    ],
+    "LR": [
+     36,
+     0,
+     0
+    ],
+    "REN": [
+     75,
+     0,
+     0
+    ],
+    "MODEM": [
+     29,
+     0,
+     0
+    ],
+    "HOR": [
+     34,
+     0,
+     0
+    ],
+    "LIOT": [
+     18,
+     0,
+     0
+    ],
+    "PS": [
+     60,
+     0,
+     0
+    ],
+    "PCF": [
+     16,
+     0,
+     0
+    ],
+    "LFI": [
+     59,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "antisemitisme-universite",
+   "theme": "societe",
+   "date": "2 juillet 2025",
+   "situation": "Après une hausse des actes antisémites, une loi impose dans les universités une formation, le signalement des actes et une section disciplinaire par région. Ses partisans veulent protéger les étudiants ; ses opposants jugent ces sanctions arbitraires.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "RN": 0,
+    "UDR": 0,
+    "LR": 0,
+    "REN": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "LIOT": 0,
+    "PS": 0,
+    "LFI": 1,
+    "PCF": 1
+   },
+   "actor": "Proposition de loi contre l'antisémitisme dans l'enseignement supérieur, définitivement adoptée le 2 juillet 2025 (366 pour, 88 contre).",
+   "nuance": "Les Écologistes étaient partagés (4 pour, 11 contre, 7 abstentions) : ils ne sont pas placés. Les communistes ont voté contre (12 contre, 3 pour). La gauche regrettait aussi l'absence de moyens financiers.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_2880"
+    },
+    {
+     "name": "LCP, mai 2025",
+     "url": "https://lcp.fr/actualites/lutte-contre-l-antisemitisme-dans-l-enseignement-superieur-la-proposition-de-loi-adoptee"
+    }
+   ],
+   "contexte": "Le texte, venu du Sénat, rend obligatoire une formation à la lutte contre l'antisémitisme et le racisme, crée une mission « égalité et diversité » dans chaque établissement et oblige à signaler les actes antisémites. Une section disciplinaire commune par région académique juge les étudiants poursuivis. Il a été adopté définitivement après accord entre députés et sénateurs.",
+   "split": {
+    "RN": [
+     117,
+     0,
+     0
+    ],
+    "UDR": [
+     14,
+     0,
+     0
+    ],
+    "LR": [
+     40,
+     0,
+     0
+    ],
+    "REN": [
+     79,
+     0,
+     0
+    ],
+    "MODEM": [
+     23,
+     0,
+     0
+    ],
+    "HOR": [
+     29,
+     0,
+     0
+    ],
+    "LIOT": [
+     17,
+     0,
+     0
+    ],
+    "PS": [
+     35,
+     0,
+     0
+    ],
+    "LFI": [
+     65,
+     0,
+     0
+    ],
+    "PCF": [
+     12,
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "loi-montagne-2026",
+   "theme": "services",
+   "date": "20 juillet 2026",
+   "situation": "Une loi adapte la carte scolaire en montagne, facilite le stockage de l'eau en retenues et assouplit les règles de construction. Ses partisans veulent garder des villages vivants ; ses opposants craignent bétonisation et dégâts écologiques.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "RN": 0,
+    "UDR": 0,
+    "LR": 0,
+    "REN": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "LIOT": 0,
+    "PS": 0,
+    "PCF": 0,
+    "LFI": 1,
+    "ECO": 1
+   },
+   "actor": "Proposition de loi pour une montagne vivante et souveraine, définitivement adoptée le 20 juillet 2026 (376 pour, 92 contre).",
+   "nuance": "Le texte était porté par des députés de presque tous les bords. Les Insoumis dénonçaient un modèle « productiviste » ; les Écologistes, l'élargissement de l'urbanisation.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_8421"
+    },
+    {
+     "name": "Banque des territoires, 18 mai 2026",
+     "url": "https://www.banquedesterritoires.fr/la-proposition-de-loi-montagne-franchit-une-premiere-etape-lassemblee"
+    },
+    {
+     "name": "Maire-info, 2 septembre 2026",
+     "url": "https://www.maire-info.com/montagne/acte-iii-de-la-loi-montagne-ce-que-doivent-retenir-les-maires-article-31027"
+    }
+   ],
+   "contexte": "Cet « acte III » de la loi Montagne adapte les seuils de fermeture de classes, crée des retenues d'eau « multiusages » et assouplit la continuité du bâti ; il autorise aussi la reconstruction de chalets d'alpage en ruine. Validée par le Conseil constitutionnel, la loi a été publiée au Journal officiel le 19 août 2026.",
+   "split": {
+    "RN": [
+     97,
+     0,
+     0
+    ],
+    "UDR": [
+     17,
+     0,
+     0
+    ],
+    "LR": [
+     48,
+     0,
+     0
+    ],
+    "REN": [
+     66,
+     0,
+     0
+    ],
+    "MODEM": [
+     35,
+     0,
+     0
+    ],
+    "HOR": [
+     33,
+     0,
+     0
+    ],
+    "LIOT": [
+     19,
+     0,
+     2
+    ],
+    "PS": [
+     42,
+     0,
+     1
+    ],
+    "PCF": [
+     14,
+     0,
+     0
+    ],
+    "LFI": [
+     63,
+     0,
+     0
+    ],
+    "ECO": [
+     29,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "ondam-2026",
+   "theme": "sante",
+   "date": "12 novembre 2025",
+   "situation": "Pour 2026, le gouvernement limite la hausse des dépenses d'assurance maladie à 1,6 %, contre 4 % de hausse naturelle. Ses partisans veulent réduire le déficit ; ses opposants jugent l'objectif intenable pour les hôpitaux.",
+   "question": "Cet objectif de dépenses :",
+   "options": [
+    "Le maintenir",
+    "Le supprimer"
+   ],
+   "positions": {
+    "REN": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "LR": 0,
+    "LIOT": 0,
+    "UDR": 0,
+    "PS": 0,
+    "RN": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PCF": 1
+   },
+   "actor": "Amendements de suppression de l'article fixant l'objectif de dépenses d'assurance maladie (Ondam) 2026, rejetés le 12 novembre 2025 (174 pour, 189 contre).",
+   "nuance": "Voter contre la suppression ne valait pas soutien au chiffre : le gouvernement a ensuite fait relever l'objectif autour de 3 %. Les communistes ont voté la suppression (6 pour, 3 contre).",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3691"
+    },
+    {
+     "name": "LCP, budget de la Sécu définitivement adopté",
+     "url": "https://lcp.fr/actualites/les-principales-mesures-du-budget-de-la-secu-definitivement-adopte-par-l-assemblee"
+    }
+   ],
+   "contexte": "L'Ondam fixe chaque année le plafond des dépenses de l'assurance maladie : soins de ville, hôpitaux, médicaments. Le projet initial prévoyait +1,6 % ; pendant les débats, le gouvernement l'a relevé à environ +3 %. Le budget de la Sécurité sociale a été définitivement adopté le 16 décembre 2025.",
+   "split": {
+    "REN": [
+     53,
+     0,
+     0
+    ],
+    "MODEM": [
+     23,
+     0,
+     0
+    ],
+    "HOR": [
+     17,
+     0,
+     0
+    ],
+    "LR": [
+     24,
+     0,
+     0
+    ],
+    "LIOT": [
+     7,
+     0,
+     0
+    ],
+    "UDR": [
+     7,
+     1,
+     0
+    ],
+    "PS": [
+     51,
+     0,
+     0
+    ],
+    "RN": [
+     89,
+     0,
+     0
+    ],
+    "LFI": [
+     52,
+     0,
+     0
+    ],
+    "ECO": [
+     25,
+     2,
+     0
+    ],
+    "PCF": [
+     6,
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "contribution-ue",
+   "theme": "argent",
+   "date": "13 novembre 2025",
+   "situation": "Pour 2026, la France doit verser 28,8 milliards d'euros au budget de l'Union européenne, 5,7 milliards de plus qu'en 2025. Ses partisans y voient un engagement européen ; ses opposants une charge trop lourde.",
+   "question": "Cette contribution :",
+   "options": [
+    "La voter",
+    "La refuser"
+   ],
+   "positions": {
+    "PS": 0,
+    "ECO": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "LFI": 1,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Article 45 du budget 2026 (contribution française à l'Union européenne), adopté le 13 novembre 2025 (178 pour, 155 contre).",
+   "nuance": "Les communistes n'avaient que 4 votants (contre) : ils ne sont pas placés. LR a voté pour (13 pour, 2 contre). Un amendement plafonnant la contribution au niveau de 2025 avait été rejeté juste avant.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3722"
+    },
+    {
+     "name": "Intervention du ministre délégué à l'Europe, novembre 2025",
+     "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/discussions-sur-le-projet-de-loi-de-finances-pour-2026-premiere-partie-article-45-et-debat-sur-le"
+    }
+   ],
+   "contexte": "Chaque État verse au budget européen une contribution calculée surtout sur sa richesse nationale ; la France reçoit en retour des fonds, notamment agricoles et régionaux. Le gouvernement expliquait la hausse par le rattrapage des crédits de cohésion. Le budget 2026 a été adopté en février 2026, après un recours au 49.3.",
+   "split": {
+    "PS": [
+     47,
+     0,
+     0
+    ],
+    "ECO": [
+     22,
+     0,
+     1
+    ],
+    "LIOT": [
+     8,
+     0,
+     0
+    ],
+    "MODEM": [
+     17,
+     0,
+     0
+    ],
+    "REN": [
+     50,
+     0,
+     0
+    ],
+    "HOR": [
+     18,
+     1,
+     0
+    ],
+    "LR": [
+     13,
+     2,
+     0
+    ],
+    "LFI": [
+     40,
+     0,
+     0
+    ],
+    "UDR": [
+     10,
+     0,
+     0
+    ],
+    "RN": [
+     97,
+     1,
      0
     ]
    }
