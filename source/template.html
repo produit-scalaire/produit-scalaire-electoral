@@ -31,6 +31,8 @@ p{margin:0}
 .subtabs button{font-size:14px}
 .subpanel{display:flex;flex-direction:column;gap:14px}
 .subpanel[hidden]{display:none}
+.subwrap{display:flex;flex-direction:column;gap:14px}
+#dep-q{display:block;width:100%;margin-top:6px;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
 .card.notice{border-left:4px solid var(--accent,currentColor)}
 .card.notice p{margin:0;font-family:var(--read);line-height:1.5}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0}
@@ -379,6 +381,41 @@ function calcRows(pid){
   box.innerHTML=rows+`<div class="csum"><span>Somme : <b>${num>0?"+":""}${Math.round(num*10)/10}</b> sur ${den} possibles</span><span>Alignement : <b>${pct===null?"–":pct+" %"}</b></span></div>`;
   box.querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>editAnswer(+b.dataset.edit));
 }
+/* Députés en fonction : votes nominatifs des scrutins publics depuis 2022 (DATA.deputes, voir deputes.py).
+   Seuls comptent les votes pour ou contre ; absence et abstention ne comptent pas. */
+const DEP_MIN=3,DEP_PRIOR=4;
+function depMin(k){return Math.max(DEP_MIN,Math.ceil(k/4));}
+function depScores(){
+  const D=DATA.deputes;if(!D)return {k:0,rows:[]};
+  const ans=S.answers.filter(a=>a.choice!==null&&a.w>0&&D.votes[a.id]);
+  const rows=D.deputes.map((d,i)=>({i,nom:d[0],g:d[1],dept:d[2],num:0,den:0,n:0,same:0}));
+  for(const a of ans){const [po,v]=D.votes[a.id];for(let i=0;i<v.length;i++){const c=v[i];if(c===".")continue;
+    const opt=c==="P"?po:1-po,ag=a.choice===opt?1:-1,r=rows[i];r.num+=a.w*ag;r.den+=a.w;r.n++;if(ag>0)r.same++;}}
+  rows.forEach(r=>{r.s=r.den?r.num/(r.den+DEP_PRIOR):null;r.pct=r.den?Math.round((r.num/r.den+1)*50):null;});
+  const m=depMin(ans.length);
+  return {k:ans.length,m,rows:rows.filter(r=>r.n>=m).sort((a,b)=>b.s-a.s||b.n-a.n)};
+}
+function depName(g){const p=DATA.parties.find(x=>x.id===g);return p?p.name:"Non inscrit";}
+function depRows(list){return list.map((r,k)=>`<div class="bar ${k===0&&r.s>0?"top":""}"><span class="name">${esc(r.nom)}</span>
+  <span class="track"><i style="width:${r.pct}%"></i></span><span class="val">${r.pct} %</span>
+  <small>${esc(depName(r.g))}${r.dept?" · "+esc(r.dept):""} · même choix sur ${r.same} des ${r.n} votes en commun</small></div>`).join("");}
+function deputesHTML(){
+  const D=DATA.deputes;if(!D)return "";
+  const {k,m,rows}=depScores();
+  const intro=`<p class="label">Les ${D.deputes.length} députés en fonction, comparés à vos réponses sur les questions issues d'un scrutin public depuis 2022 : l'Assemblée nationale publie le vote de chaque député. Seuls comptent les votes pour ou contre ; un député absent ou abstenu sur une question n'est ni rapproché ni éloigné de vous. Source : données ouvertes de l'Assemblée nationale, mises en forme par <a href="https://github.com/Fasterious/jevotequi" target="_blank" rel="noopener">Je vote qui ?</a>. Pour figurer ici, un député doit avoir voté sur au moins ${m} de ces questions (un quart d'entre elles, et au moins ${DEP_MIN}). Le classement favorise aussi les députés qui partagent le plus de votes avec vous.</p>`;
+  if(k<DEP_MIN)return `<div class="card"><h3>Les députés qui votent comme vous</h3>${intro}<p>Vous avez répondu à ${k} question${k>1?"s":""} de ce type. Répondez-en au moins ${DEP_MIN} pour voir les députés les plus proches.</p></div>`;
+  return `<div class="card"><h3>Les députés qui votent comme vous</h3>${intro}
+    <p class="label">${k} de vos réponses portent sur un vote nominatif.</p>
+    <div class="bars">${depRows(rows.slice(0,10))}</div>
+    <label class="label">Chercher un député (nom ou département) <input id="dep-q" type="search" autocomplete="off"></label>
+    <div class="bars" id="dep-res" aria-live="polite"></div></div>`;
+}
+function bindDeputes(){const inp=document.getElementById("dep-q");if(!inp)return;const {m,rows}=depScores(),all=DATA.deputes.deputes;
+  const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+  inp.oninput=()=>{const s=norm(inp.value.trim()),out=document.getElementById("dep-res");if(s.length<2){out.innerHTML="";return;}
+    const hit=rows.filter(r=>norm(r.nom+" "+r.dept).includes(s)).slice(0,10);
+    const miss=all.filter(d=>norm(d[0]+" "+d[2]).includes(s)&&!rows.some(r=>r.nom===d[0])).slice(0,5);
+    out.innerHTML=depRows(hit)+miss.map(d=>`<p class="label">${esc(d[0])} : moins de ${m} votes en commun avec vos réponses.</p>`).join("")||`<p class="label">Aucun député trouvé.</p>`;};}
 function renderResults(){
   const all=scores(),answered=S.answers.filter(a=>a.choice!==null);
   if(!answered.length){app.innerHTML=`<h2>Aucune réponse pour l'instant</h2><button class="btn primary" id="again">Recommencer</button>`;document.getElementById("again").onclick=renderStart;return;}
@@ -390,6 +427,8 @@ function renderResults(){
   <h1>${best.s!==null&&best.s>0?`Le plus proche de vous&nbsp;: ${esc(best.p.name)}`:"Aucun parti ne se détache"}</h1>
   <p><span class="pill ${cl}">${ct}</span> <span class="label">${cd}</span></p>
   ${guessHTML(all)}
+  <div class="subwrap"><nav class="tabs subtabs" role="tablist" aria-label="Comparer avec"><button role="tab" data-sub="partis" aria-selected="true">Les partis</button><button role="tab" data-sub="deputes" aria-selected="false">Les députés</button></nav>
+  <div class="subpanel" data-subpanel="partis">
   <div class="card">
     <h3>Alignement global</h3>
     <p class="label">100&nbsp;% : mêmes choix sur toutes les questions communes. 50&nbsp;% : neutre. 0&nbsp;% : choix opposés. Le classement tient aussi compte du nombre de vos réponses où la position du parti est connue : un parti connu sur peu de questions peut être classé sous un parti au pourcentage plus bas.</p>
@@ -397,6 +436,8 @@ function renderResults(){
       <span class="track"><i style="width:${o.pct??0}%"></i></span><span class="val">${o.pct===null?"–":o.pct+" %"}</span>
       <small>${o.n?`même choix sur ${o.same} des ${o.n} question${o.n>1?"s":""} où sa position est connue`:"position inconnue sur vos réponses"}</small></div>`).join("")}</div>
   </div>
+  </div>
+  <div class="subpanel" data-subpanel="deputes" hidden>${deputesHTML()}</div></div>
   <div class="card">
     <h3>Vos réponses, question par question</h3>
     <p class="label">Pour chaque question, votre importance multipliée par l'accord (+1 même choix, −1 choix opposé). Quand un groupe s'est divisé, l'accord est multiplié par sa cohésion : la part de ses députés qui ont voté comme lui, moins celle qui a voté contre. La somme, rapportée au total possible, donne le pourcentage. Touchez une question pour voir le contexte, les sources et changer votre réponse.</p>
@@ -422,6 +463,7 @@ function renderResults(){
     try{await navigator.clipboard.writeText(url);msg.textContent="Lien copié : "+url;}catch(_){msg.textContent=url;}};
   const m=document.getElementById("more");if(m)m.onclick=()=>{S.target=DATA.questions.length;S.cur=pickNext();renderQuestion();};
   document.getElementById("again").onclick=renderStart;
+  bindDeputes();
   const cs=document.getElementById("calc-p");if(cs){cs.onchange=()=>calcRows(cs.value);calcRows(cs.value);}
   app.querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>editAnswer(+b.dataset.edit));
   scrollTo({top:0});

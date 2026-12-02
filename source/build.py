@@ -4,6 +4,8 @@ ROOT='/mnt/project-files/comparateur/'
 here=os.path.dirname(os.path.abspath(__file__))
 t=open(os.path.join(here,'template.html')).read()
 d=json.load(open(os.path.join(here,'questions.json')))
+_dv=os.path.join(here,'deputes_votes.json')
+if os.path.exists(_dv): d['deputes']=json.load(open(_dv))  # votes nominatifs (deputes.py)
 data=json.dumps(d,ensure_ascii=False).replace('</','<\\/')
 
 def inline(s):
