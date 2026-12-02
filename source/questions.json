@@ -10599,55 +10599,6 @@
    }
   },
   {
-   "id": "fausses-informations",
-   "theme": "societe",
-   "date": "3 juillet 2018",
-   "situation": "En campagne électorale, une loi permet à un juge de faire retirer en 48 heures une fausse information diffusée massivement en ligne. Ses partisans veulent protéger les élections ; ses opposants craignent pour la liberté d'expression.",
-   "question": "Cette loi :",
-   "options": [
-    "L'adopter",
-    "La rejeter"
-   ],
-   "positions": {
-    "REN": 0,
-    "LR": 1,
-    "PS": 1,
-    "LFI": 1
-   },
-   "actor": "Loi relative à la lutte contre la manipulation de l'information, adoptée en première lecture le 3 juillet 2018 (52 pour, 22 contre).",
-   "nuance": "Vote de la législature 2017-2022 : seuls les groupes qui existent encore sous le même nom ou un nom proche sont placés (LaREM est devenu Renaissance) ; le RN n'avait pas de groupe et n'est pas placé. Très peu de votants : 2 socialistes, 4 LFI, 7 LR. Le MoDem était partagé et les communistes n'avaient qu'un votant : ils ne sont pas placés.",
-   "reliability": 2,
-   "sources": [
-    {
-     "name": "Datan, détail du scrutin",
-     "url": "https://datan.fr/votes/legislature-15/vote_998"
-    }
-   ],
-   "contexte": "La loi du 22 décembre 2018 crée ce référé et permet au régulateur de l'audiovisuel de suspendre une chaîne contrôlée par un État étranger qui diffuse de fausses informations. Le référé est très peu utilisé : la première demande, en 2019, a été rejetée par le juge.",
-   "split": {
-    "REN": [
-     51,
-     0,
-     2
-    ],
-    "LR": [
-     7,
-     0,
-     0
-    ],
-    "PS": [
-     2,
-     0,
-     0
-    ],
-    "LFI": [
-     4,
-     0,
-     0
-    ]
-   }
-  },
-  {
    "id": "majorite-sexuelle-15",
    "theme": "societe",
    "date": "15 mai 2018",
