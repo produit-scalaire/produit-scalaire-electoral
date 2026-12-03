@@ -1,5 +1,5 @@
 {
- "version": "2026-12-03",
+ "version": "2026-12-04",
  "parties": [
   {
    "id": "LFI",
@@ -1476,18 +1476,78 @@
     "LR": 0,
     "UDR": 0,
     "RN": 0,
-    "LIOT": 0
+    "LIOT": 0,
+    "PS": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "MODEM": 1
    },
-   "actor": "Amendement LR au budget de la Sécurité sociale 2026, adopté avec les voix de Renaissance, Horizons, LR, l'UDR, le RN et LIOT.",
-   "nuance": "Le vote de la gauche et du MoDem n'est pas détaillé dans la source.",
+   "actor": "Amendement au budget de la Sécurité sociale 2026, adopté le 6 novembre 2025 (139 pour, 83 contre).",
+   "nuance": "Le MoDem a voté contre (8 contre, 2 pour). LIOT (3 pour, 1 contre) et les communistes (2 votants) étaient peu nombreux en séance.",
    "reliability": 2,
    "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3492"
+    },
     {
      "name": "iFRAP, « Budget 2026 : qui vote quoi », 18-21 novembre 2025",
      "url": "https://www.ifrap.org/budget-et-fiscalite/principaux-amendements-au-budget-2026-qui-vote-quoi"
     }
    ],
-   "contexte": "Les entreprises de 20 à 249 salariés bénéficient d'une déduction de cotisations patronales sur chaque heure supplémentaire. L'amendement proposait de l'étendre aux entreprises de 250 salariés et plus."
+   "contexte": "Les entreprises de 20 à 249 salariés bénéficient d'une déduction de cotisations patronales sur chaque heure supplémentaire. L'amendement proposait de l'étendre aux entreprises de 250 salariés et plus.",
+   "split": {
+    "REN": [
+     38,
+     0,
+     3
+    ],
+    "HOR": [
+     13,
+     0,
+     0
+    ],
+    "LR": [
+     12,
+     0,
+     0
+    ],
+    "UDR": [
+     8,
+     0,
+     0
+    ],
+    "RN": [
+     63,
+     0,
+     0
+    ],
+    "LIOT": [
+     3,
+     1,
+     0
+    ],
+    "PS": [
+     40,
+     0,
+     0
+    ],
+    "LFI": [
+     23,
+     0,
+     0
+    ],
+    "ECO": [
+     9,
+     0,
+     0
+    ],
+    "MODEM": [
+     8,
+     2,
+     0
+    ]
+   }
   },
   {
    "id": "titres-resto",
@@ -1507,18 +1567,82 @@
     "MODEM": 1,
     "HOR": 1,
     "LR": 1,
-    "LIOT": 1
+    "LIOT": 1,
+    "REN": 0,
+    "UDR": 0,
+    "RN": 0
    },
-   "actor": "Le gouvernement proposait cette taxe de 8 %. Un amendement PS au budget de la Sécurité sociale 2026 l'a supprimée, avec tous les groupes sauf le RN, l'UDR et Renaissance.",
-   "nuance": "La position exacte du RN, de l'UDR et de Renaissance n'est pas détaillée dans la source : ils ne sont pas placés.",
+   "actor": "Le gouvernement proposait cette taxe de 8 %. Un amendement au budget de la Sécurité sociale 2026 l'a supprimée le 6 novembre 2025 (152 pour, 111 contre).",
+   "nuance": "L'amendement réécrivait l'article : voter contre pouvait aussi signifier vouloir le supprimer en entier, pas soutenir la taxe. LR a voté la suppression de la taxe à la majorité (10 pour, 5 contre).",
    "reliability": 2,
    "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3458"
+    },
     {
      "name": "iFRAP, « Budget 2026 : qui vote quoi », 18-21 novembre 2025",
      "url": "https://www.ifrap.org/budget-et-fiscalite/principaux-amendements-au-budget-2026-qui-vote-quoi"
     }
    ],
-   "contexte": "Les titres-restaurant et chèques-vacances financés par l'employeur sont en grande partie exonérés de cotisations sociales. Le budget de la Sécurité sociale proposait de leur appliquer une contribution patronale de 8 %, pour environ un milliard d'euros de recettes."
+   "contexte": "Les titres-restaurant et chèques-vacances financés par l'employeur sont en grande partie exonérés de cotisations sociales. Le budget de la Sécurité sociale proposait de leur appliquer une contribution patronale de 8 %, pour environ un milliard d'euros de recettes.",
+   "split": {
+    "LFI": [
+     29,
+     0,
+     0
+    ],
+    "PS": [
+     47,
+     0,
+     0
+    ],
+    "ECO": [
+     17,
+     0,
+     0
+    ],
+    "PCF": [
+     4,
+     0,
+     0
+    ],
+    "MODEM": [
+     13,
+     0,
+     0
+    ],
+    "HOR": [
+     7,
+     0,
+     0
+    ],
+    "LR": [
+     10,
+     5,
+     0
+    ],
+    "LIOT": [
+     3,
+     0,
+     1
+    ],
+    "REN": [
+     31,
+     9,
+     0
+    ],
+    "UDR": [
+     7,
+     0,
+     0
+    ],
+    "RN": [
+     68,
+     12,
+     1
+    ]
+   }
   },
   {
    "id": "superdividendes",
@@ -1534,18 +1658,68 @@
     "LFI": 0,
     "PS": 0,
     "ECO": 0,
-    "PCF": 0
+    "PCF": 0,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1
    },
-   "actor": "Amendement LFI au budget 2026, adopté grâce aux voix de la gauche et à l'abstention du RN.",
-   "nuance": "Le RN s'est abstenu. Le vote des autres groupes n'est pas détaillé dans la source.",
+   "actor": "Amendement au budget 2026, adopté le 29 octobre 2025 (71 pour, 63 contre, 40 abstentions).",
+   "nuance": "Le RN s'est abstenu (39 abstentions), ce qui a permis l'adoption. LIOT et l'UDR comptaient moins de 5 votants : ils ne sont pas placés.",
    "reliability": 2,
    "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3242"
+    },
     {
      "name": "iFRAP, « Budget 2026 : qui vote quoi », 18-21 novembre 2025",
      "url": "https://www.ifrap.org/budget-et-fiscalite/principaux-amendements-au-budget-2026-qui-vote-quoi"
     }
    ],
-   "contexte": "L'amendement crée une taxe sur les dividendes des grandes entreprises lorsqu'ils dépassent nettement leur niveau moyen des années précédentes, avec un taux progressif de 20 à 33 %."
+   "contexte": "L'amendement crée une taxe sur les dividendes des grandes entreprises lorsqu'ils dépassent nettement leur niveau moyen des années précédentes, avec un taux progressif de 20 à 33 %.",
+   "split": {
+    "LFI": [
+     25,
+     0,
+     0
+    ],
+    "PS": [
+     23,
+     0,
+     0
+    ],
+    "ECO": [
+     19,
+     0,
+     0
+    ],
+    "PCF": [
+     3,
+     0,
+     0
+    ],
+    "MODEM": [
+     11,
+     0,
+     0
+    ],
+    "REN": [
+     24,
+     0,
+     0
+    ],
+    "HOR": [
+     10,
+     0,
+     0
+    ],
+    "LR": [
+     10,
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "fortune-improductive",
@@ -1560,18 +1734,81 @@
    "positions": {
     "MODEM": 0,
     "RN": 0,
-    "PS": 0
+    "PS": 0,
+    "LIOT": 0,
+    "LFI": 1,
+    "ECO": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1,
+    "UDR": 1
    },
-   "actor": "Amendement du MoDem au budget 2026, adopté avec les voix du RN, du PS et du MoDem.",
-   "nuance": "Le vote des autres groupes n'est pas détaillé dans la source.",
+   "actor": "Amendement au budget 2026, adopté le 31 octobre 2025 (163 pour, 150 contre).",
+   "nuance": "LFI et les Écologistes ont voté contre, comme le bloc central et la droite ; leur vote ne vaut pas soutien à l'impôt actuel, la gauche défendant d'autres formes d'impôt sur la fortune. Les communistes étaient partagés (4 contre, 3 abstentions).",
    "reliability": 2,
    "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3314"
+    },
     {
      "name": "iFRAP, « Budget 2026 : qui vote quoi », 18-21 novembre 2025",
      "url": "https://www.ifrap.org/budget-et-fiscalite/principaux-amendements-au-budget-2026-qui-vote-quoi"
     }
    ],
-   "contexte": "Depuis 2018, l'impôt sur la fortune immobilière (IFI) ne porte que sur l'immobilier. L'amendement le transforme en impôt sur la « fortune improductive », qui inclurait aussi l'or, les cryptomonnaies, les objets de luxe et certaines assurances-vie, au taux unique de 1 %."
+   "contexte": "Depuis 2018, l'impôt sur la fortune immobilière (IFI) ne porte que sur l'immobilier. L'amendement le transforme en impôt sur la « fortune improductive », qui inclurait aussi l'or, les cryptomonnaies, les objets de luxe et certaines assurances-vie, au taux unique de 1 %.",
+   "split": {
+    "MODEM": [
+     19,
+     0,
+     1
+    ],
+    "RN": [
+     86,
+     0,
+     0
+    ],
+    "PS": [
+     49,
+     0,
+     0
+    ],
+    "LIOT": [
+     6,
+     0,
+     1
+    ],
+    "LFI": [
+     33,
+     0,
+     0
+    ],
+    "ECO": [
+     25,
+     0,
+     1
+    ],
+    "REN": [
+     46,
+     0,
+     4
+    ],
+    "HOR": [
+     12,
+     1,
+     0
+    ],
+    "LR": [
+     24,
+     0,
+     0
+    ],
+    "UDR": [
+     5,
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "holdings",
@@ -1588,18 +1825,85 @@
     "HOR": 0,
     "LR": 0,
     "UDR": 0,
-    "RN": 0
+    "RN": 0,
+    "MODEM": 1,
+    "PS": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PCF": 1,
+    "LIOT": 1
    },
-   "actor": "Amendement LR au budget 2026, adopté avec Renaissance, Horizons, LR, l'UDR et le RN : il limite la taxe aux biens de luxe, ce qui la vide presque de sa substance.",
-   "nuance": "La seconde option correspond à la version initiale du gouvernement. Le vote de la gauche et du MoDem n'est pas détaillé dans la source.",
+   "actor": "Amendement au budget 2026, adopté le 31 octobre 2025 (207 pour, 185 contre) : il limite la taxe aux biens de luxe.",
+   "nuance": "La seconde option correspond à la version initiale du gouvernement. Le MoDem, membre du bloc central, a voté contre.",
    "reliability": 2,
    "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3290"
+    },
     {
      "name": "iFRAP, « Budget 2026 : qui vote quoi », 18-21 novembre 2025",
      "url": "https://www.ifrap.org/budget-et-fiscalite/principaux-amendements-au-budget-2026-qui-vote-quoi"
     }
    ],
-   "contexte": "Une holding patrimoniale est une société qui détient les biens d'une famille, ce qui peut réduire l'impôt sur leurs revenus. Le budget prévoyait de taxer les actifs de ces sociétés qui ne servent pas à une activité économique. Un amendement a limité la taxe aux seuls biens de luxe."
+   "contexte": "Une holding patrimoniale est une société qui détient les biens d'une famille, ce qui peut réduire l'impôt sur leurs revenus. Le budget prévoyait de taxer les actifs de ces sociétés qui ne servent pas à une activité économique. Un amendement a limité la taxe aux seuls biens de luxe. La loi de finances promulguée en février 2026 a retenu cette version recentrée, au taux de 20 %.",
+   "split": {
+    "REN": [
+     61,
+     0,
+     2
+    ],
+    "HOR": [
+     20,
+     0,
+     0
+    ],
+    "LR": [
+     23,
+     0,
+     0
+    ],
+    "UDR": [
+     6,
+     0,
+     0
+    ],
+    "RN": [
+     94,
+     0,
+     0
+    ],
+    "MODEM": [
+     17,
+     0,
+     0
+    ],
+    "PS": [
+     55,
+     0,
+     0
+    ],
+    "LFI": [
+     61,
+     0,
+     0
+    ],
+    "ECO": [
+     36,
+     0,
+     0
+    ],
+    "PCF": [
+     8,
+     0,
+     0
+    ],
+    "LIOT": [
+     7,
+     1,
+     0
+    ]
+   }
   },
   {
    "id": "csg-capital",
@@ -1617,18 +1921,78 @@
     "ECO": 0,
     "PCF": 0,
     "MODEM": 0,
-    "REN": 0
+    "REN": 0,
+    "HOR": 1,
+    "LR": 1,
+    "UDR": 1,
+    "RN": 1
    },
-   "actor": "Amendement PS au budget de la Sécurité sociale 2026, adopté avec la gauche, le MoDem et Renaissance.",
-   "nuance": "Le vote de la droite et du RN n'est pas détaillé dans la source.",
+   "actor": "Amendement au budget de la Sécurité sociale 2026, adopté le 5 novembre 2025 (168 pour, 140 contre).",
+   "nuance": "Renaissance a voté pour avec 12 abstentions (21 pour). LIOT était partagé et n'est pas placé.",
    "reliability": 2,
    "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3427"
+    },
     {
      "name": "iFRAP, « Budget 2026 : qui vote quoi », 18-21 novembre 2025",
      "url": "https://www.ifrap.org/budget-et-fiscalite/principaux-amendements-au-budget-2026-qui-vote-quoi"
     }
    ],
-   "contexte": "La CSG est un prélèvement qui finance la Sécurité sociale. Sur les revenus du patrimoine et des placements, elle est de 9,2 %. L'amendement la porte à 10,6 %. Les livrets réglementés comme le livret A restent exonérés."
+   "contexte": "La CSG est un prélèvement qui finance la Sécurité sociale. Sur les revenus du patrimoine et des placements, elle est de 9,2 %. L'amendement la porte à 10,6 %. Les livrets réglementés comme le livret A restent exonérés.",
+   "split": {
+    "LFI": [
+     45,
+     0,
+     0
+    ],
+    "PS": [
+     51,
+     0,
+     0
+    ],
+    "ECO": [
+     25,
+     0,
+     0
+    ],
+    "PCF": [
+     7,
+     0,
+     0
+    ],
+    "MODEM": [
+     17,
+     1,
+     1
+    ],
+    "REN": [
+     21,
+     1,
+     12
+    ],
+    "HOR": [
+     8,
+     0,
+     2
+    ],
+    "LR": [
+     19,
+     0,
+     0
+    ],
+    "UDR": [
+     10,
+     0,
+     0
+    ],
+    "RN": [
+     95,
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "nutriscore",
@@ -11294,6 +11658,192 @@
     "RN": [
      97,
      1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "taxe-multinationales",
+   "theme": "argent",
+   "date": "28 octobre 2025",
+   "situation": "Des multinationales logent leurs bénéfices dans des pays peu taxés. Un amendement taxe à 25 % leurs bénéfices au prorata de leurs ventes en France. Ses partisans visent l'évasion fiscale ; ses opposants craignent une double imposition.",
+   "question": "Cette taxe :",
+   "options": [
+    "La créer",
+    "Ne pas la créer"
+   ],
+   "positions": {
+    "LFI": 0,
+    "PCF": 0,
+    "ECO": 0,
+    "PS": 0,
+    "RN": 0,
+    "REN": 1,
+    "MODEM": 1,
+    "HOR": 1,
+    "LR": 1,
+    "LIOT": 1
+   },
+   "actor": "Amendement au budget 2026, adopté le 28 octobre 2025 (207 pour, 89 contre).",
+   "nuance": "L'UDR n'avait que 4 votants (contre) : elle n'est pas placée. LIOT a voté contre (5 contre, 1 pour).",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3187"
+    },
+    {
+     "name": "iFRAP, « Budget 2026 : qui vote quoi », novembre 2025",
+     "url": "https://www.ifrap.org/budget-et-fiscalite/principaux-amendements-au-budget-2026-qui-vote-quoi"
+    },
+    {
+     "name": "Sénat, l'essentiel du budget 2026 en nouvelle lecture",
+     "url": "https://www.senat.fr/lessentiel/pjlf2026.pdf"
+    }
+   ],
+   "contexte": "Le mécanisme calcule l'impôt dû sur la part du bénéfice mondial correspondant à l'activité en France, et récupère l'écart avec l'impôt réellement payé. Ses auteurs en attendaient 26 milliards d'euros ; d'autres jugeaient le rendement très incertain à cause des conventions fiscales. L'Assemblée a ensuite rejeté toute la partie recettes du budget, ce qui a fait tomber cette taxe.",
+   "split": {
+    "LFI": [
+     56,
+     0,
+     0
+    ],
+    "PCF": [
+     5,
+     0,
+     0
+    ],
+    "ECO": [
+     26,
+     0,
+     0
+    ],
+    "PS": [
+     39,
+     2,
+     0
+    ],
+    "RN": [
+     78,
+     2,
+     0
+    ],
+    "REN": [
+     32,
+     0,
+     0
+    ],
+    "MODEM": [
+     14,
+     0,
+     0
+    ],
+    "HOR": [
+     11,
+     0,
+     0
+    ],
+    "LR": [
+     15,
+     0,
+     0
+    ],
+    "LIOT": [
+     5,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "surtaxe-grandes-entreprises",
+   "theme": "argent",
+   "date": "27 octobre 2025",
+   "situation": "Les grandes entreprises paient depuis 2025 une surtaxe sur leurs bénéfices. Pour 2026, le gouvernement l'allège pour les moins grandes et l'alourdit pour les géants. Ses partisans veulent réduire le déficit ; ses opposants craignent pour l'investissement.",
+   "question": "Ce barème :",
+   "options": [
+    "L'adopter",
+    "Le rejeter"
+   ],
+   "positions": {
+    "LFI": 0,
+    "PCF": 0,
+    "ECO": 0,
+    "PS": 0,
+    "MODEM": 0,
+    "LIOT": 0,
+    "HOR": 1,
+    "LR": 1,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Amendement du gouvernement au budget 2026, adopté le 27 octobre 2025 (196 pour, 149 contre).",
+   "nuance": "Renaissance était partagé (7 pour, 13 contre, 5 abstentions) et n'est pas placé. LR a voté contre à la majorité (16 contre, 4 pour, 5 abstentions).",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3149"
+    },
+    {
+     "name": "iFRAP, « Budget 2026 : qui vote quoi », novembre 2025",
+     "url": "https://www.ifrap.org/budget-et-fiscalite/principaux-amendements-au-budget-2026-qui-vote-quoi"
+    },
+    {
+     "name": "Sénat, l'essentiel du budget 2026 en nouvelle lecture",
+     "url": "https://www.senat.fr/lessentiel/pjlf2026.pdf"
+    }
+   ],
+   "contexte": "Créée par le budget 2025, cette contribution exceptionnelle porte sur le bénéfice des grandes entreprises. L'amendement abaissait le premier taux de 10,3 % à 5 % et relevait le second de 20,6 % à 35,3 %. Le budget 2026, adopté par le 49.3, a reconduit la surtaxe pour environ 7,3 milliards d'euros.",
+   "split": {
+    "LFI": [
+     57,
+     0,
+     0
+    ],
+    "PCF": [
+     8,
+     0,
+     1
+    ],
+    "ECO": [
+     33,
+     0,
+     0
+    ],
+    "PS": [
+     57,
+     0,
+     0
+    ],
+    "MODEM": [
+     19,
+     0,
+     1
+    ],
+    "LIOT": [
+     9,
+     1,
+     1
+    ],
+    "HOR": [
+     16,
+     1,
+     0
+    ],
+    "LR": [
+     16,
+     4,
+     5
+    ],
+    "UDR": [
+     7,
+     0,
+     0
+    ],
+    "RN": [
+     94,
+     0,
      0
     ]
    }
