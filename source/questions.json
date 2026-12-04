@@ -1,5 +1,5 @@
 {
- "version": "2026-12-04",
+ "version": "2026-12-05",
  "parties": [
   {
    "id": "LFI",
@@ -346,12 +346,17 @@
     "RN": 0,
     "LR": 0,
     "LFI": 2,
-    "ECO": 2
+    "ECO": 2,
+    "UDR": 0
    },
    "actor": "Amendement du RN adopté de justesse (108 contre 102) dans le projet de loi logement, contre l'avis du gouvernement, qui défendait l'option du milieu. LFI et les Écologistes voulaient supprimer jusqu'à l'assouplissement du gouvernement.",
-   "nuance": "Vote non définitif. La position des autres groupes n'est pas encore connue.",
+   "nuance": "Vote non définitif. L'UDR a voté l'amendement (7 pour). Les autres groupes qui l'ont rejeté ne sont pas placés : leur vote ne dit pas s'ils préféraient l'assouplissement ou le maintien.",
    "reliability": 2,
    "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_9919"
+    },
     {
      "name": "LCP, 17 novembre 2026",
      "url": "https://lcp.fr/actualites/logement-un-amendement-du-rn-visant-a-supprimer-l-interdiction-de-louer-des-passoires"
@@ -419,15 +424,71 @@
     "PCF": 1
    },
    "actor": "Proposition de loi adoptée par 95 voix contre 34 : extrême droite, droite et bloc central pour, toute la gauche contre.",
-   "nuance": "Vote en première lecture. Le détail par groupe vient du compte rendu de LCP, pas du scrutin officiel.",
+   "nuance": "Vote en première lecture, avec peu de députés présents : les communistes (3 votants) et les Écologistes (4) étaient très peu nombreux. LIOT (2 votants) n'est pas placé.",
    "reliability": 2,
    "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_9905"
+    },
     {
      "name": "LCP, 16 novembre 2026",
      "url": "https://lcp.fr/actualites/pouvoir-d-achat-l-assemblee-approuve-un-deblocage-exceptionnel-de-l-epargne-salariale"
     }
    ],
-   "contexte": "La proposition de loi autorise un déblocage exceptionnel, sans pénalité fiscale, de l'épargne salariale (participation, intéressement) normalement bloquée cinq ans, pour soutenir la consommation. Ses opposants préfèrent des hausses de salaire durables."
+   "contexte": "La proposition de loi autorise un déblocage exceptionnel, sans pénalité fiscale, de l'épargne salariale (participation, intéressement) normalement bloquée cinq ans, pour soutenir la consommation. Ses opposants préfèrent des hausses de salaire durables.",
+   "split": {
+    "RN": [
+     31,
+     0,
+     0
+    ],
+    "UDR": [
+     5,
+     0,
+     0
+    ],
+    "LR": [
+     11,
+     0,
+     0
+    ],
+    "REN": [
+     24,
+     0,
+     0
+    ],
+    "MODEM": [
+     15,
+     0,
+     0
+    ],
+    "HOR": [
+     6,
+     0,
+     0
+    ],
+    "LFI": [
+     19,
+     0,
+     0
+    ],
+    "PS": [
+     7,
+     0,
+     1
+    ],
+    "ECO": [
+     4,
+     0,
+     0
+    ],
+    "PCF": [
+     3,
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "medecins",
@@ -1061,18 +1122,77 @@
     "LFI": 1,
     "PS": 1,
     "ECO": 1,
-    "PCF": 1
+    "PCF": 1,
+    "MODEM": 0,
+    "HOR": 0,
+    "UDR": 0
    },
-   "actor": "Proposition de loi Rodwell (Renaissance), adoptée en première lecture par 345 voix contre 177. La gauche s'y est opposée.",
-   "nuance": "Placement de LR et du RN d'après les débats. MoDem, Horizons et UDR à vérifier sur le scrutin officiel.",
+   "actor": "Proposition de loi adoptée en première lecture le 5 mai 2026 (345 pour, 177 contre, 13 abstentions). La gauche s'y est opposée.",
+   "nuance": "LIOT était partagé (11 pour, 10 abstentions) : il n'est pas placé.",
    "reliability": 2,
    "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_6318"
+    },
     {
      "name": "LCP, 5 mai 2026",
      "url": "https://lcp.fr/actualites/retention-d-etrangers-sous-oqtf-juges-dangereux-les-deputes-adoptent-la-proposition-de"
     }
    ],
-   "contexte": "Un étranger en situation irrégulière peut être placé en centre de rétention en attendant son expulsion, 90 jours au plus. La proposition de loi porte cette durée à 210 jours pour les personnes condamnées pour des faits graves ou jugées dangereuses. Le délai dépend souvent de l'accord du pays d'origine."
+   "contexte": "Un étranger en situation irrégulière peut être placé en centre de rétention en attendant son expulsion, 90 jours au plus. La proposition de loi porte cette durée à 210 jours pour les personnes condamnées pour des faits graves ou jugées dangereuses. Le délai dépend souvent de l'accord du pays d'origine.",
+   "split": {
+    "REN": [
+     80,
+     0,
+     0
+    ],
+    "RN": [
+     117,
+     0,
+     0
+    ],
+    "LR": [
+     44,
+     0,
+     0
+    ],
+    "LFI": [
+     67,
+     0,
+     0
+    ],
+    "PS": [
+     58,
+     0,
+     0
+    ],
+    "ECO": [
+     36,
+     0,
+     0
+    ],
+    "PCF": [
+     15,
+     0,
+     1
+    ],
+    "MODEM": [
+     33,
+     0,
+     2
+    ],
+    "HOR": [
+     35,
+     0,
+     0
+    ],
+    "UDR": [
+     17,
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "transports-gratuits",
@@ -1447,18 +1567,57 @@
    "positions": {
     "LFI": 1,
     "ECO": 1,
-    "PCF": 1
+    "PCF": 1,
+    "REN": 0,
+    "MODEM": 0,
+    "RN": 0
    },
    "actor": "L'Assemblée a rejeté le texte en première lecture : les amendements de suppression de LFI, des Écologistes et du PCF ont été adoptés (77 contre 32). Le gouvernement soutenait la réduction.",
-   "nuance": "Le PS s'est abstenu. Le vote des autres groupes n'est pas détaillé dans la source.",
+   "nuance": "Le PS s'est abstenu (8 abstentions). Horizons, LR, l'UDR et LIOT avaient moins de 5 votants : ils ne sont pas placés.",
    "reliability": 2,
    "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_6283"
+    },
     {
      "name": "LCP, 16 avril 2026",
      "url": "https://lcp.fr/actualites/ruptures-conventionnelles-l-assemblee-rejette-la-reduction-de-la-duree-d-indemnisation"
     }
    ],
-   "contexte": "Après une rupture conventionnelle, un salarié de moins de 55 ans peut toucher l'allocation chômage jusqu'à 18 mois. Un accord entre syndicats et patronat proposait de réduire cette durée maximale pour faire des économies."
+   "contexte": "Après une rupture conventionnelle, un salarié de moins de 55 ans peut toucher l'allocation chômage jusqu'à 18 mois. Un accord entre syndicats et patronat proposait de réduire cette durée maximale pour faire des économies.",
+   "split": {
+    "LFI": [
+     53,
+     0,
+     0
+    ],
+    "ECO": [
+     18,
+     0,
+     0
+    ],
+    "PCF": [
+     6,
+     0,
+     0
+    ],
+    "REN": [
+     9,
+     0,
+     0
+    ],
+    "MODEM": [
+     5,
+     0,
+     0
+    ],
+    "RN": [
+     10,
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "heures-sup",
