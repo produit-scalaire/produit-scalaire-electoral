@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05",
+ "version": "2026-12-06",
  "parties": [
   {
    "id": "LFI",
@@ -350,7 +350,7 @@
     "UDR": 0
    },
    "actor": "Amendement du RN adopté de justesse (108 contre 102) dans le projet de loi logement, contre l'avis du gouvernement, qui défendait l'option du milieu. LFI et les Écologistes voulaient supprimer jusqu'à l'assouplissement du gouvernement.",
-   "nuance": "Vote non définitif. L'UDR a voté l'amendement (7 pour). Les autres groupes qui l'ont rejeté ne sont pas placés : leur vote ne dit pas s'ils préféraient l'assouplissement ou le maintien.",
+   "nuance": "Vote non définitif : la loi n'est pas adoptée après l'échec de la commission mixte paritaire. L'UDR a voté l'amendement (7 pour). Les autres groupes qui l'ont rejeté ne sont pas placés : leur vote ne dit pas s'ils préféraient l'assouplissement ou le maintien.",
    "reliability": 2,
    "sources": [
     {
@@ -360,9 +360,13 @@
     {
      "name": "LCP, 17 novembre 2026",
      "url": "https://lcp.fr/actualites/logement-un-amendement-du-rn-visant-a-supprimer-l-interdiction-de-louer-des-passoires"
+    },
+    {
+     "name": "Sénat, commission mixte paritaire du 2 décembre 2026",
+     "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-visant-la-relance-et-la-decentralisation-du-logement-8768.html"
     }
    ],
-   "contexte": "La loi Climat de 2021 interdit progressivement de louer les logements les plus mal classés au diagnostic de performance énergétique : G depuis 2025, F en 2028, E en 2034. Le débat porte sur la suppression, l'assouplissement ou le maintien de ce calendrier."
+   "contexte": "La loi Climat de 2021 interdit progressivement de louer les logements les plus mal classés au diagnostic de performance énergétique : G depuis 2025, F en 2028, E en 2034. Le débat porte sur la suppression, l'assouplissement ou le maintien de ce calendrier. L'Assemblée et le Sénat n'ont pas trouvé d'accord le 2 décembre 2026 : en attendant une nouvelle lecture, le calendrier reste en vigueur."
   },
   {
    "id": "retraites",
@@ -10189,9 +10193,13 @@
     {
      "name": "Banque des Territoires, 25 novembre 2026",
      "url": "https://www.banquedesterritoires.fr/loi-relance-logement-adopte-lassemblee-le-texte-attend-son-arbitrage-final-le-2-decembre"
+    },
+    {
+     "name": "Sénat, commission mixte paritaire du 2 décembre 2026",
+     "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-visant-la-relance-et-la-decentralisation-du-logement-8768.html"
     }
    ],
-   "contexte": "Le texte prévoit aussi 5 milliards d'euros pour un nouveau programme de rénovation urbaine (2026-2040) et confie les aides à la construction aux métropoles d'ici 2028. La suppression de l'interdiction de louer les logements classés F et G vient d'un amendement du RN. Une commission mixte paritaire se réunit le 2 décembre 2026.",
+   "contexte": "Le texte prévoit aussi 5 milliards d'euros pour un nouveau programme de rénovation urbaine (2026-2040) et confie les aides à la construction aux métropoles d'ici 2028. La suppression de l'interdiction de louer les logements classés F et G vient d'un amendement du RN. Le 2 décembre 2026, députés et sénateurs ne sont pas parvenus à un accord en commission mixte paritaire : le texte doit repasser en nouvelle lecture.",
    "split": {
     "RN": [
      116,
@@ -12002,6 +12010,152 @@
     ],
     "RN": [
      94,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "ineligibilite-violences",
+   "theme": "probite",
+   "date": "7 mars 2023",
+   "situation": "Un élu condamné pour violences graves est en principe déclaré inéligible. Une proposition étend cette règle aux violences plus légères, notamment conjugales. Ses partisans invoquent l'exemplarité des élus ; ses opposants dénoncent un texte de circonstance.",
+   "question": "Cette extension :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "REN": 0,
+    "MODEM": 1,
+    "HOR": 1,
+    "LR": 1,
+    "RN": 1,
+    "LFI": 1
+   },
+   "actor": "Article unique de la proposition de loi sur l'inéligibilité des auteurs de violences, rejeté le 7 mars 2023 (113 pour, 140 contre).",
+   "nuance": "Le PS, les Écologistes et LIOT se sont abstenus en dénonçant une instrumentalisation ; LFI a voté contre ; les communistes avaient 3 votants. LR, qui ne comptait pas s'y opposer, a voté contre après un incident en séance avec le garde des Sceaux.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_1128"
+    },
+    {
+     "name": "Maire-info, 8 mars 2023",
+     "url": "https://www.maire-info.com/ineligibilite-des-elus-auteurs-de-violences-sexistes-lassemblee-rejette-le-texte-de-la-majorite-article2-27281"
+    },
+    {
+     "name": "LCP, 7 mars 2023",
+     "url": "https://lcp.fr/actualites/extension-de-la-peine-d-ineligibilite-la-proposition-de-loi-rejetee-a-l-issue-d-une"
+    }
+   ],
+   "contexte": "Déposé en janvier 2023 après la condamnation d'un député pour violences conjugales, le texte visait les violences ayant entraîné huit jours d'incapacité de travail ou moins. Le juge pouvait toujours écarter l'inéligibilité par une décision motivée. Son article unique ayant été rejeté, le texte n'a pas été adopté.",
+   "split": {
+    "REN": [
+     106,
+     0,
+     1
+    ],
+    "MODEM": [
+     20,
+     4,
+     2
+    ],
+    "HOR": [
+     5,
+     0,
+     1
+    ],
+    "LR": [
+     30,
+     0,
+     4
+    ],
+    "RN": [
+     61,
+     0,
+     0
+    ],
+    "LFI": [
+     16,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "bonus-malus-seniors",
+   "theme": "travail",
+   "date": "14 février 2023",
+   "situation": "En 2022, un tiers des 60-63 ans travaillaient. Un amendement module les cotisations patronales selon le nombre de salariés de plus de 55 ans. Ses partisans veulent inciter à les garder ; le gouvernement s'y opposait.",
+   "question": "Ce bonus-malus :",
+   "options": [
+    "Le créer",
+    "Ne pas le créer"
+   ],
+   "positions": {
+    "MODEM": 0,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1,
+    "PS": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PCF": 1
+   },
+   "actor": "Amendement à la réforme des retraites de 2023, rejeté le 14 février 2023 (38 pour, 258 contre).",
+   "nuance": "Le MoDem, membre de la majorité, a été seul à le voter. Le RN s'est abstenu (66 abstentions) ; LIOT n'avait que 4 votants. La gauche, opposée à toute la réforme, a voté contre.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_965"
+    },
+    {
+     "name": "Amendement n° 20403, Assemblée nationale",
+     "url": "https://www.assemblee-nationale.fr/dyn/16/amendements/0760/AN/20403.pdf"
+    }
+   ],
+   "contexte": "L'amendement confiait aux syndicats et au patronat le soin de fixer ce bonus-malus, et à défaut à l'État à partir de septembre 2024. La réforme a finalement créé un « index seniors » obligatoire dans les entreprises, que le Conseil constitutionnel a censuré en avril 2023.",
+   "split": {
+    "MODEM": [
+     34,
+     0,
+     0
+    ],
+    "REN": [
+     120,
+     0,
+     1
+    ],
+    "HOR": [
+     17,
+     1,
+     1
+    ],
+    "LR": [
+     33,
+     0,
+     0
+    ],
+    "PS": [
+     14,
+     1,
+     0
+    ],
+    "LFI": [
+     52,
+     0,
+     0
+    ],
+    "ECO": [
+     13,
+     0,
+     0
+    ],
+    "PCF": [
+     7,
      0,
      0
     ]
