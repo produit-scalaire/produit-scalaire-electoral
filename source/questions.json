@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06",
+ "version": "2026-12-07",
  "parties": [
   {
    "id": "LFI",
@@ -12156,6 +12156,546 @@
     ],
     "PCF": [
      7,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "corse-autonomie",
+   "theme": "societe",
+   "date": "23 juin 2026",
+   "situation": "Une révision constitutionnelle rend la Corse autonome : elle pourrait adapter certaines lois ou fixer ses propres règles. Ses partisans y voient une reconnaissance de l'île ; ses opposants craignent pour l'unité de la République.",
+   "question": "Cette autonomie :",
+   "options": [
+    "L'inscrire dans la Constitution",
+    "Ne pas l'inscrire"
+   ],
+   "positions": {
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 1,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Projet de loi constitutionnelle pour une Corse autonome, adopté en première lecture le 23 juin 2026 (271 pour, 202 contre, 64 abstentions).",
+   "nuance": "Le PS a voté pour à une large majorité, avec 19 abstentions. Les communistes se sont partagés (6 pour, 6 contre). LR a voté contre à 34 voix sur 45 votants.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_7454"
+    },
+    {
+     "name": "Maire-info, 24 juin 2026",
+     "url": "https://www.maire-info.com/corse/autonomie-de-la-corse-le-projet-de-loi-adopte-en-premiere-lecture-mais-les-incertitudes-demeurent-sur-son-avenir-article-30919"
+    },
+    {
+     "name": "06 Actus, ce que dit le projet de loi",
+     "url": "https://www.06-actus.fr/autonomie-corse-projet-loi-constitutionnelle-senat/"
+    }
+   ],
+   "contexte": "Le texte de 2026 reconnaît une « communauté insulaire, historique, linguistique et culturelle » et renvoie à une loi organique la liste des domaines, hors matières régaliennes, où la Corse pourrait légiférer. Les députés y ont ajouté un principe de non-régression sociale et environnementale. Le Sénat l'a examiné en octobre 2026 ; une révision exige un vote identique des deux chambres puis le Congrès ou un référendum.",
+   "split": {
+    "LFI": [
+     60,
+     2,
+     0
+    ],
+    "ECO": [
+     27,
+     5,
+     4
+    ],
+    "PS": [
+     41,
+     5,
+     19
+    ],
+    "LIOT": [
+     21,
+     2,
+     0
+    ],
+    "MODEM": [
+     25,
+     0,
+     11
+    ],
+    "REN": [
+     66,
+     5,
+     11
+    ],
+    "HOR": [
+     22,
+     0,
+     6
+    ],
+    "LR": [
+     34,
+     1,
+     10
+    ],
+    "UDR": [
+     17,
+     0,
+     0
+    ],
+    "RN": [
+     120,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "nouvelle-caledonie-report",
+   "theme": "societe",
+   "date": "28 octobre 2025",
+   "situation": "En Nouvelle-Calédonie, une loi reporte encore les élections provinciales pour appliquer un accord sur un futur statut. Pour ses partisans, cela laisse vivre le dialogue ; ses opposants refusent un troisième report.",
+   "question": "Ce report :",
+   "options": [
+    "L'accepter",
+    "Le refuser"
+   ],
+   "positions": {
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "UDR": 0,
+    "RN": 1
+   },
+   "actor": "Loi organique reportant les élections provinciales de Nouvelle-Calédonie, adoptée par l'Assemblée le 28 octobre 2025 (279 pour, 247 contre).",
+   "nuance": "LIOT s'est partagé (13 pour, 6 contre). Le RN, allié de l'UDR, a voté contre, comme la gauche hors PS, qui s'appuyait sur le refus de l'accord par le FLNKS indépendantiste.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3182"
+    },
+    {
+     "name": "Banque des Territoires, publication au Journal officiel",
+     "url": "https://www.banquedesterritoires.fr/nouvelle-caledonie-le-nouveau-report-des-elections-provinciales-publie-au-journal-officiel"
+    },
+    {
+     "name": "Le Club des juristes, 30 octobre 2025",
+     "url": "https://www.leclubdesjuristes.com/en-bref/nouvelle-caledonie-le-parlement-valide-le-report-des-elections-provinciales-12688/"
+    }
+   ],
+   "contexte": "Seuls les habitants installés avant 1998 et leurs descendants votent à ces élections ; ce report de 2025 était le troisième depuis 2024. Il devait permettre d'appliquer l'accord de Bougival du 12 juillet 2025, qui prévoit un « État de la Nouvelle-Calédonie » et l'élargissement du corps électoral. Validée par le Conseil constitutionnel, la loi organique a été publiée le 7 novembre 2025 : les élections devaient avoir lieu au plus tard le 28 juin 2026.",
+   "split": {
+    "PCF": [
+     17,
+     0,
+     0
+    ],
+    "LFI": [
+     66,
+     0,
+     0
+    ],
+    "ECO": [
+     35,
+     1,
+     0
+    ],
+    "PS": [
+     56,
+     4,
+     6
+    ],
+    "LIOT": [
+     13,
+     6,
+     2
+    ],
+    "MODEM": [
+     34,
+     1,
+     0
+    ],
+    "REN": [
+     82,
+     0,
+     0
+    ],
+    "HOR": [
+     32,
+     0,
+     0
+    ],
+    "LR": [
+     43,
+     0,
+     0
+    ],
+    "UDR": [
+     13,
+     0,
+     0
+    ],
+    "RN": [
+     116,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "seuil-revente-perte",
+   "theme": "alimentation",
+   "date": "9 avril 2025",
+   "situation": "Depuis 2019, les supermarchés revendent l'alimentation au moins 10 % au-dessus du prix d'achat, promotions limitées. Une loi prolonge ces règles. Ses partisans veulent protéger le revenu agricole ; ses opposants dénoncent des prix plus chers.",
+   "question": "Ces règles :",
+   "options": [
+    "Les prolonger",
+    "Les laisser expirer"
+   ],
+   "positions": {
+    "PCF": 0,
+    "LFI": 1,
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "RN": 1
+   },
+   "actor": "Proposition de loi sur les relations commerciales dans l'agroalimentaire, texte de compromis adopté le 9 avril 2025 (284 pour, 169 contre).",
+   "nuance": "Les Écologistes se sont abstenus (33 abstentions), comme l'UDR (8 abstentions, 2 contre). Les communistes avaient 8 votants, tous pour.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_1319"
+    },
+    {
+     "name": "LCP, 17 mars 2025",
+     "url": "https://lcp.fr/actualites/equilibre-des-relations-commerciales-les-deputes-prolongent-d-un-an-l-application-du"
+    },
+    {
+     "name": "Pleinchamp, 12 avril 2025",
+     "url": "https://www.pleinchamp.com/actualite/le-seuil-de-revente-a-perte-et-l-encadrement-des-promotions-proroges-jusqu-en-avril-2028"
+    }
+   ],
+   "contexte": "Ces deux mesures expérimentales venaient de la loi Égalim de 2018. Le RN jugeait que ce seuil gonflait les marges de la grande distribution aux dépens des consommateurs ; la ministre reconnaissait un succès incertain mais craignait une guerre des prix. La loi du 14 avril 2025 les prolonge jusqu'au 15 avril 2028.",
+   "split": {
+    "PCF": [
+     8,
+     0,
+     0
+    ],
+    "LFI": [
+     65,
+     0,
+     0
+    ],
+    "PS": [
+     63,
+     0,
+     0
+    ],
+    "LIOT": [
+     22,
+     0,
+     0
+    ],
+    "MODEM": [
+     32,
+     0,
+     0
+    ],
+    "REN": [
+     86,
+     0,
+     0
+    ],
+    "HOR": [
+     26,
+     0,
+     1
+    ],
+    "LR": [
+     43,
+     0,
+     1
+    ],
+    "RN": [
+     100,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "origine-etiquetage",
+   "theme": "alimentation",
+   "date": "30 octobre 2025",
+   "situation": "L'origine n'est obligatoire que pour certains aliments. Une proposition l'impose sur tous les produits alimentaires, bruts ou transformés. Ses partisans invoquent la transparence ; ses opposants, un risque juridique et la complexité pour les entreprises.",
+   "question": "Cette obligation :",
+   "options": [
+    "La créer",
+    "Ne pas la créer"
+   ],
+   "positions": {
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "LR": 0,
+    "UDR": 0,
+    "RN": 0
+   },
+   "actor": "Proposition de loi sur l'étiquetage de l'origine des denrées alimentaires, rejetée le 30 octobre 2025 (149 pour, 174 contre).",
+   "nuance": "Horizons s'est surtout abstenu (4 abstentions, 2 contre) ; les communistes (2 votants) et LIOT (3 votants) étaient peu présents.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3273"
+    },
+    {
+     "name": "LCP, 30 octobre 2025",
+     "url": "https://lcp.fr/actualites/niche-parlementaire-rn-une-victoire-et-trois-echecs-recit-d-une-journee-qualifiee-d"
+    },
+    {
+     "name": "Assemblée nationale, dossier législatif",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/rendre_systematique_information_consommateur_origine_denrees_alimentaires_moyen_etiquetage_17e"
+    }
+   ],
+   "contexte": "Examiné en octobre 2025, le texte imposait d'indiquer le pays d'origine de tout produit agricole, alimentaire ou de la mer, avec des sanctions, et encadrait l'usage du drapeau français sur les emballages. Le gouvernement y était défavorable, invoquant des risques juridique et économique. Rejeté, il n'a pas été adopté.",
+   "split": {
+    "LFI": [
+     48,
+     0,
+     0
+    ],
+    "ECO": [
+     26,
+     0,
+     0
+    ],
+    "PS": [
+     46,
+     0,
+     0
+    ],
+    "MODEM": [
+     8,
+     1,
+     1
+    ],
+    "REN": [
+     41,
+     0,
+     0
+    ],
+    "LR": [
+     16,
+     0,
+     0
+    ],
+    "UDR": [
+     12,
+     0,
+     0
+    ],
+    "RN": [
+     119,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "commande-publique-france",
+   "theme": "travail",
+   "date": "8 octobre 2026",
+   "situation": "Les deux tiers des produits manufacturés achetés par le secteur public sont importés. Une résolution veut l'autoriser à privilégier les offres produites en France. Ses partisans veulent soutenir l'emploi ; ses opposants invoquent le droit européen.",
+   "question": "Cette priorité :",
+   "options": [
+    "La demander",
+    "Ne pas la demander"
+   ],
+   "positions": {
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "LIOT": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 0,
+    "UDR": 0,
+    "RN": 0
+   },
+   "actor": "Proposition de résolution sur la commande publique au service de l'emploi et de la production en France, rejetée le 8 octobre 2026 (151 pour, 187 contre).",
+   "nuance": "LIOT et Horizons n'avaient que 5 votants chacun, le MoDem 8. Une partie de la gauche défend aussi une préférence européenne dans les marchés publics.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_8610"
+    },
+    {
+     "name": "Assemblée nationale, dossier législatif",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/mobiliser_commande_publique_service_emploi_production_innovation_france_17e"
+    },
+    {
+     "name": "Latournerie Wolfrom, 22 octobre 2026",
+     "url": "https://www.latournerie-wolfrom.com/2026/10/22/chose-publique-un-critere-de-preference-locale-en-commande-publique-lechelle-ne-peut-etre-queuropeenne/"
+    }
+   ],
+   "contexte": "Votée en 2026, une résolution n'a pas de valeur contraignante : elle exprime un souhait adressé au gouvernement. Le critère retenu était le lieu de production, et non la nationalité de l'entreprise. Le droit européen interdit de réserver les marchés publics aux entreprises nationales ; la Commission européenne a proposé en septembre 2026 une préférence européenne. La résolution a été rejetée.",
+   "split": {
+    "PCF": [
+     9,
+     0,
+     0
+    ],
+    "LFI": [
+     56,
+     0,
+     0
+    ],
+    "ECO": [
+     26,
+     0,
+     0
+    ],
+    "PS": [
+     42,
+     0,
+     0
+    ],
+    "LIOT": [
+     5,
+     0,
+     0
+    ],
+    "MODEM": [
+     8,
+     0,
+     0
+    ],
+    "REN": [
+     36,
+     0,
+     0
+    ],
+    "HOR": [
+     5,
+     0,
+     0
+    ],
+    "LR": [
+     16,
+     0,
+     0
+    ],
+    "UDR": [
+     17,
+     0,
+     0
+    ],
+    "RN": [
+     118,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "budget-secu-2026",
+   "theme": "sante",
+   "date": "16 décembre 2025",
+   "situation": "Le budget de la Sécu 2026 suspend jusqu'en 2028 le recul de l'âge de départ et taxe davantage le capital. Ses partisans saluent un compromis ; ses opposants jugent le déficit trop lourd ou les concessions insuffisantes.",
+   "question": "Ce budget :",
+   "options": [
+    "L'adopter",
+    "Le rejeter"
+   ],
+   "positions": {
+    "PCF": 1,
+    "LFI": 1,
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Loi de financement de la Sécurité sociale pour 2026, adoptée définitivement le 16 décembre 2025 (247 pour, 232 contre, 90 abstentions).",
+   "nuance": "Les Écologistes se sont surtout abstenus (27 abstentions), comme Horizons (25) et LR (28 abstentions, 18 pour). Le PS conditionnait son vote à la suspension de la réforme des retraites.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_4758"
+    },
+    {
+     "name": "LCP, principales mesures",
+     "url": "https://lcp.fr/actualites/les-principales-mesures-du-budget-de-la-secu-definitivement-adopte-par-l-assemblee"
+    },
+    {
+     "name": "Banque des Territoires, 16 décembre 2025",
+     "url": "https://www.banquedesterritoires.fr/lassemblee-adopte-definitivement-le-plfss"
+    }
+   ],
+   "contexte": "Adopté en décembre 2025 sans recours au 49.3, ce budget prévoit un déficit d'environ 19,4 milliards d'euros. Il porte la hausse des dépenses d'assurance maladie à environ 3 %, relève de 1,4 point la CSG sur les dividendes et crée un congé de naissance, et abandonne le gel des pensions. Le gouvernement a renoncé à doubler les franchises médicales.",
+   "split": {
+    "PCF": [
+     10,
+     1,
+     2
+    ],
+    "LFI": [
+     69,
+     0,
+     0
+    ],
+    "PS": [
+     64,
+     0,
+     5
+    ],
+    "LIOT": [
+     20,
+     0,
+     2
+    ],
+    "MODEM": [
+     36,
+     0,
+     0
+    ],
+    "REN": [
+     91,
+     0,
+     0
+    ],
+    "UDR": [
+     16,
+     0,
+     0
+    ],
+    "RN": [
+     123,
      0,
      0
     ]
