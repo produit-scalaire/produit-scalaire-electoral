@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07",
+ "version": "2026-12-08",
  "parties": [
   {
    "id": "LFI",
@@ -13020,6 +13020,328 @@
     ],
     "RN": [
      51,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "ineligibilite-provisoire",
+   "theme": "probite",
+   "date": "26 juin 2025",
+   "situation": "Un juge peut rendre une peine d'inéligibilité applicable tout de suite, même en cas d'appel. Une proposition l'interdit. Ses partisans invoquent la présomption d'innocence ; ses opposants refusent de changer la loi pendant des procès en cours.",
+   "question": "Cette interdiction :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PCF": 0,
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Proposition de loi sur l'exécution provisoire des peines d'inéligibilité : son article unique a été supprimé le 26 juin 2025 (185 voix pour la suppression, 120 contre).",
+   "nuance": "Le vote porte sur la suppression de l'article : un vote pour la suppression compte ici comme un refus de la mesure. Horizons s'est partagé (7 pour la suppression, 6 abstentions). LR, qui soutenait le texte, n'avait que 2 votants. LIOT avait 5 votants.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_2708"
+    },
+    {
+     "name": "LCP, 26 juin 2025",
+     "url": "https://lcp.fr/actualites/execution-provisoire-des-peines-d-ineligibilite-eric-ciotti-retire-le-texte-vide-de-sa"
+    }
+   ],
+   "contexte": "Le texte a été déposé en 2025, après la condamnation de Marine Le Pen à cinq ans d'inéligibilité avec exécution immédiate, dont elle a fait appel. Le garde des Sceaux rappelait que l'exécution provisoire « n'est pas un automatisme » et relève du juge. Son unique article supprimé, le texte a été retiré par son auteur.",
+   "split": {
+    "PCF": [
+     7,
+     0,
+     0
+    ],
+    "LFI": [
+     42,
+     0,
+     0
+    ],
+    "ECO": [
+     28,
+     0,
+     0
+    ],
+    "PS": [
+     35,
+     0,
+     0
+    ],
+    "LIOT": [
+     4,
+     0,
+     1
+    ],
+    "MODEM": [
+     13,
+     0,
+     0
+    ],
+    "REN": [
+     46,
+     0,
+     1
+    ],
+    "UDR": [
+     15,
+     0,
+     0
+    ],
+    "RN": [
+     102,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "conge-victimes-violences",
+   "theme": "societe",
+   "date": "13 octobre 2026",
+   "situation": "Une proposition garantit aux victimes de violences sexuelles dix jours d'absence payés pour leurs démarches médicales ou judiciaires. Ses partisans veulent les aider à se reconstruire ; ses opposants préfèrent laisser syndicats et patronat le négocier.",
+   "question": "Ce congé :",
+   "options": [
+    "Le créer par la loi",
+    "Le laisser à la négociation"
+   ],
+   "positions": {
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "REN": 1,
+    "UDR": 0,
+    "RN": 0
+   },
+   "actor": "Amendement rétablissant le congé des victimes dans la loi intégrale contre les violences sexuelles, adopté le 13 octobre 2026 (213 pour, 111 contre, 50 abstentions).",
+   "nuance": "LR s'est abstenu (25 abstentions). Le MoDem (13 pour, 5 contre, 5 abstentions), Horizons (3 pour, 9 contre, 10 abstentions) et LIOT (7 pour, 4 abstentions) se sont partagés.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_8704"
+    },
+    {
+     "name": "NosParlementaires, loi intégrale",
+     "url": "https://nosparlementaires.fr/actualites/loi-integrale-violences-sexuelles-bilan-parlement"
+    },
+    {
+     "name": "Assemblée nationale, dossier législatif",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/apporter_reponse_integrale_phenomene_violences_sexuelles_sexistes_contre_femmes_enfants_17e"
+    }
+   ],
+   "contexte": "Le congé, prévu à l'article 46 de la loi intégrale, avait été rejeté de trois voix le 9 octobre 2026 avant d'être rétabli. Juste avant, une version renvoyant ce congé à une négociation entre syndicats et patronat avait été repoussée (98 pour, 257 contre). La loi a été adoptée sans opposition le 13 octobre 2026 et doit passer au Sénat en 2027.",
+   "split": {
+    "PCF": [
+     11,
+     0,
+     0
+    ],
+    "LFI": [
+     46,
+     0,
+     0
+    ],
+    "ECO": [
+     31,
+     0,
+     0
+    ],
+    "PS": [
+     59,
+     0,
+     0
+    ],
+    "REN": [
+     39,
+     0,
+     3
+    ],
+    "UDR": [
+     11,
+     0,
+     0
+    ],
+    "RN": [
+     85,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "fonds-marins",
+   "theme": "environnement",
+   "date": "17 janvier 2023",
+   "situation": "Les grands fonds marins renferment des métaux rares et stockent du carbone. Une résolution demande un moratoire sur leur exploitation minière. Ses partisans veulent protéger les océans ; ses opposants refusent de fermer cette ressource.",
+   "question": "Ce moratoire :",
+   "options": [
+    "Le soutenir",
+    "Ne pas le soutenir"
+   ],
+   "positions": {
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "LIOT": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "RN": 0
+   },
+   "actor": "Proposition de résolution sur un moratoire de l'exploitation minière des fonds marins, adoptée le 17 janvier 2023 (215 pour, 56 contre).",
+   "nuance": "LR s'est surtout abstenu (27 abstentions, 12 pour, 6 contre). L'UDR n'existait pas encore. Le RN refusait notamment qu'une interdiction s'applique aux eaux françaises.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_840"
+    },
+    {
+     "name": "L'Info durable, 17 janvier 2023",
+     "url": "https://www.linfodurable.fr/fonds-marins-lassemblee-demande-un-moratoire-international-sur-lexploitation-miniere-36416"
+    },
+    {
+     "name": "Assemblée nationale, texte adopté",
+     "url": "https://www.assemblee-nationale.fr/dyn/16/textes/l16t0061_texte-adopte-seance.pdf"
+    }
+   ],
+   "contexte": "Adoptée en 2023, la résolution, sans valeur contraignante, demande aussi à la France de bloquer toute licence d'exploitation à l'Autorité internationale des fonds marins tant que l'innocuité n'est pas démontrée par des scientifiques indépendants. Le gouvernement la soutenait : le président de la République s'était engagé à la COP27 pour l'interdiction de cette exploitation.",
+   "split": {
+    "PCF": [
+     5,
+     0,
+     0
+    ],
+    "LFI": [
+     43,
+     0,
+     0
+    ],
+    "ECO": [
+     17,
+     0,
+     0
+    ],
+    "PS": [
+     12,
+     0,
+     0
+    ],
+    "LIOT": [
+     6,
+     0,
+     0
+    ],
+    "MODEM": [
+     25,
+     0,
+     0
+    ],
+    "REN": [
+     78,
+     0,
+     0
+    ],
+    "HOR": [
+     16,
+     0,
+     0
+    ],
+    "RN": [
+     50,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "financement-audiovisuel-public",
+   "theme": "services",
+   "date": "20 novembre 2024",
+   "situation": "Depuis la fin de la redevance en 2022, les médias publics reçoivent provisoirement une part de TVA. Une loi pérennise ce financement. Pour ses partisans, il garantit leur indépendance ; ses opposants contestent leur coût.",
+   "question": "Ce financement :",
+   "options": [
+    "Le pérenniser",
+    "Ne pas le pérenniser"
+   ],
+   "positions": {
+    "PCF": 1,
+    "ECO": 1,
+    "PS": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1,
+    "UDR": 0
+   },
+   "actor": "Loi organique sur le financement de l'audiovisuel public, adoptée définitivement le 20 novembre 2024 (119 pour, 6 contre, 64 abstentions).",
+   "nuance": "Le RN, qui veut privatiser l'audiovisuel public, s'est abstenu (52 abstentions), comme LFI (11), qui jugeait le financement insuffisant. LIOT n'avait que 3 votants. L'UDR a voté contre.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_451"
+    },
+    {
+     "name": "LCP, 20 novembre 2024",
+     "url": "https://lcp.fr/actualites/audiovisuel-public-la-perennisation-du-mecanisme-de-financement-actuel-definitivement"
+    }
+   ],
+   "contexte": "La redevance, supprimée en 2022, était remplacée par une fraction de TVA qui devait prendre fin fin 2024. La loi de 2024 la maintient pour France Télévisions, Radio France, Arte, France Médias Monde, TV5 Monde et l'INA, avec un montant connu chaque année et à l'abri des gels de crédits.",
+   "split": {
+    "PCF": [
+     4,
+     0,
+     0
+    ],
+    "ECO": [
+     14,
+     0,
+     0
+    ],
+    "PS": [
+     24,
+     0,
+     0
+    ],
+    "MODEM": [
+     16,
+     0,
+     0
+    ],
+    "REN": [
+     28,
+     0,
+     0
+    ],
+    "HOR": [
+     12,
+     0,
+     0
+    ],
+    "LR": [
+     17,
+     0,
+     0
+    ],
+    "UDR": [
+     6,
      0,
      1
     ]
