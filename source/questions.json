@@ -12700,6 +12700,330 @@
      0
     ]
    }
+  },
+  {
+   "id": "impot-moins-30-ans",
+   "theme": "argent",
+   "date": "15 octobre 2026",
+   "situation": "Une proposition exonère d'impôt les revenus du travail des moins de 30 ans, jusqu'à quatre SMIC par an. Ses partisans veulent aider les jeunes à se loger et fonder une famille ; ses opposants la jugent coûteuse.",
+   "question": "Cette exonération :",
+   "options": [
+    "La créer",
+    "Ne pas la créer"
+   ],
+   "positions": {
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "UDR": 0,
+    "RN": 0
+   },
+   "actor": "Amendement au budget de l'État pour 2027, rejeté le 15 octobre 2026 (67 pour, 84 contre).",
+   "nuance": "Le RN, auteur de l'amendement, et l'UDR ont voté pour ; tous les autres groupes présents ont voté contre. LR (4 votants), LIOT (3) et Horizons (1) étaient trop peu présents pour être classés.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_8747"
+    },
+    {
+     "name": "Bon Pote, budget 2027 et votes du RN",
+     "url": "https://bonpote.com/budget-2027-avec-le-rn-les-ultra-riches-peuvent-dormir-tranquilles/"
+    }
+   ],
+   "contexte": "Proposée en 2026, l'exonération aurait concerné salariés, indépendants et agriculteurs, à titre individuel, dès les revenus de 2027 ; la part au-delà de quatre SMIC restait imposable. Elle reprenait un engagement de la campagne présidentielle de 2022 de Marine Le Pen. Le projet de budget de l'État pour 2027 a ensuite été rejeté en première lecture le 4 novembre 2026 ; le Sénat examine le texte initial du gouvernement, sans les amendements des députés.",
+   "split": {
+    "PCF": [
+     5,
+     0,
+     0
+    ],
+    "LFI": [
+     16,
+     0,
+     0
+    ],
+    "ECO": [
+     7,
+     0,
+     0
+    ],
+    "PS": [
+     19,
+     0,
+     0
+    ],
+    "MODEM": [
+     11,
+     0,
+     0
+    ],
+    "REN": [
+     17,
+     0,
+     0
+    ],
+    "UDR": [
+     6,
+     0,
+     0
+    ],
+    "RN": [
+     61,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "taxe-eoliennes",
+   "theme": "environnement",
+   "date": "3 novembre 2026",
+   "situation": "Les parcs éoliens versent chaque année une taxe aux collectivités qui les accueillent. Une proposition la multiplie par dix. Ses partisans veulent mieux dédommager ces collectivités ; ses opposants craignent de freiner l'éolien.",
+   "question": "Cette hausse :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "LR": 1,
+    "UDR": 0,
+    "RN": 0
+   },
+   "actor": "Amendement au budget de l'État pour 2027, rejeté le 3 novembre 2026 (72 pour, 84 contre).",
+   "nuance": "Le RN, auteur de l'amendement, et l'UDR ont voté pour ; LR a voté contre (5 contre, 1 abstention). Horizons s'est partagé (3 pour, 4 contre) ; LIOT n'avait que 2 votants.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_9598"
+    },
+    {
+     "name": "Bon Pote, budget 2027 et votes du RN",
+     "url": "https://bonpote.com/budget-2027-avec-le-rn-les-ultra-riches-peuvent-dormir-tranquilles/"
+    }
+   ],
+   "contexte": "Cette taxe, l'imposition forfaitaire sur les entreprises de réseaux (IFER), touche aussi les hydroliennes. En 2026, l'amendement voulait la décupler en invoquant des collectivités « exsangues » qui subissent les effets des éoliennes. Le projet de budget de l'État pour 2027 a ensuite été rejeté en première lecture le 4 novembre 2026 ; le Sénat examine le texte initial du gouvernement, sans les amendements des députés.",
+   "split": {
+    "PCF": [
+     5,
+     0,
+     0
+    ],
+    "LFI": [
+     16,
+     0,
+     0
+    ],
+    "ECO": [
+     10,
+     0,
+     0
+    ],
+    "PS": [
+     12,
+     0,
+     0
+    ],
+    "MODEM": [
+     11,
+     1,
+     0
+    ],
+    "REN": [
+     18,
+     0,
+     0
+    ],
+    "LR": [
+     5,
+     0,
+     1
+    ],
+    "UDR": [
+     6,
+     0,
+     0
+    ],
+    "RN": [
+     62,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "taxe-sucre",
+   "theme": "sante",
+   "date": "22 octobre 2026",
+   "situation": "La taxe soda frappe les boissons sucrées. Le gouvernement propose de l'étendre aux biscuits, céréales ou glaces riches en sucre. Ses partisans visent la santé publique ; ses opposants craignent des hausses de prix pour les ménages.",
+   "question": "Cette extension :",
+   "options": [
+    "L'adopter",
+    "La refuser"
+   ],
+   "positions": {
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "MODEM": 0,
+    "REN": 1,
+    "LR": 1,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Amendements de suppression de l'article 8 du budget de la Sécurité sociale pour 2027, adoptés le 22 octobre 2026 (86 pour la suppression, 58 contre).",
+   "nuance": "Le MoDem a voté pour l'extension, alors que Renaissance votait sa suppression avec LR, l'UDR et le RN. Horizons s'est partagé ; LIOT n'avait que 2 votants et les communistes aucun.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_9033"
+    },
+    {
+     "name": "F&CM, 24 octobre 2026",
+     "url": "https://www.fandcm.fr/2026/10/taxe-sucre-assemblee-senat-plfss-2027/"
+    },
+    {
+     "name": "Projet Arcadie, 23 octobre 2026",
+     "url": "https://projetarcadie.com/plfss-2027-les-deputes-ont-rejete-le-texte/"
+    }
+   ],
+   "contexte": "Le projet de 2026 visait les produits préemballés contenant au moins 10 g de sucres pour 100 g, de 4,07 à 22 euros par quintal, pour environ 300 millions d'euros par an. Selon la ministre de la Santé, cela représentait moins de 8 centimes par paquet de gâteaux. Le 23 octobre 2026, les députés ont rejeté le budget de la Sécurité sociale pour 2027 ; le Sénat examine le texte initial du gouvernement, sans les amendements des députés. La taxe y figure donc toujours.",
+   "split": {
+    "LFI": [
+     17,
+     0,
+     0
+    ],
+    "ECO": [
+     13,
+     0,
+     0
+    ],
+    "PS": [
+     9,
+     0,
+     0
+    ],
+    "MODEM": [
+     12,
+     0,
+     0
+    ],
+    "REN": [
+     6,
+     4,
+     1
+    ],
+    "LR": [
+     8,
+     0,
+     0
+    ],
+    "UDR": [
+     5,
+     0,
+     0
+    ],
+    "RN": [
+     64,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "conge-menstruel",
+   "theme": "sante",
+   "date": "21 octobre 2026",
+   "situation": "Des règles très douloureuses empêchent certaines salariées de travailler. Une proposition crée un arrêt de 13 jours par an, sans carence, sur certificat médical. Ses partisans parlent de santé publique ; ses opposants s'inquiètent du coût.",
+   "question": "Cet arrêt :",
+   "options": [
+    "Le créer",
+    "Ne pas le créer"
+   ],
+   "positions": {
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Amendement au budget de la Sécurité sociale pour 2027, rejeté le 21 octobre 2026 (62 pour, 96 contre).",
+   "nuance": "La gauche a voté pour ; le bloc central, la droite et le RN ont voté contre. Les communistes (3 votants) et LIOT (4) étaient trop peu présents pour être classés.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_8948"
+    },
+    {
+     "name": "Bon Pote, budget 2027 et votes du RN",
+     "url": "https://bonpote.com/budget-2027-avec-le-rn-les-ultra-riches-peuvent-dormir-tranquilles/"
+    }
+   ],
+   "contexte": "En 2026, l'amendement s'inspirait d'une loi espagnole. Il prévoyait un certificat médical valable un an et une prise en charge par la Sécurité sociale. Selon son exposé, 14 % des salariées s'absentent régulièrement à cause de leurs règles. Le 23 octobre 2026, les députés ont rejeté le budget de la Sécurité sociale pour 2027 ; le Sénat examine le texte initial du gouvernement, sans les amendements des députés.",
+   "split": {
+    "LFI": [
+     24,
+     0,
+     0
+    ],
+    "ECO": [
+     11,
+     0,
+     0
+    ],
+    "PS": [
+     19,
+     0,
+     0
+    ],
+    "MODEM": [
+     4,
+     2,
+     0
+    ],
+    "REN": [
+     16,
+     1,
+     0
+    ],
+    "HOR": [
+     7,
+     0,
+     1
+    ],
+    "LR": [
+     9,
+     1,
+     1
+    ],
+    "UDR": [
+     5,
+     0,
+     0
+    ],
+    "RN": [
+     51,
+     0,
+     1
+    ]
+   }
   }
  ]
 }
