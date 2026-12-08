@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08",
+ "version": "2026-12-09",
  "parties": [
   {
    "id": "LFI",
@@ -13344,6 +13344,354 @@
      6,
      0,
      1
+    ]
+   }
+  },
+  {
+   "id": "fonciere-etat",
+   "theme": "services",
+   "date": "21 juillet 2026",
+   "situation": "Les bâtiments de l'État valent 74 milliards d'euros. Une loi les confie à une société publique qui facture un loyer aux administrations. Ses partisans veulent une meilleure gestion ; ses opposants craignent une logique marchande.",
+   "question": "Cette société foncière :",
+   "options": [
+    "La créer",
+    "Ne pas la créer"
+   ],
+   "positions": {
+    "PCF": 0,
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 1,
+    "LIOT": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Proposition de loi pour moderniser la gestion du patrimoine immobilier de l'État, adoptée définitivement le 21 juillet 2026 (276 pour, 86 contre).",
+   "nuance": "Le PS a voté pour (26 pour, 2 abstentions), contrairement au reste de la gauche.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_8434"
+    },
+    {
+     "name": "Club Patrimoine, adoption définitive",
+     "url": "https://www.clubpatrimoine.com/contenus/etat-fonciere"
+    },
+    {
+     "name": "Sénat, la loi en clair",
+     "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-visant-a-moderniser-la-gestion-du-patrimoine-immobilier-de-letat.html"
+    }
+   ],
+   "contexte": "Adoptée en 2026, la loi crée un établissement public qui reçoit peu à peu la propriété des bâtiments de l'État ; les ministères y restent mais paient un loyer, pour les inciter à réduire, partager ou céder les surfaces inutiles. L'objectif affiché est de réduire le parc de 25 % d'ici 2032. La Cour des comptes estime à 140 à 150 milliards d'euros les travaux à mener d'ici 2050.",
+   "split": {
+    "PCF": [
+     11,
+     0,
+     0
+    ],
+    "LFI": [
+     49,
+     0,
+     0
+    ],
+    "ECO": [
+     26,
+     0,
+     0
+    ],
+    "PS": [
+     26,
+     0,
+     2
+    ],
+    "LIOT": [
+     19,
+     0,
+     0
+    ],
+    "MODEM": [
+     29,
+     0,
+     0
+    ],
+    "REN": [
+     68,
+     0,
+     0
+    ],
+    "HOR": [
+     29,
+     0,
+     0
+    ],
+    "LR": [
+     26,
+     0,
+     0
+    ],
+    "UDR": [
+     14,
+     0,
+     0
+    ],
+    "RN": [
+     62,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "partage-valeur",
+   "theme": "travail",
+   "date": "22 novembre 2023",
+   "situation": "Une loi oblige les entreprises rentables de 11 à 49 salariés à partager leurs bénéfices, et pérennise des primes défiscalisées. Ses partisans y voient du pouvoir d'achat ; ses opposants préfèrent augmenter les salaires.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PCF": 0,
+    "LFI": 0,
+    "PS": 1,
+    "LIOT": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1,
+    "RN": 1
+   },
+   "actor": "Loi sur le partage de la valeur en entreprise, adoptée définitivement le 22 novembre 2023 (158 pour, 36 contre).",
+   "nuance": "Les Écologistes se sont abstenus (11 abstentions), jugeant le texte peu ambitieux. Le PS a voté pour malgré sa « frustration ». L'UDR n'existait pas encore.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_3009"
+    },
+    {
+     "name": "LCP, 29 juin 2023",
+     "url": "https://lcp.fr/actualites/interessement-primes-participation-l-assemblee-a-adopte-le-projet-de-loi-sur-le-partage"
+    },
+    {
+     "name": "Journal du Net, adoption définitive",
+     "url": "https://www.journaldunet.com/management/guide-du-management/1519305-partage-de-la-valeur/"
+    }
+   ],
+   "contexte": "La loi de 2023 reprend un accord signé par le patronat et quatre syndicats sur cinq. L'obligation vaut depuis 2025 pour les entreprises dont le bénéfice atteint 1 % du chiffre d'affaires trois ans de suite, soit environ 1,5 million de salariés. La prime de partage de la valeur reste exonérée jusqu'à 3 000 euros, ou 6 000 euros avec un accord d'intéressement.",
+   "split": {
+    "PCF": [
+     5,
+     0,
+     0
+    ],
+    "LFI": [
+     31,
+     1,
+     0
+    ],
+    "PS": [
+     9,
+     0,
+     0
+    ],
+    "LIOT": [
+     7,
+     0,
+     0
+    ],
+    "MODEM": [
+     20,
+     0,
+     0
+    ],
+    "REN": [
+     67,
+     0,
+     0
+    ],
+    "HOR": [
+     11,
+     0,
+     0
+    ],
+    "LR": [
+     10,
+     0,
+     0
+    ],
+    "RN": [
+     33,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "cdi-seniors",
+   "theme": "travail",
+   "date": "15 octobre 2025",
+   "situation": "Moins de 40 % des plus de 59 ans travaillent. Une loi crée un CDI pour les chômeurs d'au moins 60 ans. Ses partisans veulent favoriser leur embauche ; ses opposants y voient un cadeau aux employeurs.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "LFI": 0,
+    "PS": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1,
+    "RN": 1
+   },
+   "actor": "Loi sur l'emploi des seniors et le dialogue social, adoptée définitivement le 15 octobre 2025 (143 pour, 25 contre).",
+   "nuance": "Les Écologistes (5 votants) et les communistes (3) se sont abstenus ; LIOT et l'UDR étaient trop peu présents. En première lecture, les Écologistes et les communistes avaient voté contre le CDI senior.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3055"
+    },
+    {
+     "name": "LCP, 3 juillet 2025",
+     "url": "https://lcp.fr/actualites/cdi-senior-retraite-progressive-les-deputes-adoptent-un-texte-visant-a-remedier-a-un"
+    },
+    {
+     "name": "Legisocial, adoption définitive",
+     "url": "https://www.legisocial.fr/actualites-sociales/7592-loi-seniors-dialogue-social-transitions-professionnelles-adoption-definitive-texte.html"
+    }
+   ],
+   "contexte": "La loi de 2025 reprend deux accords des syndicats et du patronat. Le « contrat de valorisation de l'expérience », testé cinq ans, permet à l'employeur de mettre le salarié à la retraite dès le taux plein, avec une exonération de cotisation estimée à 60 millions d'euros. Elle crée aussi une négociation obligatoire dans les entreprises de plus de 300 salariés et facilite la retraite progressive.",
+   "split": {
+    "LFI": [
+     25,
+     0,
+     0
+    ],
+    "PS": [
+     10,
+     0,
+     0
+    ],
+    "MODEM": [
+     8,
+     0,
+     0
+    ],
+    "REN": [
+     31,
+     0,
+     0
+    ],
+    "HOR": [
+     15,
+     0,
+     0
+    ],
+    "LR": [
+     11,
+     0,
+     0
+    ],
+    "RN": [
+     61,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "reconstruction-emeutes",
+   "theme": "ville",
+   "date": "20 juillet 2023",
+   "situation": "En 2023, les émeutes ont détruit mairies, écoles et commerces. Une loi accélère leur reconstruction par dérogation aux règles d'urbanisme et d'achat public. Ses partisans veulent rétablir les services ; ses opposants, d'abord faire payer les casseurs.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PCF": 1,
+    "ECO": 1,
+    "PS": 1,
+    "LIOT": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1,
+    "RN": 0
+   },
+   "actor": "Loi d'accélération de la reconstruction après les violences urbaines, adoptée définitivement le 20 juillet 2023 (260 pour, 87 contre, 59 abstentions).",
+   "nuance": "LFI s'est abstenue (54 abstentions), réclamant des fonds publics supplémentaires. Le RN, qui a voté contre, voulait priver d'aides les communes ne portant pas plainte contre les auteurs. L'UDR n'existait pas encore.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_2444"
+    },
+    {
+     "name": "LCP, 20 juillet 2023",
+     "url": "https://lcp.fr/actualites/violences-urbaines-la-loi-destinee-a-accelerer-la-reconstruction-definitivement-adoptee"
+    },
+    {
+     "name": "Banque des Territoires",
+     "url": "https://www.banquedesterritoires.fr/reconstructions-post-emeutes-le-texte-definitivement-adopte"
+    }
+   ],
+   "contexte": "Les violences ont suivi la mort de Nahel à Nanterre fin juin 2023. La loi autorise des ordonnances : reconstruction à l'identique avec dérogations au droit de l'urbanisme, marchés publics sans publicité préalable sous environ 1,5 million d'euros, et suppression de la part minimale de 20 % payée par les communes. Elle a été promulguée le 25 juillet 2023.",
+   "split": {
+    "PCF": [
+     18,
+     0,
+     2
+    ],
+    "ECO": [
+     14,
+     0,
+     0
+    ],
+    "PS": [
+     20,
+     0,
+     0
+    ],
+    "LIOT": [
+     8,
+     0,
+     0
+    ],
+    "MODEM": [
+     40,
+     0,
+     0
+    ],
+    "REN": [
+     109,
+     0,
+     0
+    ],
+    "HOR": [
+     26,
+     0,
+     0
+    ],
+    "LR": [
+     24,
+     1,
+     3
+    ],
+    "RN": [
+     84,
+     0,
+     0
     ]
    }
   }
