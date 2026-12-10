@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10",
+ "version": "2026-12-11",
  "parties": [
   {
    "id": "LFI",
@@ -13952,6 +13952,245 @@
     "RN": [
      92,
      1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "loi-urgence-agricole",
+   "theme": "alimentation",
+   "date": "20 juillet 2026",
+   "situation": "Une loi permet de déroger temporairement à l'interdiction de deux insecticides pour les noisettes, des fruits et la betterave. Ses partisans veulent sauver ces filières ; ses opposants craignent pour la santé et la nature.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PCF": 0,
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "LR": 1,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Loi d'urgence pour la protection et la souveraineté agricoles, texte de compromis adopté par l'Assemblée le 20 juillet 2026 (296 pour, 224 contre).",
+   "nuance": "Le centre s'est divisé : Renaissance (51 pour, 15 contre, 16 abstentions), le MoDem (19 pour, 11 contre), Horizons (24 pour, 3 contre, 4 abstentions) et LIOT ne sont pas placés.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_8427"
+    },
+    {
+     "name": "LCP, 21 juillet 2026",
+     "url": "https://lcp.fr/actualites/urgence-agricole-l-assemblee-approuve-le-texte-de-compromis-malgre-un-article"
+    },
+    {
+     "name": "Pleinchamp, décision du Conseil constitutionnel",
+     "url": "https://www.pleinchamp.com/actualite/loi-d-urgence-agricole-le-conseil-constitutionnel-valide-la-quasi-totalite-du-texte"
+    }
+   ],
+   "contexte": "Votée en 2026, la loi autorise l'agence sanitaire Anses à accorder des dérogations pour l'acétamipride (noisettes, pommes, cerises) et le flupyradifurone (betterave), deux néonicotinoïdes interdits en France mais autorisés dans l'Union. Elle facilite aussi les retenues d'eau agricoles. Le Conseil constitutionnel l'a validée presque entièrement le 14 août 2026, alors qu'il avait censuré en 2025 une première réautorisation de l'acétamipride.",
+   "split": {
+    "PCF": [
+     15,
+     0,
+     0
+    ],
+    "LFI": [
+     71,
+     0,
+     0
+    ],
+    "ECO": [
+     38,
+     0,
+     0
+    ],
+    "PS": [
+     66,
+     0,
+     2
+    ],
+    "LR": [
+     48,
+     0,
+     0
+    ],
+    "UDR": [
+     17,
+     0,
+     0
+    ],
+    "RN": [
+     122,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "soins-palliatifs-recours",
+   "theme": "sante",
+   "date": "13 mai 2025",
+   "situation": "Beaucoup de malades n'accèdent pas aux soins palliatifs. Un amendement permet aux proches de saisir le juge faute de prise en charge. Ses partisans veulent un droit effectif ; ses opposants craignent une multiplication des procès.",
+   "question": "Ce recours :",
+   "options": [
+    "Le créer",
+    "Ne pas le créer"
+   ],
+   "positions": {
+    "PCF": 0,
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 1,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Amendement à la loi sur les soins palliatifs, rejeté le 13 mai 2025 (62 pour, 95 contre).",
+   "nuance": "Le MoDem (1 pour, 3 contre) et LIOT (1 pour, 1 contre) étaient trop peu présents pour être placés. L'argument des procès est celui qu'a retenu le Sénat pour supprimer le droit opposable du texte.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_1641"
+    },
+    {
+     "name": "Public Sénat, adoption définitive",
+     "url": "https://www.publicsenat.fr/actualites/sante/le-parlement-adopte-definitivement-la-loi-renforcant-lacces-aux-soins-palliatifs"
+    },
+    {
+     "name": "Le Quotidien du médecin, 12 mai 2026",
+     "url": "https://www.lequotidiendumedecin.fr/sante-societe/ethique/soins-palliatifs-et-daccompagnement-ce-que-prevoit-la-loi-definitivement-adoptee-par-le-parlement"
+    }
+   ],
+   "contexte": "Selon ses auteurs, la moitié des malades concernés n'ont pas accès aux soins palliatifs. L'amendement de 2025 a été rejeté, et le Sénat a ensuite retiré du texte le droit opposable d'accès que les députés avaient voté, par crainte des contentieux. La loi du 26 mai 2026 crée des maisons d'accompagnement et une stratégie décennale de développement des soins palliatifs.",
+   "split": {
+    "PCF": [
+     6,
+     0,
+     0
+    ],
+    "LFI": [
+     19,
+     0,
+     0
+    ],
+    "ECO": [
+     8,
+     0,
+     0
+    ],
+    "PS": [
+     21,
+     0,
+     0
+    ],
+    "REN": [
+     25,
+     1,
+     0
+    ],
+    "HOR": [
+     11,
+     0,
+     0
+    ],
+    "LR": [
+     11,
+     0,
+     0
+    ],
+    "UDR": [
+     8,
+     0,
+     0
+    ],
+    "RN": [
+     40,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "endometriose-ald",
+   "theme": "sante",
+   "date": "12 octobre 2023",
+   "situation": "L'endométriose touche environ une femme sur dix. Un texte la classe automatiquement en affection de longue durée, mieux remboursée. Ses partisans veulent simplifier l'accès aux soins ; ses opposants préfèrent l'examen au cas par cas.",
+   "question": "Cette reconnaissance automatique :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 1,
+    "RN": 1
+   },
+   "actor": "Article 1 d'une proposition de loi sur l'endométriose, rejeté le 12 octobre 2023 (96 pour, 177 contre).",
+   "nuance": "Les communistes (3 votants) n'ont pas été placés ; LIOT s'est abstenu. Le ministre de la santé avait jugé le texte « opportuniste ». L'UDR n'existait pas encore.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_2750"
+    },
+    {
+     "name": "LCP, 12 octobre 2023",
+     "url": "https://lcp.fr/actualites/endometriose-le-rassemblement-national-echoue-a-faire-adopter-sa-proposition-de-loi"
+    }
+   ],
+   "contexte": "Les femmes atteintes d'endométriose peuvent demander une affection de longue durée « hors liste », accordée au cas par cas selon des critères stricts. Le texte de 2023 voulait la rendre automatique et faciliter la reconnaissance de travailleur handicapé ; après le rejet de ses deux articles, il a été retiré avant le vote final. Le gouvernement a renvoyé à la stratégie nationale contre l'endométriose lancée en 2022.",
+   "split": {
+    "LFI": [
+     29,
+     0,
+     0
+    ],
+    "ECO": [
+     12,
+     0,
+     0
+    ],
+    "PS": [
+     9,
+     0,
+     0
+    ],
+    "MODEM": [
+     19,
+     0,
+     1
+    ],
+    "REN": [
+     93,
+     0,
+     0
+    ],
+    "HOR": [
+     12,
+     0,
+     0
+    ],
+    "LR": [
+     9,
+     0,
+     0
+    ],
+    "RN": [
+     85,
+     0,
      0
     ]
    }
