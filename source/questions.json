@@ -1,5 +1,5 @@
 {
- "version": "2026-12-14",
+ "version": "2026-12-15",
  "parties": [
   {
    "id": "LFI",
@@ -14682,6 +14682,95 @@
     ],
     "RN": [
      67,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "prix-reels-medicaments",
+   "theme": "sante",
+   "date": "3 décembre 2025",
+   "situation": "Les laboratoires reversent à l'Assurance maladie des remises secrètes : plus de 9 milliards d'euros en 2024. Un amendement les rend publiques. Ses partisans veulent contrôler la dépense ; ses opposants défendent la confidentialité des négociations.",
+   "question": "Cette publication :",
+   "options": [
+    "L'imposer",
+    "Ne pas l'imposer"
+   ],
+   "positions": {
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "UDR": 0,
+    "RN": 0
+   },
+   "actor": "Amendement au budget de la Sécurité sociale 2026 en nouvelle lecture, rejeté le 3 décembre 2025 (47 pour, 229 contre).",
+   "nuance": "Les socialistes ont voté contre (48 contre, 1 pour) ; les communistes n'avaient qu'un votant. L'argument de la confidentialité, qui permettrait d'obtenir de meilleurs prix, n'est pas détaillé dans les sources consultées.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_4506"
+    },
+    {
+     "name": "Assemblée nationale, amendement n° 436 et son exposé",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2141/AN/436.pdf"
+    }
+   ],
+   "contexte": "Les prix publiés au Journal officiel ne sont pas ceux que paie réellement l'Assurance maladie, car les laboratoires reversent des remises négociées en secret avec le Comité économique des produits de santé, sur un marché de plus de 36 milliards d'euros. Une mesure de transparence avait été votée par les députés en première lecture, puis retirée par le Sénat ; l'amendement visant à la rétablir a été rejeté en décembre 2025.",
+   "split": {
+    "LFI": [
+     29,
+     0,
+     0
+    ],
+    "ECO": [
+     16,
+     0,
+     0
+    ],
+    "PS": [
+     48,
+     1,
+     0
+    ],
+    "LIOT": [
+     8,
+     0,
+     0
+    ],
+    "MODEM": [
+     16,
+     0,
+     0
+    ],
+    "REN": [
+     44,
+     0,
+     0
+    ],
+    "HOR": [
+     14,
+     0,
+     0
+    ],
+    "LR": [
+     21,
+     0,
+     0
+    ],
+    "UDR": [
+     6,
+     0,
+     0
+    ],
+    "RN": [
+     69,
      0,
      0
     ]
