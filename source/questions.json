@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15",
+ "version": "2026-12-16",
  "parties": [
   {
    "id": "LFI",
@@ -14771,6 +14771,93 @@
     ],
     "RN": [
      69,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "taxe-billets-avion",
+   "theme": "transports",
+   "date": "19 novembre 2025",
+   "situation": "Depuis 2025, la taxe sur un billet d'avion économique vers l'Europe est passée de 2,63 € à 7,40 €. Un amendement annule cette hausse. Ses partisans défendent compagnies et passagers ; ses opposants veulent faire contribuer l'aérien.",
+   "question": "Cette annulation :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "LIOT": 1,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Amendement au budget 2026, rejeté le 19 novembre 2025 (115 pour, 117 contre).",
+   "nuance": "LR a voté pour à la majorité (10 pour, 3 contre, 1 abstention) sans atteindre une majorité nette ; les communistes n'avaient que 3 votants.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3967"
+    },
+    {
+     "name": "MoneyVox, hausse de mars 2025",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/102205/billets-avion-combien-paierez-vous-en-plus-en-classe-eco-avec-la-hausse-des-taxes-en-mars"
+    },
+    {
+     "name": "Public Sénat, budget 2025",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/budget-2025-le-senat-reduit-la-hausse-de-la-taxe-sur-les-billets-davion"
+    }
+   ],
+   "contexte": "Le budget 2025 a relevé la taxe de solidarité sur les billets d'avion au 1er mars 2025, jusqu'à 40 € en économique et 120 € en affaires sur les longs trajets, pour 800 à 850 millions d'euros de recettes en plus. L'amendement de 2025, préparé avec une grande compagnie aérienne selon son exposé, a été rejeté à deux voix près ; la hausse reste en vigueur.",
+   "split": {
+    "LFI": [
+     18,
+     1,
+     0
+    ],
+    "ECO": [
+     20,
+     1,
+     0
+    ],
+    "PS": [
+     26,
+     1,
+     1
+    ],
+    "LIOT": [
+     7,
+     1,
+     0
+    ],
+    "MODEM": [
+     8,
+     0,
+     1
+    ],
+    "REN": [
+     30,
+     1,
+     0
+    ],
+    "HOR": [
+     10,
+     0,
+     0
+    ],
+    "UDR": [
+     6,
+     0,
+     0
+    ],
+    "RN": [
+     83,
      0,
      0
     ]
