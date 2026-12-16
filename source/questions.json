@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16",
+ "version": "2026-12-17",
  "parties": [
   {
    "id": "LFI",
@@ -13194,15 +13194,15 @@
     "Ne pas le soutenir"
    ],
    "positions": {
-    "PCF": 1,
-    "LFI": 1,
-    "ECO": 1,
-    "PS": 1,
-    "LIOT": 1,
-    "MODEM": 1,
-    "REN": 1,
-    "HOR": 1,
-    "RN": 0
+    "PCF": 0,
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "RN": 1
    },
    "actor": "Proposition de résolution sur un moratoire de l'exploitation minière des fonds marins, adoptée le 17 janvier 2023 (215 pour, 56 contre).",
    "nuance": "LR s'est surtout abstenu (27 abstentions, 12 pour, 6 contre). L'UDR n'existait pas encore. Le RN refusait notamment qu'une interdiction s'applique aux eaux françaises.",
@@ -13281,14 +13281,14 @@
     "Ne pas le pérenniser"
    ],
    "positions": {
-    "PCF": 1,
-    "ECO": 1,
-    "PS": 1,
-    "MODEM": 1,
-    "REN": 1,
-    "HOR": 1,
-    "LR": 1,
-    "UDR": 0
+    "PCF": 0,
+    "ECO": 0,
+    "PS": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "UDR": 1
    },
    "actor": "Loi organique sur le financement de l'audiovisuel public, adoptée définitivement le 20 novembre 2024 (119 pour, 6 contre, 64 abstentions).",
    "nuance": "Le RN, qui veut privatiser l'audiovisuel public, s'est abstenu (52 abstentions), comme LFI (11), qui jugeait le financement insuffisant. LIOT n'avait que 3 votants. L'UDR a voté contre.",
@@ -13358,17 +13358,17 @@
     "Ne pas la créer"
    ],
    "positions": {
-    "PCF": 0,
-    "LFI": 0,
-    "ECO": 0,
-    "PS": 1,
-    "LIOT": 1,
-    "MODEM": 1,
-    "REN": 1,
-    "HOR": 1,
-    "LR": 1,
-    "UDR": 1,
-    "RN": 1
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "UDR": 0,
+    "RN": 0
    },
    "actor": "Proposition de loi pour moderniser la gestion du patrimoine immobilier de l'État, adoptée définitivement le 21 juillet 2026 (276 pour, 86 contre).",
    "nuance": "Le PS a voté pour (26 pour, 2 abstentions), contrairement au reste de la gauche.",
@@ -13457,15 +13457,15 @@
     "La rejeter"
    ],
    "positions": {
-    "PCF": 0,
-    "LFI": 0,
-    "PS": 1,
-    "LIOT": 1,
-    "MODEM": 1,
-    "REN": 1,
-    "HOR": 1,
-    "LR": 1,
-    "RN": 1
+    "PCF": 1,
+    "LFI": 1,
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "RN": 0
    },
    "actor": "Loi sur le partage de la valeur en entreprise, adoptée définitivement le 22 novembre 2023 (158 pour, 36 contre).",
    "nuance": "Les Écologistes se sont abstenus (11 abstentions), jugeant le texte peu ambitieux. Le PS a voté pour malgré sa « frustration ». L'UDR n'existait pas encore.",
@@ -13544,13 +13544,13 @@
     "La rejeter"
    ],
    "positions": {
-    "LFI": 0,
-    "PS": 1,
-    "MODEM": 1,
-    "REN": 1,
-    "HOR": 1,
-    "LR": 1,
-    "RN": 1
+    "LFI": 1,
+    "PS": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "RN": 0
    },
    "actor": "Loi sur l'emploi des seniors et le dialogue social, adoptée définitivement le 15 octobre 2025 (143 pour, 25 contre).",
    "nuance": "Les Écologistes (5 votants) et les communistes (3) se sont abstenus ; LIOT et l'UDR étaient trop peu présents. En première lecture, les Écologistes et les communistes avaient voté contre le CDI senior.",
@@ -13619,15 +13619,15 @@
     "La rejeter"
    ],
    "positions": {
-    "PCF": 1,
-    "ECO": 1,
-    "PS": 1,
-    "LIOT": 1,
-    "MODEM": 1,
-    "REN": 1,
-    "HOR": 1,
-    "LR": 1,
-    "RN": 0
+    "PCF": 0,
+    "ECO": 0,
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "RN": 1
    },
    "actor": "Loi d'accélération de la reconstruction après les violences urbaines, adoptée définitivement le 20 juillet 2023 (260 pour, 87 contre, 59 abstentions).",
    "nuance": "LFI s'est abstenue (54 abstentions), réclamant des fonds publics supplémentaires. Le RN, qui a voté contre, voulait priver d'aides les communes ne portant pas plainte contre les auteurs. L'UDR n'existait pas encore.",
@@ -13706,16 +13706,16 @@
     "Ne pas la créer"
    ],
    "positions": {
-    "LFI": 1,
-    "ECO": 1,
-    "PS": 1,
-    "LIOT": 1,
-    "MODEM": 1,
-    "REN": 1,
-    "HOR": 1,
-    "LR": 1,
-    "UDR": 1,
-    "RN": 0
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "UDR": 0,
+    "RN": 1
    },
    "actor": "Article 22 du projet de budget 2026, adopté par l'Assemblée le 19 novembre 2025 (208 pour, 87 contre).",
    "nuance": "Le RN est le seul groupe à avoir voté contre. LFI s'y est ralliée après que le gouvernement a fait payer la taxe par le redevable de la TVA. Les communistes n'avaient que 3 votants.",
@@ -13799,15 +13799,15 @@
     "La supprimer"
    ],
    "positions": {
-    "PCF": 1,
-    "LFI": 1,
-    "ECO": 1,
-    "PS": 1,
-    "MODEM": 1,
-    "REN": 1,
-    "HOR": 1,
-    "UDR": 0,
-    "RN": 0
+    "PCF": 0,
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "UDR": 1,
+    "RN": 1
    },
    "actor": "Amendement de suppression à la loi PFAS, rejeté le 20 février 2025 (60 pour, 196 contre).",
    "nuance": "Le RN et l'UDR ont voté pour la suppression. LR a voté contre (7 contre, 2 abstentions) sans atteindre une majorité nette ; LIOT n'avait que 2 votants.",
@@ -13886,14 +13886,14 @@
     "Le rejeter"
    ],
    "positions": {
-    "PCF": 1,
-    "LFI": 1,
-    "ECO": 1,
-    "PS": 1,
-    "LIOT": 0,
-    "REN": 1,
-    "HOR": 0,
-    "RN": 1
+    "PCF": 0,
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "LIOT": 1,
+    "REN": 0,
+    "HOR": 1,
+    "RN": 0
    },
    "actor": "Amendement au budget 2026, adopté le 28 octobre 2025 (296 pour, 58 contre).",
    "nuance": "Horizons et LIOT ont voté contre. LR a voté contre à la majorité (19 contre, 2 pour, 5 abstentions), le MoDem s'est partagé (8 pour, 10 contre) et l'UDR aussi.",
@@ -13967,13 +13967,13 @@
     "La rejeter"
    ],
    "positions": {
-    "PCF": 0,
-    "LFI": 0,
-    "ECO": 0,
-    "PS": 0,
-    "LR": 1,
-    "UDR": 1,
-    "RN": 1
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "LR": 0,
+    "UDR": 0,
+    "RN": 0
    },
    "actor": "Loi d'urgence pour la protection et la souveraineté agricoles, texte de compromis adopté par l'Assemblée le 20 juillet 2026 (296 pour, 224 contre).",
    "nuance": "Le centre s'est divisé : Renaissance (51 pour, 15 contre, 16 abstentions), le MoDem (19 pour, 11 contre), Horizons (24 pour, 3 contre, 4 abstentions) et LIOT ne sont pas placés.",
@@ -14042,15 +14042,15 @@
     "Ne pas le créer"
    ],
    "positions": {
-    "PCF": 0,
-    "LFI": 0,
-    "ECO": 0,
-    "PS": 0,
-    "REN": 0,
-    "HOR": 0,
-    "LR": 1,
-    "UDR": 1,
-    "RN": 1
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 0,
+    "UDR": 0,
+    "RN": 0
    },
    "actor": "Amendement à la loi sur les soins palliatifs, rejeté le 13 mai 2025 (62 pour, 95 contre).",
    "nuance": "Le MoDem (1 pour, 3 contre) et LIOT (1 pour, 1 contre) étaient trop peu présents pour être placés. L'argument des procès est celui qu'a retenu le Sénat pour supprimer le droit opposable du texte.",
@@ -14129,14 +14129,14 @@
     "La rejeter"
    ],
    "positions": {
-    "LFI": 0,
-    "ECO": 0,
-    "PS": 0,
-    "MODEM": 0,
-    "REN": 0,
-    "HOR": 0,
-    "LR": 1,
-    "RN": 1
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 0,
+    "RN": 0
    },
    "actor": "Article 1 d'une proposition de loi sur l'endométriose, rejeté le 12 octobre 2023 (96 pour, 177 contre).",
    "nuance": "Les communistes (3 votants) n'ont pas été placés ; LIOT s'est abstenu. Le ministre de la santé avait jugé le texte « opportuniste ». L'UDR n'existait pas encore.",
@@ -14206,12 +14206,12 @@
     "Ne pas le créer"
    ],
    "positions": {
-    "LFI": 1,
-    "ECO": 1,
-    "PS": 1,
-    "MODEM": 1,
-    "LR": 0,
-    "RN": 0
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "MODEM": 0,
+    "LR": 1,
+    "RN": 1
    },
    "actor": "Article 1 d'une proposition de loi contre la concentration des médias, adopté le 12 février 2026 (89 pour, 62 contre).",
    "nuance": "Renaissance s'est abstenue (3 abstentions) ; les communistes (4 votants), l'UDR (4), Horizons (3) étaient trop peu présents, LIOT n'a pas voté. Le gouvernement s'en est remis à la sagesse de l'Assemblée, en jugeant le texte imprécis.",
@@ -14279,13 +14279,13 @@
     "Non"
    ],
    "positions": {
-    "LFI": 0,
-    "ECO": 0,
-    "REN": 1,
-    "HOR": 1,
-    "LR": 1,
-    "UDR": 0,
-    "RN": 0
+    "LFI": 1,
+    "ECO": 1,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "UDR": 1,
+    "RN": 1
    },
    "actor": "Amendement à une proposition de loi contre les violences sexuelles, rejeté le 28 janvier 2025 (62 pour, 87 contre).",
    "nuance": "Les socialistes se sont abstenus (10 abstentions). Le MoDem (8 pour, 3 contre) n'est pas placé ; LIOT et les communistes étaient trop peu présents.",
@@ -14354,16 +14354,16 @@
     "La refuser"
    ],
    "positions": {
-    "PCF": 0,
-    "LFI": 0,
-    "ECO": 0,
-    "LIOT": 0,
-    "MODEM": 1,
-    "REN": 1,
-    "HOR": 1,
-    "LR": 1,
-    "UDR": 1,
-    "RN": 1
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "LIOT": 1,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "UDR": 0,
+    "RN": 0
    },
    "actor": "Loi autorisant la ratification de l'amendement de 2009 au protocole de Londres, adoptée définitivement le 17 juin 2025 (261 pour, 107 contre).",
    "nuance": "Les socialistes se sont abstenus (39 abstentions, 5 contre). LIOT a voté contre avec 5 votants (4 contre, 1 pour).",
@@ -14447,14 +14447,14 @@
     "La rejeter"
    ],
    "positions": {
-    "PCF": 0,
-    "LFI": 0,
-    "PS": 1,
-    "MODEM": 1,
-    "REN": 1,
-    "HOR": 1,
-    "LR": 1,
-    "RN": 0
+    "PCF": 1,
+    "LFI": 1,
+    "PS": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "RN": 1
    },
    "actor": "Loi mettant fin aux régimes d'exception créés contre le Covid-19, adoptée le 25 juillet 2022 (184 pour, 149 contre).",
    "nuance": "Les Écologistes se sont abstenus (11 abstentions) ; LIOT s'est partagé (3 contre, 3 abstentions). Les raisons des opposants ne sont pas détaillées dans les sources. L'UDR n'existait pas encore.",
@@ -14528,16 +14528,16 @@
     "La rejeter"
    ],
    "positions": {
-    "PCF": 1,
-    "LFI": 1,
-    "ECO": 1,
-    "PS": 0,
-    "LIOT": 0,
-    "MODEM": 0,
-    "REN": 0,
-    "HOR": 0,
-    "LR": 0,
-    "RN": 0
+    "PCF": 0,
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 1,
+    "LIOT": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1,
+    "RN": 1
    },
    "actor": "Amendement au budget 2026, rejeté le 25 octobre 2025 (90 pour, 235 contre).",
    "nuance": "Les socialistes ont voté contre (54 contre, 3 pour). L'UDR n'avait que 3 votants.",
@@ -14621,14 +14621,14 @@
     "Le rejeter"
    ],
    "positions": {
-    "LFI": 0,
-    "ECO": 0,
-    "PS": 1,
-    "LIOT": 1,
-    "REN": 1,
-    "LR": 1,
-    "UDR": 1,
-    "RN": 1
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 0,
+    "LIOT": 0,
+    "REN": 0,
+    "LR": 0,
+    "UDR": 0,
+    "RN": 0
    },
    "actor": "Amendement à la loi d'urgence agricole, adopté le 27 mai 2026 (145 pour, 34 contre), contre l'avis du gouvernement.",
    "nuance": "Horizons (7 pour, 3 abstentions) et le MoDem (3 votants) ne sont pas placés ; les communistes n'ont pas voté. Le gouvernement s'y opposait en invoquant la sécurité publique.",
@@ -14698,16 +14698,16 @@
     "Ne pas l'imposer"
    ],
    "positions": {
-    "LFI": 1,
-    "ECO": 1,
-    "PS": 0,
-    "LIOT": 0,
-    "MODEM": 0,
-    "REN": 0,
-    "HOR": 0,
-    "LR": 0,
-    "UDR": 0,
-    "RN": 0
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 1,
+    "LIOT": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1,
+    "UDR": 1,
+    "RN": 1
    },
    "actor": "Amendement au budget de la Sécurité sociale 2026 en nouvelle lecture, rejeté le 3 décembre 2025 (47 pour, 229 contre).",
    "nuance": "Les socialistes ont voté contre (48 contre, 1 pour) ; les communistes n'avaient qu'un votant. L'argument de la confidentialité, qui permettrait d'obtenir de meilleurs prix, n'est pas détaillé dans les sources consultées.",
@@ -14787,15 +14787,15 @@
     "La rejeter"
    ],
    "positions": {
-    "LFI": 0,
-    "ECO": 0,
-    "PS": 0,
-    "LIOT": 1,
-    "MODEM": 0,
-    "REN": 0,
-    "HOR": 0,
-    "UDR": 1,
-    "RN": 1
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "LIOT": 0,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1,
+    "UDR": 0,
+    "RN": 0
    },
    "actor": "Amendement au budget 2026, rejeté le 19 novembre 2025 (115 pour, 117 contre).",
    "nuance": "LR a voté pour à la majorité (10 pour, 3 contre, 1 abstention) sans atteindre une majorité nette ; les communistes n'avaient que 3 votants.",
@@ -14859,6 +14859,93 @@
     "RN": [
      83,
      0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "promotions-hygiene",
+   "theme": "consommer",
+   "date": "17 mars 2025",
+   "situation": "Depuis 2024, les promotions sur l'hygiène et l'entretien sont plafonnées à 34 % du prix. Un amendement passe à 40 %. Pour : des prix plus bas. Contre : une guerre des prix nuisible aux petits fabricants.",
+   "question": "Ce plafond :",
+   "options": [
+    "Relevé à 40 %",
+    "Maintenu à 34 %"
+   ],
+   "positions": {
+    "LIOT": 0,
+    "LR": 0,
+    "UDR": 0,
+    "RN": 0,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "MODEM": 1,
+    "REN": 1
+   },
+   "actor": "Amendement à la proposition de loi sur les relations commerciales dans l'agroalimentaire, adopté le 17 mars 2025 (77 pour, 72 contre).",
+   "nuance": "Horizons s'est partagé (5 pour, 2 contre) et n'est pas placé ; les communistes n'avaient qu'un votant, abstenu. Les écologistes avaient 6 votants, tous contre.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_1026"
+    },
+    {
+     "name": "Sénat, L'essentiel sur la proposition de loi",
+     "url": "https://senat.fr/lessentiel/ppl24-451.pdf"
+    },
+    {
+     "name": "Pleinchamp, 12 avril 2025",
+     "url": "https://www.pleinchamp.com/actualite/le-seuil-de-revente-a-perte-et-l-encadrement-des-promotions-proroges-jusqu-en-avril-2028"
+    }
+   ],
+   "contexte": "Une loi de 2023 a étendu en mars 2024 aux produits d'hygiène, de parfumerie et d'entretien le plafond des promotions déjà appliqué à l'alimentation : 34 % du prix et 25 % des volumes vendus. En mars 2025, l'Assemblée a adopté de justesse cet amendement qui le relève à 40 % jusqu'en 2028, et la loi définitive d'avril 2025 a retenu ce plafond de 40 % jusqu'au 15 avril 2028.",
+   "split": {
+    "LIOT": [
+     5,
+     0,
+     0
+    ],
+    "LR": [
+     11,
+     0,
+     0
+    ],
+    "UDR": [
+     5,
+     0,
+     0
+    ],
+    "RN": [
+     48,
+     0,
+     0
+    ],
+    "LFI": [
+     19,
+     0,
+     0
+    ],
+    "ECO": [
+     6,
+     0,
+     0
+    ],
+    "PS": [
+     15,
+     0,
+     0
+    ],
+    "MODEM": [
+     11,
+     0,
+     0
+    ],
+    "REN": [
+     18,
+     3,
      0
     ]
    }
