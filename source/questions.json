@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17",
+ "version": "2026-12-18",
  "parties": [
   {
    "id": "LFI",
@@ -14947,6 +14947,160 @@
      18,
      3,
      0
+    ]
+   }
+  },
+  {
+   "id": "salaires-plus-10",
+   "theme": "travail",
+   "date": "12 janvier 2023",
+   "situation": "En 2023, une proposition exonère de cotisations les hausses de 10 % des salaires nets jusqu'à trois SMIC, au choix de l'employeur. Pour : du pouvoir d'achat à moindre coût. Contre : moins de recettes sociales.",
+   "question": "Cette exonération :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "RN": 0,
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1
+   },
+   "actor": "Amendements de suppression de l'article 1 de la proposition de loi, adoptés le 12 janvier 2023 (124 pour, 85 contre).",
+   "nuance": "Voter pour la suppression revenait à rejeter l'exonération. LR s'est abstenu (5 abstentions) et LIOT n'avait que 2 votants. L'UDR n'existait pas encore.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_824"
+    },
+    {
+     "name": "LCP, 12 janvier 2023",
+     "url": "https://lcp.fr/actualites/salaires-la-proposition-de-loi-du-rassemblement-national-recalee-par-l-assemblee-160427"
+    }
+   ],
+   "contexte": "Le dispositif, facultatif, aurait concerné environ 90 % des salariés jusqu'au 31 décembre 2027. Le gouvernement jugeait qu'il profiterait surtout aux mieux payés (jusqu'à 4 000 € nets par mois), la gauche y voyait une perte de recettes pour la protection sociale. Ses deux articles ont été supprimés le 12 janvier 2023 et le texte a été rejeté.",
+   "split": {
+    "RN": [
+     84,
+     0,
+     0
+    ],
+    "PCF": [
+     5,
+     0,
+     0
+    ],
+    "LFI": [
+     16,
+     0,
+     0
+    ],
+    "ECO": [
+     8,
+     0,
+     0
+    ],
+    "PS": [
+     9,
+     0,
+     0
+    ],
+    "MODEM": [
+     16,
+     0,
+     0
+    ],
+    "REN": [
+     63,
+     0,
+     0
+    ],
+    "HOR": [
+     6,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pesticides-captages",
+   "theme": "environnement",
+   "date": "12 février 2026",
+   "situation": "En 2026, une proposition interdit d'ici 2030 pesticides et engrais de synthèse autour des captages d'eau potable. Un amendement la supprime. Pour : préserver les rendements agricoles. Contre : protéger l'eau, des milliers de captages ayant fermé.",
+   "question": "Cette interdiction :",
+   "options": [
+    "La supprimer",
+    "La garder"
+   ],
+   "positions": {
+    "RN": 0,
+    "LR": 0,
+    "UDR": 0,
+    "PCF": 1,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "REN": 1
+   },
+   "actor": "Amendement à la proposition de loi pour protéger l'eau potable, rejeté le 12 février 2026 (77 pour, 112 contre).",
+   "nuance": "Le MoDem a voté contre (5 contre, 2 abstentions) sans majorité nette ; Horizons et LIOT se sont abstenus. Le texte a été retiré par ses auteurs avant le vote final.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_5376"
+    },
+    {
+     "name": "Banque des Territoires, février 2026",
+     "url": "https://localtis.banquedesterritoires.fr/bibliotheque-des-actualites/protection-de-leau-potable-la-proposition-de-loi-ecologiste-retiree-en-cours-dexamen-lassemblee"
+    }
+   ],
+   "contexte": "Entre 1980 et 2024, 14 300 captages d'eau potable, plus d'un tiers du total, ont fermé à cause de pollutions aux pesticides et aux nitrates. Selon ses opposants, l'interdiction dans ces zones, qui couvrent environ 20 % des terres agricoles, ferait baisser fortement les rendements. En 2026, après plus de quatre heures de débat et des centaines d'amendements, les auteurs ont retiré le texte, qui n'est donc pas devenu loi.",
+   "split": {
+    "RN": [
+     59,
+     0,
+     0
+    ],
+    "LR": [
+     12,
+     0,
+     0
+    ],
+    "UDR": [
+     6,
+     0,
+     0
+    ],
+    "PCF": [
+     5,
+     0,
+     0
+    ],
+    "LFI": [
+     38,
+     0,
+     0
+    ],
+    "ECO": [
+     36,
+     0,
+     0
+    ],
+    "PS": [
+     17,
+     0,
+     0
+    ],
+    "REN": [
+     11,
+     0,
+     1
     ]
    }
   }
