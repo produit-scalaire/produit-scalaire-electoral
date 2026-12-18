@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18",
+ "version": "2026-12-19",
  "parties": [
   {
    "id": "LFI",
@@ -15101,6 +15101,83 @@
      11,
      0,
      1
+    ]
+   }
+  },
+  {
+   "id": "parkings-hopitaux",
+   "theme": "sante",
+   "date": "30 octobre 2025",
+   "situation": "La plupart des parkings d'hôpitaux publics sont payants. Une proposition en impose un gratuit, payé par l'État. Pour : moins de frais pour patients et soignants. Contre : recettes perdues, contrats coûteux à rompre.",
+   "question": "Ce parking gratuit :",
+   "options": [
+    "L'imposer",
+    "Ne pas l'imposer"
+   ],
+   "positions": {
+    "RN": 0,
+    "UDR": 0,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "MODEM": 1,
+    "REN": 1,
+    "HOR": 1
+   },
+   "actor": "Article 1 de la proposition de loi sur la gratuité des parkings d'hôpitaux publics, rejeté le 30 octobre 2025 (134 pour, 144 contre).",
+   "nuance": "LR s'est abstenu (5 abstentions, 1 contre) ; les communistes (4 votants) et LIOT (1) ne sont pas placés. LFI et les écologistes se disaient favorables à la gratuité mais jugeaient ce texte trompeur ou coûteux pour les hôpitaux.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3274"
+    },
+    {
+     "name": "Assemblée nationale, rapport n° 1989",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion-soc/l17b1989_rapport-fond.pdf"
+    }
+   ],
+   "contexte": "Selon le ministère, seuls un tiers des parkings de centres hospitaliers et un quart de ceux des CHU restent gratuits ; les sociétés qui les gèrent versent environ 6 millions d'euros par an aux hôpitaux. Le texte de 2025 interdisait les nouvelles concessions et faisait compenser les coûts par l'État, alors que rompre les contrats existants pourrait coûter plus de 400 millions d'euros. Son article principal ayant été rejeté, la proposition n'a pas abouti.",
+   "split": {
+    "RN": [
+     119,
+     0,
+     0
+    ],
+    "UDR": [
+     14,
+     0,
+     0
+    ],
+    "LFI": [
+     47,
+     0,
+     0
+    ],
+    "ECO": [
+     17,
+     0,
+     0
+    ],
+    "PS": [
+     36,
+     1,
+     0
+    ],
+    "MODEM": [
+     5,
+     0,
+     0
+    ],
+    "REN": [
+     28,
+     0,
+     0
+    ],
+    "HOR": [
+     5,
+     0,
+     0
     ]
    }
   }
