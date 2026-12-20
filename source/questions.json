@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19",
+ "version": "2026-12-21",
  "parties": [
   {
    "id": "LFI",
@@ -15176,6 +15176,103 @@
     ],
     "HOR": [
      5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "taxe-mutuelles",
+   "theme": "sante",
+   "date": "4 décembre 2025",
+   "situation": "Le budget 2026 de la Sécurité sociale crée une taxe de 2,05 % sur les cotisations des complémentaires santé. Pour : les faire participer aux dépenses de santé. Contre : un coût répercuté sur les adhérents.",
+   "question": "Cette taxe :",
+   "options": [
+    "La créer",
+    "Ne pas la créer"
+   ],
+   "positions": {
+    "PS": 0,
+    "LIOT": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "LFI": 1,
+    "ECO": 1,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Article 7 du budget de la Sécurité sociale pour 2026, adopté en nouvelle lecture le 4 décembre 2025 (151 pour, 131 contre).",
+   "nuance": "Les communistes (4 votants, tous contre) ne sont pas placés. Les socialistes ont soutenu la taxe dans le cadre du compromis sur ce budget.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_4559"
+    },
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_4555"
+    },
+    {
+     "name": "MoneyVox, décembre 2025",
+     "url": "https://www.moneyvox.fr/assurance/actualites/105537/pourquoi-la-taxe-sur-les-mutuelles-est-une-mauvaise-nouvelle-pour-vos-cotisations"
+    },
+    {
+     "name": "LCP, décembre 2025",
+     "url": "https://lcp.fr/actualites/budget-de-la-secu-que-contient-le-texte-vote-a-l-assemblee-422722"
+    }
+   ],
+   "contexte": "Cette contribution exceptionnelle, prélevée en 2026 sur les mutuelles, assureurs et institutions de prévoyance, doit rapporter environ un milliard d'euros. Le gouvernement invoquait la part croissante des dépenses prises en charge par l'Assurance maladie ; les complémentaires répondaient qu'elles n'ont pas de réserves cachées et que la taxe pèserait sur les tarifs. Elle figure dans la loi de financement de la Sécurité sociale pour 2026, définitivement adoptée en décembre 2025, qui prévoit une négociation sur sa répercussion.",
+   "split": {
+    "PS": [
+     42,
+     0,
+     2
+    ],
+    "LIOT": [
+     5,
+     0,
+     0
+    ],
+    "MODEM": [
+     21,
+     0,
+     0
+    ],
+    "REN": [
+     52,
+     0,
+     0
+    ],
+    "HOR": [
+     13,
+     0,
+     0
+    ],
+    "LR": [
+     17,
+     0,
+     0
+    ],
+    "LFI": [
+     43,
+     0,
+     0
+    ],
+    "ECO": [
+     18,
+     0,
+     1
+    ],
+    "UDR": [
+     6,
+     0,
+     1
+    ],
+    "RN": [
+     60,
      0,
      0
     ]
