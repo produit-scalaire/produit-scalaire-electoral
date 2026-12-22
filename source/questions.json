@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22",
+ "version": "2026-12-23",
  "parties": [
   {
    "id": "LFI",
@@ -15589,6 +15589,152 @@
      31,
      0,
      0
+    ]
+   }
+  },
+  {
+   "id": "allocations-premier-enfant",
+   "theme": "argent",
+   "date": "5 juin 2025",
+   "situation": "Les allocations familiales commencent au deuxième enfant. Une proposition les verse dès le premier. Pour : un tiers des familles n'ont qu'un enfant. Contre : 3 à 4 milliards par an, sans cibler les modestes.",
+   "question": "Cette extension :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "RN": 0,
+    "LFI": 0,
+    "PS": 0,
+    "ECO": 0,
+    "PCF": 0,
+    "REN": 1,
+    "HOR": 1
+   },
+   "actor": "Article 1er de la proposition de loi visant à verser les allocations familiales dès le premier enfant, adopté en première lecture le 5 juin 2025 (98 pour, 22 contre).",
+   "nuance": "Vote sur l'article 1er, qui porte la mesure. Les Républicains, l'UDR, LIOT et le MoDem avaient moins de 5 votants et ne sont pas placés : les trois premiers ont voté pour, le MoDem contre.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_2266"
+    },
+    {
+     "name": "LCP, juin 2025",
+     "url": "https://lcp.fr/actualites/l-assemblee-dit-oui-au-versement-des-allocations-familiales-des-le-premier-enfant-380181"
+    }
+   ],
+   "contexte": "En juin 2025, l'Assemblée a adopté en première lecture une proposition de loi versant les allocations familiales dès le premier enfant, comme c'est déjà le cas outre-mer. Le gouvernement estimait le coût à 3 à 4 milliards d'euros par an et notait que la mesure réduirait le RSA et la prime d'activité des ménages concernés. Le texte a été transmis au Sénat.",
+   "split": {
+    "RN": [
+     28,
+     0,
+     0
+    ],
+    "LFI": [
+     17,
+     0,
+     0
+    ],
+    "PS": [
+     11,
+     0,
+     0
+    ],
+    "ECO": [
+     20,
+     0,
+     0
+    ],
+    "PCF": [
+     14,
+     0,
+     0
+    ],
+    "REN": [
+     13,
+     0,
+     0
+    ],
+    "HOR": [
+     6,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "cadmium-engrais",
+   "theme": "alimentation",
+   "date": "3 juin 2026",
+   "situation": "Le cadmium, métal toxique des engrais phosphatés, s'accumule dans les sols puis dans l'alimentation. Une proposition abaisse fortement le seuil autorisé dès 2027. Pour : protéger la santé. Contre : calendrier trop rapide pour les agriculteurs.",
+   "question": "Ce durcissement :",
+   "options": [
+    "L'adopter",
+    "Le rejeter"
+   ],
+   "positions": {
+    "ECO": 0,
+    "LFI": 0,
+    "PS": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "RN": 1
+   },
+   "actor": "Proposition de loi visant à réduire les risques sanitaires liés au cadmium dans l'alimentation, adoptée en première lecture le 3 juin 2026 (144 pour, 22 contre).",
+   "nuance": "Les communistes (4 votants), l'UDR, LIOT et Les Républicains (moins de 5 votants chacun) ne sont pas placés ; l'UDR a voté contre et LR s'est partagé. Le gouvernement s'opposait au calendrier.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_7303"
+    },
+    {
+     "name": "Vie publique",
+     "url": "https://www.vie-publique.fr/loi/303453-cadmium-limiter-les-risques-dans-lalimentation-proposition-de-loi"
+    },
+    {
+     "name": "Banque des Territoires, juin 2026",
+     "url": "https://www.banquedesterritoires.fr/lassemblee-nationale-adopte-une-proposition-de-loi-pour-limiter-lexposition-au-cadmium"
+    }
+   ],
+   "contexte": "En juin 2026, l'Assemblée a adopté en première lecture une proposition de loi limitant le cadmium dans les engrais phosphatés à 40 mg par kilo de phosphore (P₂O₅) en 2027, puis 20 mg en 2030, contre 60 mg dans la règle européenne. Le gouvernement préférait une baisse plus lente, jusqu'en 2038, au nom de la compétitivité agricole. Le texte attend son examen au Sénat.",
+   "split": {
+    "ECO": [
+     32,
+     0,
+     0
+    ],
+    "LFI": [
+     44,
+     0,
+     0
+    ],
+    "PS": [
+     21,
+     0,
+     0
+    ],
+    "MODEM": [
+     11,
+     0,
+     1
+    ],
+    "REN": [
+     20,
+     0,
+     1
+    ],
+    "HOR": [
+     8,
+     0,
+     0
+    ],
+    "RN": [
+     19,
+     0,
+     1
     ]
    }
   }
