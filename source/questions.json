@@ -1,5 +1,5 @@
 {
- "version": "2026-12-21",
+ "version": "2026-12-22",
  "parties": [
   {
    "id": "LFI",
@@ -15273,6 +15273,320 @@
     ],
     "RN": [
      60,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "guichets-physiques",
+   "theme": "services",
+   "date": "30 novembre 2023",
+   "situation": "Beaucoup de démarches administratives se font seulement en ligne. Une proposition garantit partout un agent au guichet ou une démarche par courrier. Pour : n'exclure personne. Contre : un coût, alors que France services existe.",
+   "question": "Cette garantie :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "LFI": 0,
+    "PCF": 0,
+    "PS": 0,
+    "ECO": 0,
+    "RN": 0,
+    "MODEM": 1
+   },
+   "actor": "Proposition de loi sur la réouverture des accueils physiques dans les services publics, adoptée en première lecture le 30 novembre 2023 (122 pour, 29 contre, 37 abstentions).",
+   "nuance": "Renaissance s'est abstenu (35 abstentions). Horizons (3 votants), LR (3) et LIOT (2) avaient trop peu de votants pour être placés. L'UDR n'existait pas encore.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_3115"
+    },
+    {
+     "name": "Acteurs publics, 30 novembre 2023",
+     "url": "https://acteurspublics.fr/articles/les-deputes-votent-une-loi-pour-mettre-un-coup-de-frein-au-tout-dematerialisation-des-services-publics"
+    },
+    {
+     "name": "Vie publique, dossier",
+     "url": "https://www.vie-publique.fr/loi/292097-services-publics-reouverture-des-accueils-physiques-proposition-de-loi"
+    }
+   ],
+   "contexte": "Le texte posait le principe que nul ne peut être contraint à une démarche dématérialisée : chaque démarche devait rester possible par courrier et chacun pouvait être reçu par un agent. Le gouvernement s'y opposait, citant environ 2 700 maisons France services. Adoptée par l'Assemblée en 2023, la proposition n'a pas été examinée par le Sénat et n'est donc pas devenue loi.",
+   "split": {
+    "LFI": [
+     72,
+     0,
+     0
+    ],
+    "PCF": [
+     6,
+     0,
+     0
+    ],
+    "PS": [
+     11,
+     0,
+     0
+    ],
+    "ECO": [
+     7,
+     0,
+     0
+    ],
+    "RN": [
+     21,
+     0,
+     0
+    ],
+    "MODEM": [
+     24,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "logement-agents-publics",
+   "theme": "logement",
+   "date": "17 juin 2026",
+   "situation": "Infirmiers, enseignants ou policiers peinent à se loger près de leur travail. Une loi leur réserve plus de logements sociaux, liés à leur poste. Pour : garder ces agents. Contre : une inégalité avec le privé.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "RN": 0,
+    "REN": 0,
+    "LR": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "UDR": 0,
+    "LFI": 1,
+    "PS": 1,
+    "ECO": 1,
+    "PCF": 1
+   },
+   "actor": "Loi pour améliorer l'accès au logement des travailleurs des services publics, texte de compromis adopté définitivement le 17 juin 2026 (292 pour, 160 contre).",
+   "nuance": "LIOT s'est surtout abstenu (12 abstentions, 2 pour, 2 contre) et n'est pas placé.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_7408"
+    },
+    {
+     "name": "Acteurs publics, juin 2026",
+     "url": "https://acteurspublics.fr/articles/la-proposition-de-loi-sur-lacces-au-logement-public-des-fonctionnaires-adoptee-au-parlement-malgre-les-critiques-de-la-gauche/"
+    }
+   ],
+   "contexte": "La loi de 2026 ouvre aux agents publics des logements sociaux liés à leur emploi, à libérer six mois après la fin de leurs fonctions, et permet à l'État de réserver jusqu'à 50 % des logements construits sur les terrains qu'il cède, contre 10 % auparavant. Ses opposants estimaient qu'elle gère la pénurie sans faire construire davantage de logements sociaux.",
+   "split": {
+    "RN": [
+     89,
+     0,
+     0
+    ],
+    "REN": [
+     80,
+     0,
+     0
+    ],
+    "LR": [
+     42,
+     0,
+     0
+    ],
+    "MODEM": [
+     24,
+     0,
+     2
+    ],
+    "HOR": [
+     33,
+     0,
+     0
+    ],
+    "UDR": [
+     17,
+     0,
+     0
+    ],
+    "LFI": [
+     63,
+     0,
+     0
+    ],
+    "PS": [
+     51,
+     0,
+     0
+    ],
+    "ECO": [
+     31,
+     0,
+     0
+    ],
+    "PCF": [
+     13,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "concours-talents",
+   "theme": "services",
+   "date": "18 février 2025",
+   "situation": "Depuis 2021, des écoles comme l'ex-ENA réservent 10 à 15 % de leurs places à des boursiers via des concours « Talents ». Une loi le prolonge. Pour : diversifier la haute administration. Contre : un passe-droit.",
+   "question": "Ce dispositif :",
+   "options": [
+    "Le prolonger",
+    "Y mettre fin"
+   ],
+   "positions": {
+    "REN": 0,
+    "PS": 0,
+    "LR": 0,
+    "ECO": 0,
+    "MODEM": 0,
+    "HOR": 0,
+    "RN": 1
+   },
+   "actor": "Proposition de loi prolongeant l'expérimentation des concours « Talents », adoptée en première lecture le 18 février 2025 (112 pour, 48 contre).",
+   "nuance": "LFI s'est abstenu (23 abstentions), le jugeant trop limité face aux inégalités. L'UDR (3 votants, contre), les communistes (2) et LIOT (1) ne sont pas placés.",
+   "reliability": 3,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_840"
+    },
+    {
+     "name": "LCP, 17 février 2025",
+     "url": "https://lcp.fr/actualites/egalite-des-chances-la-prolongation-du-dispositif-concours-talents-a-l-ordre-du-jour-de"
+    },
+    {
+     "name": "Banque des Territoires, mars 2025",
+     "url": "https://www.banquedesterritoires.fr/concours-de-la-fonction-publique-le-parlement-prolonge-lexperimentation-concours-talents"
+    }
+   ],
+   "contexte": "Lancés en 2021 pour trois ans, ces concours spéciaux concernent l'INSP (ex-ENA), l'INET, l'EHESP, l'école de police et l'école pénitentiaire. La loi du 24 mars 2025 les prolonge jusqu'au 31 août 2028 et prévoit une évaluation d'ici là.",
+   "split": {
+    "REN": [
+     25,
+     0,
+     0
+    ],
+    "PS": [
+     37,
+     0,
+     0
+    ],
+    "LR": [
+     9,
+     1,
+     1
+    ],
+    "ECO": [
+     6,
+     0,
+     0
+    ],
+    "MODEM": [
+     12,
+     0,
+     0
+    ],
+    "HOR": [
+     19,
+     0,
+     0
+    ],
+    "RN": [
+     44,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "testing-discriminations",
+   "theme": "travail",
+   "date": "6 décembre 2023",
+   "situation": "Des CV fictifs révèlent des discriminations à l'embauche. Une proposition confie ces tests à l'État et permet de nommer les entreprises fautives. Pour : faire reculer les discriminations. Contre : trop timide, ou trop intrusif.",
+   "question": "Ce dispositif :",
+   "options": [
+    "L'adopter",
+    "Le rejeter"
+   ],
+   "positions": {
+    "REN": 0,
+    "MODEM": 0,
+    "LIOT": 0,
+    "HOR": 0,
+    "PS": 1,
+    "LFI": 1,
+    "LR": 1,
+    "RN": 1
+   },
+   "actor": "Proposition de loi contre les discriminations par la pratique de tests, adoptée en première lecture le 6 décembre 2023 (102 pour, 81 contre).",
+   "nuance": "Les oppositions venaient de motifs opposés : la gauche jugeait le texte trop timide ou redondant avec le Défenseur des droits, LR et le RN le jugeaient inquisitorial envers les entreprises. Les écologistes se sont partagés et les communistes (4 votants) ne sont pas placés.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_3144"
+    },
+    {
+     "name": "LCP, décembre 2023",
+     "url": "https://lcp.fr/actualites/lutte-contre-les-discriminations-la-proposition-de-loi-de-la-majorite-adoptee-en"
+    },
+    {
+     "name": "Public Sénat, mars 2024",
+     "url": "https://www.publicsenat.fr/actualites/societe/lutte-contre-les-discriminations-le-senat-adopte-un-texte-largement-reduit"
+    }
+   ],
+   "contexte": "Le texte de 2023 confiait des campagnes de tests à une délégation interministérielle, prévoyait la publication du nom des entreprises refusant de corriger leurs pratiques et une amende jusqu'à 1 % de la masse salariale. En mars 2024, le Sénat a supprimé les sanctions et les tests individuels, ne gardant que les tests statistiques dans les grandes entreprises ; le texte n'a pas été adopté définitivement depuis.",
+   "split": {
+    "REN": [
+     76,
+     0,
+     0
+    ],
+    "MODEM": [
+     12,
+     0,
+     0
+    ],
+    "LIOT": [
+     7,
+     0,
+     0
+    ],
+    "HOR": [
+     5,
+     0,
+     0
+    ],
+    "PS": [
+     7,
+     0,
+     0
+    ],
+    "LFI": [
+     24,
+     0,
+     0
+    ],
+    "LR": [
+     13,
+     0,
+     0
+    ],
+    "RN": [
+     31,
      0,
      0
     ]
