@@ -1,5 +1,5 @@
 {
- "version": "2026-12-23",
+ "version": "2026-12-24",
  "parties": [
   {
    "id": "LFI",
@@ -15735,6 +15735,156 @@
      19,
      0,
      1
+    ]
+   }
+  },
+  {
+   "id": "bus-ratp-concurrence",
+   "theme": "transports",
+   "date": "12 décembre 2023",
+   "situation": "L'Europe impose d'ouvrir les bus RATP à la concurrence. Une loi étale cette ouverture jusqu'en 2026 avec des garanties pour les chauffeurs. Pour : éviter la pagaille. Contre : il fallait renoncer à la mise en concurrence.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "RN": 0,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1
+   },
+   "actor": "Proposition de loi relative à l'ouverture à la concurrence du réseau de bus francilien de la RATP, vote final de l'Assemblée le 12 décembre 2023 (148 pour, 41 contre).",
+   "nuance": "La gauche a voté contre parce qu'elle refusait la mise en concurrence elle-même, pas l'étalement du calendrier. Les communistes (4 votants) et LIOT (4 votants) ne sont pas placés.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_3205"
+    },
+    {
+     "name": "Sénat, l'essentiel du texte",
+     "url": "https://www.senat.fr/lessentiel/ppl22-943.pdf"
+    },
+    {
+     "name": "L'info durable, octobre 2025",
+     "url": "https://www.linfodurable.fr/concurrence-en-ile-de-france-la-ratp-une-filiale-continuera-dexploiter-tous-les-bus-paris-intra"
+    }
+   ],
+   "contexte": "La loi de 2023 a permis d'ouvrir les 308 lignes de bus RATP à la concurrence par étapes entre fin 2024 et fin 2026, au lieu d'un seul coup, et a renforcé les droits des quelque 19 000 salariés transférés. À l'issue des appels d'offres, une filiale de la RATP a gardé environ 70 % des lignes, dont tout Paris ; Keolis, Transdev et l'italien ATM ont remporté le reste.",
+   "split": {
+    "MODEM": [
+     21,
+     0,
+     0
+    ],
+    "REN": [
+     69,
+     0,
+     0
+    ],
+    "HOR": [
+     18,
+     0,
+     0
+    ],
+    "LR": [
+     12,
+     0,
+     0
+    ],
+    "RN": [
+     25,
+     0,
+     0
+    ],
+    "LFI": [
+     25,
+     0,
+     0
+    ],
+    "ECO": [
+     5,
+     0,
+     0
+    ],
+    "PS": [
+     7,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "loi-valletoux",
+   "theme": "sante",
+   "date": "12 décembre 2023",
+   "situation": "Une loi de 2023 contre les déserts médicaux associe davantage les cliniques aux gardes de nuit et interdit l'intérim aux jeunes soignants. Pour : mieux répartir l'effort. Contre : trop timide, sans régulation de l'installation des médecins.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "RN": 0,
+    "LFI": 1
+   },
+   "actor": "Proposition de loi visant à améliorer l'accès aux soins par l'engagement territorial des professionnels, adoptée définitivement le 12 décembre 2023 (165 pour, 24 contre).",
+   "nuance": "Les socialistes et les écologistes se sont abstenus, les communistes (3 votants) ont voté contre et LIOT s'est partagé : ils ne sont pas placés. À gauche, le texte était jugé trop timide.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_3206"
+    },
+    {
+     "name": "LCP, décembre 2023",
+     "url": "https://lcp.fr/actualites/deserts-medicaux-l-assemblee-adopte-definitivement-la-proposition-de-loi-visant-a"
+    },
+    {
+     "name": "Vie publique",
+     "url": "https://www.vie-publique.fr/loi/289899-loi-valletoux-acces-aux-soins-deserts-medicaux"
+    }
+   ],
+   "contexte": "La loi de décembre 2023 associe davantage les cliniques et les libéraux aux gardes de nuit, interdit l'intérim en début de carrière, limite les aides à l'installation à une tous les dix ans et impose aux médecins un préavis de six mois avant de cesser leur activité. Elle ne régule pas l'installation des médecins, que ses critiques réclamaient.",
+   "split": {
+    "MODEM": [
+     19,
+     0,
+     0
+    ],
+    "REN": [
+     70,
+     0,
+     0
+    ],
+    "HOR": [
+     17,
+     0,
+     2
+    ],
+    "LR": [
+     13,
+     0,
+     0
+    ],
+    "RN": [
+     40,
+     0,
+     0
+    ],
+    "LFI": [
+     21,
+     0,
+     0
     ]
    }
   }
