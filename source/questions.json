@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24",
+ "version": "2026-12-25",
  "parties": [
   {
    "id": "LFI",
@@ -15883,6 +15883,87 @@
     ],
     "LFI": [
      21,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "centrales-charbon",
+   "theme": "environnement",
+   "date": "21 juillet 2022",
+   "situation": "Crise de l'énergie, 2022 : une loi permet de réembaucher en CDD les salariés des centrales à charbon arrêtées pour les relancer. Pour : éviter des coupures, sauver des emplois. Contre : le charbon pollue le plus.",
+   "question": "Cette mesure :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PCF": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "RN": 0,
+    "LFI": 1,
+    "ECO": 1
+   },
+   "actor": "Article 15 du projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat, adopté le 21 juillet 2022 (215 pour, 66 contre).",
+   "nuance": "Les communistes ont voté pour, au nom de l'emploi des salariés de Saint-Avold, alors que LFI et les écologistes ont voté contre. Les socialistes et LIOT se sont abstenus : ils ne sont pas placés.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_71"
+    },
+    {
+     "name": "Amendement de suppression n° 494 (exposé)",
+     "url": "https://www.assemblee-nationale.fr/dyn/16/amendements/0144/AN/494.pdf"
+    },
+    {
+     "name": "L'info durable, septembre 2022",
+     "url": "https://www.linfodurable.fr/deterre-un-cadavre-la-centrale-charbon-de-saint-avold-prepare-son-redemarrage-34054"
+    }
+   ],
+   "contexte": "La loi pouvoir d'achat de l'été 2022 autorisait jusqu'à fin 2023 les exploitants des centrales à charbon de Saint-Avold (Moselle) et Cordemais (Loire-Atlantique) à réembaucher en CDD, jusqu'à 36 mois, les salariés licenciés lors de leur fermeture. Saint-Avold, qui devait fermer en mars 2022, a redémarré en octobre 2022 avec la quasi-totalité de ses anciens salariés.",
+   "split": {
+    "PCF": [
+     8,
+     0,
+     0
+    ],
+    "MODEM": [
+     21,
+     1,
+     2
+    ],
+    "REN": [
+     91,
+     0,
+     1
+    ],
+    "HOR": [
+     19,
+     0,
+     0
+    ],
+    "LR": [
+     24,
+     2,
+     0
+    ],
+    "RN": [
+     50,
+     0,
+     0
+    ],
+    "LFI": [
+     48,
+     0,
+     0
+    ],
+    "ECO": [
+     14,
      0,
      0
     ]
