@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25",
+ "version": "2026-12-26",
  "parties": [
   {
    "id": "LFI",
@@ -15964,6 +15964,150 @@
     ],
     "ECO": [
      14,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "jeunes-majeurs-25-ans",
+   "theme": "societe",
+   "date": "29 octobre 2026",
+   "situation": "Les jeunes sortis de l'aide sociale à l'enfance sont aidés jusqu'à 21 ans. Une proposition va jusqu'à 25 ans, même sous OQTF. Pour : éviter une rupture brutale. Contre : coût non chiffré, aide à des expulsables.",
+   "question": "Cette extension :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PCF": 0,
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "REN": 1,
+    "UDR": 1,
+    "RN": 1
+   },
+   "actor": "Article 1er de la proposition de loi visant à protéger durablement les jeunes majeurs de l'aide sociale à l'enfance et de la protection judiciaire de la jeunesse, adopté le 29 octobre 2026 (121 pour, 88 contre).",
+   "nuance": "Le MoDem et LR (moins de 5 votants) et Horizons (partagé entre contre et abstention) ne sont pas placés ; LIOT n'a pas voté. Renaissance défendait un texte proche jusqu'à 25 ans, mais refusait d'y inclure les jeunes sous OQTF.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_9334"
+    },
+    {
+     "name": "Rapport de la commission des affaires sociales",
+     "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3381.html"
+    },
+    {
+     "name": "Banque des Territoires, avril 2026",
+     "url": "https://www.banquedesterritoires.fr/etendre-laccompagnement-des-jeunes-majeurs-jusqua-25-ans-une-proposition-de-loi-signee-par-des"
+    }
+   ],
+   "contexte": "Depuis 2022, les départements doivent accompagner jusqu'à 21 ans les jeunes sortis de l'aide sociale à l'enfance, et la loi immigration de 2024 en a exclu ceux visés par une OQTF. Le texte de 2026 porte l'âge à 25 ans, réintègre ces jeunes et crée un fonds d'État pour les départements, financé par une hausse des taxes sur le tabac. Ses deux premiers articles ont été adoptés en octobre 2026 ; le texte n'a pas encore achevé son parcours.",
+   "split": {
+    "PCF": [
+     6,
+     0,
+     0
+    ],
+    "LFI": [
+     65,
+     0,
+     0
+    ],
+    "ECO": [
+     24,
+     0,
+     0
+    ],
+    "PS": [
+     26,
+     0,
+     0
+    ],
+    "REN": [
+     12,
+     0,
+     0
+    ],
+    "UDR": [
+     8,
+     0,
+     0
+    ],
+    "RN": [
+     57,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "passoires-travaux-impossibles",
+   "theme": "logement",
+   "date": "29 janvier 2025",
+   "situation": "Depuis 2025, un logement classé G ne peut plus être loué. Une proposition excuse le bailleur si les travaux sont impossibles. Pour : protéger les bailleurs de bonne foi. Contre : exception floue, mauvaise pour les locataires.",
+   "question": "Cette dispense :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PS": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LFI": 1,
+    "RN": 1
+   },
+   "actor": "Article 1er de la proposition de loi visant à prévenir les litiges relatifs aux obligations de décence énergétique, rejeté le 29 janvier 2025 (65 pour, 72 contre).",
+   "nuance": "LFI jugeait les « raisons techniques » trop floues ; le RN s'opposait au texte pour d'autres raisons. Les écologistes se sont abstenus, LR, l'UDR et les communistes avaient moins de 5 votants : ils ne sont pas placés.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_673"
+    },
+    {
+     "name": "Rapport de la commission des affaires économiques",
+     "url": "https://questions.assemblee-nationale.fr/dyn/17/rapports/cion-eco/l17b0629_rapport-fond.pdf"
+    },
+    {
+     "name": "Banque des Territoires, janvier 2025",
+     "url": "https://www.banquedesterritoires.fr/videe-de-son-sens-la-proposition-de-loi-sur-les-logements-classes-g-au-dpe-finalement-retiree"
+    }
+   ],
+   "contexte": "Depuis janvier 2025, les logements classés G ne peuvent plus être loués avec un nouveau bail ou un bail renouvelé. Le texte de 2024 précisait l'obligation de rénovation énergétique des bailleurs : le seuil applicable serait celui en vigueur à la signature du bail, et le bailleur serait réputé en règle s'il avait fait tous les travaux possibles. Après le rejet de cet article en janvier 2025, le texte a été retiré par ses auteurs.",
+   "split": {
+    "PS": [
+     27,
+     0,
+     0
+    ],
+    "MODEM": [
+     7,
+     0,
+     0
+    ],
+    "REN": [
+     23,
+     0,
+     0
+    ],
+    "HOR": [
+     6,
+     0,
+     0
+    ],
+    "LFI": [
+     21,
+     0,
+     0
+    ],
+    "RN": [
+     46,
      0,
      0
     ]
