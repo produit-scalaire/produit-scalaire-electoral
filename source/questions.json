@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27",
+ "version": "2026-12-28",
  "parties": [
   {
    "id": "LFI",
@@ -16284,6 +16284,112 @@
      104,
      0,
      0
+    ]
+   }
+  },
+  {
+   "id": "transition-energetique-2014",
+   "theme": "environnement",
+   "date": "14 octobre 2014",
+   "situation": "En 2014, une loi prévoit de ramener le nucléaire à 50 % de l'électricité en 2025 et de viser 32 % de renouvelables en 2030. Pour : diversifier l'énergie. Contre : affaiblir le nucléaire, peu émetteur.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PS": 0,
+    "ECO": 0,
+    "LR": 1
+   },
+   "actor": "Projet de loi relatif à la transition énergétique pour la croissance verte, adopté en première lecture le 14 octobre 2014 (314 pour, 219 contre).",
+   "nuance": "Placement par filiation : socialistes (SRC) → PS, écologistes → ECO, UMP → LR. Les communistes, majoritairement contre mais partagés, ne sont pas placés ; le FN n'avait pas de groupe. Les autres partis n'existaient pas sous cette forme.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-14/vote_914"
+    },
+    {
+     "name": "Selectra, le vote de la loi",
+     "url": "https://selectra.info/energie/actualites/politique/vote-loi-transition-energetique"
+    }
+   ],
+   "contexte": "La loi du 17 août 2015 visait aussi une baisse de 40 % des gaz à effet de serre en 2030 et plafonnait la capacité nucléaire à 63,2 gigawatts. L'objectif de 50 % de nucléaire a été repoussé à 2035 en 2019, puis supprimé en 2023 avec la relance de nouveaux réacteurs.",
+   "split": {
+    "PS": [
+     276,
+     4,
+     2
+    ],
+    "ECO": [
+     17,
+     0,
+     1
+    ],
+    "LR": [
+     195,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "loi-climat-2021",
+   "theme": "environnement",
+   "date": "4 mai 2021",
+   "situation": "En 2021, la loi Climat interdit les vols intérieurs remplaçables par moins de 2 h 30 de train et la location des passoires thermiques. Pour : des avancées concrètes. Contre : trop timide face à l'urgence.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "REN": 0,
+    "MODEM": 0,
+    "PS": 1,
+    "LFI": 1,
+    "PCF": 1
+   },
+   "actor": "Projet de loi Climat et résilience, adopté en première lecture le 4 mai 2021 (332 pour, 77 contre, 145 abstentions).",
+   "nuance": "Placement par filiation : LREM → REN, socialistes → PS, France insoumise → LFI, GDR → PCF. La gauche jugeait le texte insuffisant ; LR s'est abstenu, critiquant une écologie « punitive », et n'est pas placé. Écologistes, RN, Horizons, LIOT et UDR n'avaient pas de groupe.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-15/vote_3738"
+    },
+    {
+     "name": "Banque des Territoires, mai 2021",
+     "url": "https://www.banquedesterritoires.fr/le-projet-de-loi-climat-vote-sans-encombre-par-lassemblee-malgre-de-nombreuses-critiques"
+    }
+   ],
+   "contexte": "Issue de la Convention citoyenne pour le climat, la loi a été promulguée le 22 août 2021. Elle prévoit aussi de diviser par deux le rythme d'artificialisation des sols en dix ans et un menu végétarien hebdomadaire dans les cantines. Plusieurs mesures ont depuis été assouplies, notamment l'objectif de « zéro artificialisation nette » en 2023.",
+   "split": {
+    "REN": [
+     253,
+     0,
+     6
+    ],
+    "MODEM": [
+     51,
+     0,
+     4
+    ],
+    "PS": [
+     29,
+     0,
+     0
+    ],
+    "LFI": [
+     17,
+     0,
+     0
+    ],
+    "PCF": [
+     13,
+     0,
+     2
     ]
    }
   }
