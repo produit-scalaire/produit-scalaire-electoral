@@ -1,5 +1,5 @@
 {
- "version": "2026-12-28",
+ "version": "2026-12-29",
  "parties": [
   {
    "id": "LFI",
@@ -16390,6 +16390,114 @@
      13,
      0,
      2
+    ]
+   }
+  },
+  {
+   "id": "csg-retraites-2018",
+   "theme": "argent",
+   "date": "25 octobre 2017",
+   "situation": "En 2017, la CSG augmente de 1,7 point pour supprimer des cotisations salariales. Pour : plus de salaire net aux actifs. Contre : une perte de revenu pour les retraités.",
+   "question": "Pour les retraités :",
+   "options": [
+    "Appliquer la hausse",
+    "Les épargner"
+   ],
+   "positions": {
+    "REN": 0,
+    "MODEM": 0,
+    "PS": 1,
+    "LR": 1,
+    "LFI": 1
+   },
+   "actor": "Amendements de suppression de la hausse de CSG pour les retraités, à l'article 7 du projet de loi de financement de la Sécurité sociale pour 2018, rejetés le 25 octobre 2017 (56 pour, 118 contre).",
+   "nuance": "Placement par filiation : LREM → REN, Nouvelle Gauche → PS, France insoumise → LFI. Les communistes (4 votants) ne sont pas placés ; écologistes, RN, Horizons, LIOT et UDR n'avaient pas de groupe.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-15/vote_189"
+    }
+   ],
+   "contexte": "La hausse de 1,7 point de CSG, appliquée en janvier 2018, compensait la suppression des cotisations chômage et maladie des salariés. Les retraités touchant plus d'environ 1 200 euros par mois y étaient soumis. Après le mouvement des gilets jaunes, la loi de décembre 2018 a rétabli l'ancien taux pour les retraités gagnant moins de 2 000 euros par mois.",
+   "split": {
+    "REN": [
+     103,
+     1,
+     0
+    ],
+    "MODEM": [
+     15,
+     0,
+     0
+    ],
+    "PS": [
+     11,
+     0,
+     0
+    ],
+    "LR": [
+     18,
+     0,
+     0
+    ],
+    "LFI": [
+     9,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "loi-avia",
+   "theme": "societe",
+   "date": "13 mai 2020",
+   "situation": "En 2020, une loi oblige les réseaux sociaux à retirer en 24 heures les contenus haineux signalés. Pour : protéger les victimes de la haine en ligne. Contre : risque de censure de propos légaux, sans juge.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "REN": 0,
+    "MODEM": 0,
+    "LR": 1,
+    "LFI": 1
+   },
+   "actor": "Proposition de loi visant à lutter contre les contenus haineux sur internet, adoptée définitivement le 13 mai 2020 (355 pour, 150 contre).",
+   "nuance": "Placement par filiation : LREM → REN, France insoumise → LFI. Les socialistes se sont abstenus et les communistes n'ont pas voté : ils ne sont pas placés. Écologistes, RN, Horizons, LIOT et UDR n'avaient pas de groupe.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-15/vote_2742"
+    },
+    {
+     "name": "Vie publique, loi Avia",
+     "url": "https://www.vie-publique.fr/loi/268070-loi-avia-lutte-contre-les-contenus-haineux-sur-internet"
+    }
+   ],
+   "contexte": "Le texte imposait aux plateformes de retirer en 24 heures les contenus « manifestement illicites » (incitation à la haine, injures racistes) et en une heure les contenus terroristes ou pédopornographiques. Le 18 juin 2020, le Conseil constitutionnel a censuré ces obligations comme une atteinte disproportionnée à la liberté d'expression ; il n'en est resté qu'un observatoire de la haine en ligne.",
+   "split": {
+    "REN": [
+     286,
+     1,
+     7
+    ],
+    "MODEM": [
+     43,
+     1,
+     0
+    ],
+    "LR": [
+     98,
+     0,
+     4
+    ],
+    "LFI": [
+     17,
+     0,
+     0
     ]
    }
   }
