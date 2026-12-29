@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29",
+ "version": "2026-12-30",
  "parties": [
   {
    "id": "LFI",
@@ -16496,6 +16496,96 @@
     ],
     "LFI": [
      17,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "transparence-2013",
+   "theme": "probite",
+   "date": "25 juin 2013",
+   "situation": "En 2013, après l'affaire Cahuzac, une loi oblige les élus à déclarer leur patrimoine et leurs intérêts à une autorité de contrôle. Pour : prévenir conflits d'intérêts et fraude. Contre : intrusion dans la vie privée.",
+   "question": "Cette loi :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PS": 0,
+    "ECO": 0,
+    "PCF": 0,
+    "LR": 1
+   },
+   "actor": "Projet de loi organique relatif à la transparence de la vie publique, adopté le 25 juin 2013 (326 pour, 193 contre).",
+   "nuance": "Placement par filiation : socialistes (SRC) → PS, écologistes → ECO, GDR → PCF, UMP → LR. Le FN n'avait pas de groupe ; les autres partis n'existaient pas sous cette forme.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-14/vote_535"
+    },
+    {
+     "name": "Vie publique, obligations des députés",
+     "url": "https://www.vie-publique.fr/eclairage/38014-obligations-des-deputes-transparence-et-de-cumul-des-mandats"
+    }
+   ],
+   "contexte": "Les lois du 11 octobre 2013 ont créé la Haute Autorité pour la transparence de la vie publique. Les députés déclarent leur patrimoine en début et fin de mandat ; ces déclarations sont consultables en préfecture, et leurs déclarations d'intérêts sont publiées en ligne. Une omission ou une fausse déclaration est passible de 3 ans de prison et 45 000 euros d'amende.",
+   "split": {
+    "PS": [
+     279,
+     0,
+     1
+    ],
+    "ECO": [
+     17,
+     0,
+     0
+    ],
+    "PCF": [
+     15,
+     0,
+     0
+    ],
+    "LR": [
+     176,
+     6,
+     9
+    ]
+   }
+  },
+  {
+   "id": "tva-cice-2012",
+   "theme": "argent",
+   "date": "5 décembre 2012",
+   "situation": "En 2012, la TVA est relevée, de 19,6 % à 20 % pour le taux normal, pour financer un crédit d'impôt aux entreprises. Pour : plus de compétitivité. Contre : des prix plus élevés.",
+   "question": "Cette hausse de TVA :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PS": 0,
+    "LR": 1
+   },
+   "actor": "Amendement du gouvernement au projet de loi de finances rectificative pour 2012, réformant les taux de TVA pour financer le CICE, adopté le 5 décembre 2012 (129 pour, 38 contre).",
+   "nuance": "Placement par filiation : socialistes (SRC) → PS, UMP → LR. Les écologistes se sont abstenus et les communistes (2 votants) ne sont pas placés ; le FN n'avait pas de groupe.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-14/vote_80"
+    }
+   ],
+   "contexte": "Le taux intermédiaire passait aussi de 7 % à 10 %. Ces taux de 20 % et 10 % s'appliquent depuis le 1er janvier 2014 ; la baisse prévue du taux réduit de 5,5 % à 5 % a été abandonnée. Le crédit d'impôt compétitivité emploi, d'environ 20 milliards d'euros par an, a été remplacé en 2019 par une baisse durable des cotisations patronales.",
+   "split": {
+    "PS": [
+     127,
+     0,
+     0
+    ],
+    "LR": [
+     24,
      0,
      0
     ]
