@@ -1,5 +1,5 @@
 {
- "version": "2026-12-31",
+ "version": "2027-01-01",
  "parties": [
   {
    "id": "LFI",
@@ -16742,6 +16742,158 @@
      22,
      0,
      2
+    ]
+   }
+  },
+  {
+   "id": "hydrocarbures-outre-mer",
+   "theme": "environnement",
+   "date": "11 juin 2026",
+   "situation": "Depuis 2017, chercher du pétrole est interdit en France. Une proposition lève cette interdiction outre-mer, notamment en Guyane. Pour : des ressources pour des territoires pauvres. Contre : un recul climatique pour des gisements incertains.",
+   "question": "L'interdiction outre-mer :",
+   "options": [
+    "La lever",
+    "La maintenir"
+   ],
+   "positions": {
+    "PCF": 0,
+    "HOR": 0,
+    "UDR": 0,
+    "RN": 0,
+    "LFI": 1,
+    "ECO": 1,
+    "PS": 1,
+    "REN": 1
+   },
+   "actor": "Article 1er de la proposition de loi visant à lever dans les territoires d'outre-mer l'interdiction de recherche, d'exploration et d'exploitation des hydrocarbures, rejeté le 11 juin 2026 (64 pour, 74 contre).",
+   "nuance": "Le groupe communiste, qui compte des députés ultramarins, a voté pour, à l'inverse de ses sénateurs. Le MoDem et LR (moins de 5 votants) ne sont pas placés ; LIOT n'a pas voté.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_7386"
+    },
+    {
+     "name": "Maire-info, juin 2026",
+     "url": "https://www.maire-info.com/relance-des-projets-dhydrocarbures-en-outre-mer-les-deputes-douchent-les-espoirs-des-elus-locaux-article2-30883"
+    }
+   ],
+   "contexte": "Le texte, adopté par le Sénat en janvier 2026, voulait revenir sur la loi de 2017 qui interdit la recherche d'hydrocarbures, pour les seuls territoires d'outre-mer. Ses partisans citaient le boom pétrolier du Guyana voisin et la pauvreté en Guyane ; le gouvernement jugeait les gisements économiquement non viables. L'Assemblée l'a rejeté en juin 2026 et l'interdiction reste en vigueur.",
+   "split": {
+    "PCF": [
+     8,
+     0,
+     0
+    ],
+    "HOR": [
+     5,
+     0,
+     0
+    ],
+    "UDR": [
+     5,
+     0,
+     0
+    ],
+    "RN": [
+     38,
+     0,
+     0
+    ],
+    "LFI": [
+     29,
+     1,
+     0
+    ],
+    "ECO": [
+     17,
+     0,
+     0
+    ],
+    "PS": [
+     10,
+     1,
+     1
+    ],
+    "REN": [
+     15,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "id": "maisons-fissurees-secheresse",
+   "theme": "logement",
+   "date": "6 avril 2023",
+   "situation": "Les sécheresses fissurent des maisons sur sols argileux. Une proposition assouplit leur reconnaissance en catastrophe naturelle pour mieux indemniser les propriétaires. Pour : beaucoup de sinistrés ne sont pas aidés. Contre : des primes d'assurance plus chères.",
+   "question": "Cet assouplissement :",
+   "options": [
+    "L'adopter",
+    "Le rejeter"
+   ],
+   "positions": {
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "LR": 0,
+    "RN": 0,
+    "MODEM": 1,
+    "REN": 1
+   },
+   "actor": "Article 1er de la proposition de loi visant à mieux indemniser les dégâts causés par le retrait-gonflement de l'argile, adopté le 6 avril 2023 (99 pour, 79 contre).",
+   "nuance": "Horizons, les communistes et LIOT avaient moins de 5 votants et ne sont pas placés. Sur l'ensemble du texte, la majorité présidentielle s'est ensuite abstenue.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-16/vote_1391"
+    },
+    {
+     "name": "LCP, avril 2023",
+     "url": "https://lcp.fr/actualites/maisons-fissurees-l-assemblee-vote-une-proposition-de-loi-pour-mieux-indemniser-les"
+    },
+    {
+     "name": "Texte adopté",
+     "url": "https://www.assemblee-nationale.fr/dyn/16/textes/l16t0103_texte-adopte-provisoire"
+    }
+   ],
+   "contexte": "L'article voté fonde la reconnaissance des sécheresses sur l'humidité des sols mesurée sur le terrain, avec un seuil de retour de dix ans. Le texte présumait aussi la sécheresse cause des dégâts et permettait d'utiliser l'indemnité pour un autre logement. Le gouvernement avait déjà assoupli certains critères par une ordonnance de février 2023 ; le texte a été transmis au Sénat.",
+   "split": {
+    "LFI": [
+     21,
+     0,
+     0
+    ],
+    "ECO": [
+     21,
+     0,
+     0
+    ],
+    "PS": [
+     12,
+     0,
+     0
+    ],
+    "LR": [
+     16,
+     0,
+     0
+    ],
+    "RN": [
+     24,
+     0,
+     0
+    ],
+    "MODEM": [
+     14,
+     0,
+     0
+    ],
+    "REN": [
+     61,
+     0,
+     0
     ]
    }
   }
