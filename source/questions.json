@@ -1,5 +1,5 @@
 {
- "version": "2027-01-01",
+ "version": "2027-01-02",
  "parties": [
   {
    "id": "LFI",
@@ -16892,6 +16892,209 @@
     ],
     "REN": [
      61,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "nationalisation-arcelormittal",
+   "theme": "travail",
+   "date": "27 novembre 2025",
+   "situation": "ArcelorMittal produit l'essentiel de l'acier français et supprime des emplois. Une proposition nationalise ses usines en France. Pour : sauver l'emploi et une industrie stratégique. Contre : un coût élevé pour l'État, sans garantie de rentabilité.",
+   "question": "ArcelorMittal France :",
+   "options": [
+    "La nationaliser",
+    "Ne pas la nationaliser"
+   ],
+   "positions": {
+    "PCF": 0,
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "REN": 1,
+    "HOR": 1,
+    "LR": 1
+   },
+   "actor": "Proposition de loi de nationalisation d'ArcelorMittal France, adoptée en première lecture le 27 novembre 2025 (127 pour, 41 contre, 42 abstentions).",
+   "nuance": "Le RN s'est abstenu (40 abstentions) et n'est pas placé ; le MoDem (4 votants) et l'UDR (2) étaient trop peu présents, LIOT n'a pas voté.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_4438"
+    },
+    {
+     "name": "Vie publique",
+     "url": "https://www.vie-publique.fr/loi/301119-proposition-de-loi-nationalisation-arcelormittal"
+    },
+    {
+     "name": "Banque des territoires, février 2026",
+     "url": "https://localtis.banquedesterritoires.fr/bibliotheque-des-actualites/le-senat-rejette-la-proposition-de-loi-visant-nationaliser-arcelormittal-france"
+    }
+   ],
+   "contexte": "Le texte confie à l'État les sociétés françaises du groupe, à un prix fixé par une commission et plafonné à la valeur moyenne des actions en 2024-2025. Le gouvernement a jugé la nationalisation illusoire et mis en avant un investissement de 1,3 milliard d'euros annoncé à Dunkerque. Adopté deux fois par l'Assemblée (novembre 2025, juin 2026), il a été rejeté deux fois par le Sénat et revient en troisième lecture.",
+   "split": {
+    "PCF": [
+     13,
+     0,
+     0
+    ],
+    "LFI": [
+     68,
+     1,
+     0
+    ],
+    "ECO": [
+     18,
+     0,
+     0
+    ],
+    "PS": [
+     28,
+     0,
+     1
+    ],
+    "REN": [
+     19,
+     0,
+     0
+    ],
+    "HOR": [
+     10,
+     0,
+     0
+    ],
+    "LR": [
+     5,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "pannes-ascenseurs",
+   "theme": "logement",
+   "date": "23 janvier 2025",
+   "situation": "Certains ascenseurs restent en panne des semaines. Une proposition impose aux réparateurs des délais et des pénalités par jour de retard. Pour : protéger les habitants. Contre : les pannes viennent souvent du vandalisme.",
+   "question": "Délais et pénalités :",
+   "options": [
+    "Les imposer",
+    "Ne pas les imposer"
+   ],
+   "positions": {
+    "LFI": 0,
+    "ECO": 0,
+    "PS": 0,
+    "RN": 1
+   },
+   "actor": "Proposition de loi visant à lutter contre les pannes d'ascenseurs non prises en charge, adoptée en première lecture le 23 janvier 2025 (93 pour, 17 contre, 18 abstentions).",
+   "nuance": "Renaissance, Horizons et LR se sont abstenus et ne sont pas placés ; le MoDem (3 votants), les communistes et LIOT (2 chacun) étaient trop peu présents. Le gouvernement soutenait le texte après l'avoir amendé.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_611"
+    },
+    {
+     "name": "LCP, janvier 2025",
+     "url": "https://lcp.fr/actualites/pannes-d-ascenseur-les-deputes-approuvent-en-premiere-lecture-une-proposition-de-loi"
+    }
+   ],
+   "contexte": "Le texte fixe des délais d'intervention et de réparation, avec une pénalité de 100 euros par jour de retard portée à 300 euros après une semaine, et oblige à garder des pièces de rechange en stock. Son auteur citait 1,7 million de pannes par an et un marché dominé par quatre entreprises. Transmis au Sénat en 2025, il n'y a pas encore été adopté.",
+   "split": {
+    "LFI": [
+     13,
+     0,
+     0
+    ],
+    "ECO": [
+     22,
+     0,
+     0
+    ],
+    "PS": [
+     54,
+     0,
+     0
+    ],
+    "RN": [
+     15,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "simplification-urbanisme",
+   "theme": "logement",
+   "date": "15 octobre 2025",
+   "situation": "Une loi de 2025 simplifie l'urbanisme : recours raccourcis, dérogations pour construire, amendes alourdies contre les constructions illégales. Pour : construire plus vite. Contre : moins de moyens de contester, un recul écologique.",
+   "question": "Cette simplification :",
+   "options": [
+    "L'adopter",
+    "La rejeter"
+   ],
+   "positions": {
+    "PS": 0,
+    "MODEM": 0,
+    "REN": 0,
+    "HOR": 0,
+    "LR": 0,
+    "LFI": 1,
+    "ECO": 1
+   },
+   "actor": "Proposition de loi de simplification du droit de l'urbanisme et du logement, texte de compromis adopté définitivement le 15 octobre 2025 (65 pour, 41 contre).",
+   "nuance": "Le RN s'est abstenu (49 abstentions) et n'est pas placé, comme l'UDR ; les communistes et LIOT avaient moins de 5 votants. En première lecture, le RN et LIOT avaient voté pour.",
+   "reliability": 2,
+   "sources": [
+    {
+     "name": "Datan, détail du scrutin",
+     "url": "https://datan.fr/votes/legislature-17/vote_3056"
+    },
+    {
+     "name": "LCP, mai 2025",
+     "url": "https://lcp.fr/actualites/un-texte-de-simplification-du-droit-de-l-urbanisme-et-du-logement-presente-par-les"
+    },
+    {
+     "name": "Banque des territoires, octobre 2025",
+     "url": "https://localtis.banquedesterritoires.fr/bibliotheque-des-actualites/simplification-du-droit-de-lurbanisme-et-du-logement-la-proposition-de-loi-huwart-definitivement"
+    }
+   ],
+   "contexte": "La loi facilite la modification des plans locaux d'urbanisme, la transformation de bureaux ou de bâtiments agricoles en logements et les dérogations accordées par les maires là où les logements manquent. Elle raccourcit les délais de recours, alourdit les amendes contre les constructions illégales et assouplit l'obligation de panneaux solaires sur les parkings. Elle a été adoptée définitivement en octobre 2025.",
+   "split": {
+    "PS": [
+     10,
+     0,
+     0
+    ],
+    "MODEM": [
+     10,
+     0,
+     0
+    ],
+    "REN": [
+     21,
+     0,
+     0
+    ],
+    "HOR": [
+     12,
+     0,
+     0
+    ],
+    "LR": [
+     8,
+     0,
+     0
+    ],
+    "LFI": [
+     26,
+     0,
+     0
+    ],
+    "ECO": [
+     15,
      0,
      0
     ]
